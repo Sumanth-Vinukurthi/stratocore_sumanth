@@ -1,0 +1,21 @@
+@if (isAuthPage) {
+
+  <router-outlet></router-outlet>
+
+} @else {
+
+  <div class="app-container">
+
+    <app-header></app-header>
+
+    <main class="workspace">
+
+      <router-outlet></router-outlet>
+
+    </main>
+
+    <app-toast></app-toast>
+
+  </div>
+
+}

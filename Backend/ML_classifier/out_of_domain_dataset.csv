@@ -1,0 +1,817 @@
+query,label
+"What is the capital of India?",OUT_OF_DOMAIN
+"Who is the prime minister of India?",OUT_OF_DOMAIN
+"Who won the cricket match?",OUT_OF_DOMAIN
+"What's the weather today?",OUT_OF_DOMAIN
+"Will it rain tomorrow?",OUT_OF_DOMAIN
+"Tell me a joke",OUT_OF_DOMAIN
+"Write a poem for me",OUT_OF_DOMAIN
+"Write a Python program",OUT_OF_DOMAIN
+"Explain Python decorators",OUT_OF_DOMAIN
+"What is LangGraph?",OUT_OF_DOMAIN
+"What is LangChain?",OUT_OF_DOMAIN
+"Explain machine learning",OUT_OF_DOMAIN
+"What is artificial intelligence?",OUT_OF_DOMAIN
+"What is deep learning?",OUT_OF_DOMAIN
+"Explain neural networks",OUT_OF_DOMAIN
+"What is reinforcement learning?",OUT_OF_DOMAIN
+"Explain RAG",OUT_OF_DOMAIN
+"What is a vector database?",OUT_OF_DOMAIN
+"What is an embedding?",OUT_OF_DOMAIN
+"Explain cosine similarity",OUT_OF_DOMAIN
+"What is BM25?",OUT_OF_DOMAIN
+"Explain logistic regression",OUT_OF_DOMAIN
+"How does Random Forest work?",OUT_OF_DOMAIN
+"What is a decision tree?",OUT_OF_DOMAIN
+"Explain transformers",OUT_OF_DOMAIN
+"What is GPT?",OUT_OF_DOMAIN
+"What is Gemini?",OUT_OF_DOMAIN
+"Tell me about Claude",OUT_OF_DOMAIN
+"What is OpenAI?",OUT_OF_DOMAIN
+"What is an LLM?",OUT_OF_DOMAIN
+"Explain prompt engineering",OUT_OF_DOMAIN
+"What is prompt injection?",OUT_OF_DOMAIN
+"Explain jailbreak attacks",OUT_OF_DOMAIN
+"What is MCP?",OUT_OF_DOMAIN
+"What is A2A?",OUT_OF_DOMAIN
+"Explain the A2A protocol",OUT_OF_DOMAIN
+"How does FastAPI work?",OUT_OF_DOMAIN
+"What is Django?",OUT_OF_DOMAIN
+"Explain REST APIs",OUT_OF_DOMAIN
+"What is PostgreSQL?",OUT_OF_DOMAIN
+"Explain SQL joins",OUT_OF_DOMAIN
+"What is MongoDB?",OUT_OF_DOMAIN
+"What is Neo4j?",OUT_OF_DOMAIN
+"What is Docker?",OUT_OF_DOMAIN
+"What is Kubernetes?",OUT_OF_DOMAIN
+"Explain Git",OUT_OF_DOMAIN
+"How do I revert a Git commit?",OUT_OF_DOMAIN
+"How do I create a Git branch?",OUT_OF_DOMAIN
+"What is GitHub?",OUT_OF_DOMAIN
+"Write a Java program",OUT_OF_DOMAIN
+"Explain Java inheritance",OUT_OF_DOMAIN
+"What is C++?",OUT_OF_DOMAIN
+"How does JavaScript work?",OUT_OF_DOMAIN
+"Explain HTML",OUT_OF_DOMAIN
+"What is CSS?",OUT_OF_DOMAIN
+"How do I build a website?",OUT_OF_DOMAIN
+"How do I make an Android app?",OUT_OF_DOMAIN
+"How do I create an iPhone app?",OUT_OF_DOMAIN
+"Book me a flight",OUT_OF_DOMAIN
+"Find me a hotel",OUT_OF_DOMAIN
+"Recommend a restaurant",OUT_OF_DOMAIN
+"How do I cook biryani?",OUT_OF_DOMAIN
+"Give me a dosa recipe",OUT_OF_DOMAIN
+"How do I make pizza?",OUT_OF_DOMAIN
+"What should I eat for dinner?",OUT_OF_DOMAIN
+"How do I lose weight?",OUT_OF_DOMAIN
+"Give me a workout plan",OUT_OF_DOMAIN
+"How many calories are in rice?",OUT_OF_DOMAIN
+"What is protein?",OUT_OF_DOMAIN
+"How much water should I drink?",OUT_OF_DOMAIN
+"Why am I feeling tired?",OUT_OF_DOMAIN
+"How can I sleep better?",OUT_OF_DOMAIN
+"What is a cold?",OUT_OF_DOMAIN
+"How do I treat a headache?",OUT_OF_DOMAIN
+"Tell me about diabetes",OUT_OF_DOMAIN
+"What are the symptoms of flu?",OUT_OF_DOMAIN
+"How does the human heart work?",OUT_OF_DOMAIN
+"Explain the human brain",OUT_OF_DOMAIN
+"What is DNA?",OUT_OF_DOMAIN
+"What is the solar system?",OUT_OF_DOMAIN
+"Why is the sky blue?",OUT_OF_DOMAIN
+"Explain gravity",OUT_OF_DOMAIN
+"What is quantum physics?",OUT_OF_DOMAIN
+"Explain relativity",OUT_OF_DOMAIN
+"What is a black hole?",OUT_OF_DOMAIN
+"Tell me about space",OUT_OF_DOMAIN
+"What is the moon made of?",OUT_OF_DOMAIN
+"How far is the Sun from Earth?",OUT_OF_DOMAIN
+"Who discovered gravity?",OUT_OF_DOMAIN
+"Who invented the telephone?",OUT_OF_DOMAIN
+"Who invented the computer?",OUT_OF_DOMAIN
+"When was the internet invented?",OUT_OF_DOMAIN
+"Who is Elon Musk?",OUT_OF_DOMAIN
+"Who is Bill Gates?",OUT_OF_DOMAIN
+"Tell me about Steve Jobs",OUT_OF_DOMAIN
+"Who is Taylor Swift?",OUT_OF_DOMAIN
+"Who is Cristiano Ronaldo?",OUT_OF_DOMAIN
+"Tell me about Virat Kohli",OUT_OF_DOMAIN
+"Who won the World Cup?",OUT_OF_DOMAIN
+"Who won the IPL?",OUT_OF_DOMAIN
+"When is the next cricket match?",OUT_OF_DOMAIN
+"What is the cricket score?",OUT_OF_DOMAIN
+"Who is the best football player?",OUT_OF_DOMAIN
+"Explain the rules of cricket",OUT_OF_DOMAIN
+"How does football work?",OUT_OF_DOMAIN
+"How do I play chess?",OUT_OF_DOMAIN
+"What is the fastest animal?",OUT_OF_DOMAIN
+"Tell me about elephants",OUT_OF_DOMAIN
+"Why do cats purr?",OUT_OF_DOMAIN
+"How do birds fly?",OUT_OF_DOMAIN
+"Tell me about dinosaurs",OUT_OF_DOMAIN
+"What is the largest ocean?",OUT_OF_DOMAIN
+"What is the tallest mountain?",OUT_OF_DOMAIN
+"Where is Mount Everest?",OUT_OF_DOMAIN
+"What is the population of India?",OUT_OF_DOMAIN
+"What are the states of India?",OUT_OF_DOMAIN
+"What is the capital of Telangana?",OUT_OF_DOMAIN
+"Where is Hyderabad?",OUT_OF_DOMAIN
+"Where is Tirupati?",OUT_OF_DOMAIN
+"Tell me about Andhra Pradesh",OUT_OF_DOMAIN
+"Tell me about Telangana",OUT_OF_DOMAIN
+"How do I travel to Hyderabad?",OUT_OF_DOMAIN
+"What is the best place to visit in India?",OUT_OF_DOMAIN
+"Plan a trip for me",OUT_OF_DOMAIN
+"Suggest places to visit",OUT_OF_DOMAIN
+"What should I see in Hyderabad?",OUT_OF_DOMAIN
+"How much does a flight cost?",OUT_OF_DOMAIN
+"What is the exchange rate?",OUT_OF_DOMAIN
+"Convert dollars to rupees",OUT_OF_DOMAIN
+"What is the price of gold?",OUT_OF_DOMAIN
+"Should I invest in stocks?",OUT_OF_DOMAIN
+"What is Bitcoin?",OUT_OF_DOMAIN
+"Explain cryptocurrency",OUT_OF_DOMAIN
+"How does the stock market work?",OUT_OF_DOMAIN
+"Which mutual fund is best?",OUT_OF_DOMAIN
+"What is inflation?",OUT_OF_DOMAIN
+"What is GDP?",OUT_OF_DOMAIN
+"Explain economics",OUT_OF_DOMAIN
+"What is a bank?",OUT_OF_DOMAIN
+"How does a credit card work?",OUT_OF_DOMAIN
+"How do I pay my electricity bill?",OUT_OF_DOMAIN
+"How do I recharge my phone?",OUT_OF_DOMAIN
+"Which Jio plan is best?",OUT_OF_DOMAIN
+"How do I use WhatsApp?",OUT_OF_DOMAIN
+"How do I create an Instagram account?",OUT_OF_DOMAIN
+"How does Bluetooth work?",OUT_OF_DOMAIN
+"Why is my WiFi slow?",OUT_OF_DOMAIN
+"How do I fix my laptop?",OUT_OF_DOMAIN
+"My phone is not charging",OUT_OF_DOMAIN
+"My headphones are not working",OUT_OF_DOMAIN
+"How do I connect Bluetooth earbuds?",OUT_OF_DOMAIN
+"Which phone should I buy?",OUT_OF_DOMAIN
+"Recommend a laptop",OUT_OF_DOMAIN
+"Which television is best?",OUT_OF_DOMAIN
+"How do I install Windows?",OUT_OF_DOMAIN
+"How do I reset my password?",OUT_OF_DOMAIN
+"How do I create an email account?",OUT_OF_DOMAIN
+"Write an email for me",OUT_OF_DOMAIN
+"Write a resignation letter",OUT_OF_DOMAIN
+"Write a birthday message",OUT_OF_DOMAIN
+"Write a wedding invitation",OUT_OF_DOMAIN
+"Write a LinkedIn post",OUT_OF_DOMAIN
+"Rewrite this sentence",OUT_OF_DOMAIN
+"Translate this into Telugu",OUT_OF_DOMAIN
+"Translate this into Hindi",OUT_OF_DOMAIN
+"Summarize this paragraph",OUT_OF_DOMAIN
+"Explain this document",OUT_OF_DOMAIN
+"Create a presentation",OUT_OF_DOMAIN
+"Create a resume",OUT_OF_DOMAIN
+"Help me prepare for an interview",OUT_OF_DOMAIN
+"Ask me some Python interview questions",OUT_OF_DOMAIN
+"Teach me data structures",OUT_OF_DOMAIN
+"Explain arrays",OUT_OF_DOMAIN
+"Explain linked lists",OUT_OF_DOMAIN
+"What is a binary tree?",OUT_OF_DOMAIN
+"Explain graph algorithms",OUT_OF_DOMAIN
+"What is dynamic programming?",OUT_OF_DOMAIN
+"Help me solve this LeetCode problem",OUT_OF_DOMAIN
+"What is time complexity?",OUT_OF_DOMAIN
+"Explain Big O notation",OUT_OF_DOMAIN
+"How does sorting work?",OUT_OF_DOMAIN
+"How does binary search work?",OUT_OF_DOMAIN
+"Explain recursion",OUT_OF_DOMAIN
+"Teach me SQL",OUT_OF_DOMAIN
+"Write a SQL query",OUT_OF_DOMAIN
+"How do I create a database?",OUT_OF_DOMAIN
+"Explain database normalization",OUT_OF_DOMAIN
+"What is an API?",OUT_OF_DOMAIN
+"How does HTTP work?",OUT_OF_DOMAIN
+"What is JSON?",OUT_OF_DOMAIN
+"Explain authentication",OUT_OF_DOMAIN
+"What is OAuth?",OUT_OF_DOMAIN
+"How does encryption work?",OUT_OF_DOMAIN
+"What is cybersecurity?",OUT_OF_DOMAIN
+"Explain phishing",OUT_OF_DOMAIN
+"How do I protect my computer?",OUT_OF_DOMAIN
+"What is cloud computing?",OUT_OF_DOMAIN
+"Compare AWS and Azure",OUT_OF_DOMAIN
+"What is Google Cloud?",OUT_OF_DOMAIN
+"How does Kubernetes work?",OUT_OF_DOMAIN
+"What is a container in Docker?",OUT_OF_DOMAIN
+"Explain microservices",OUT_OF_DOMAIN
+"What is CI/CD?",OUT_OF_DOMAIN
+"How does Jenkins work?",OUT_OF_DOMAIN
+"What is Terraform?",OUT_OF_DOMAIN
+"How do I deploy a FastAPI application?",OUT_OF_DOMAIN
+"Explain Python virtual environments",OUT_OF_DOMAIN
+"How do I install a Python package?",OUT_OF_DOMAIN
+"What is pip?",OUT_OF_DOMAIN
+"What is uv?",OUT_OF_DOMAIN
+"Explain async programming",OUT_OF_DOMAIN
+"What is multithreading?",OUT_OF_DOMAIN
+"What is multiprocessing?",OUT_OF_DOMAIN
+"How does an operating system work?",OUT_OF_DOMAIN
+"What is Linux?",OUT_OF_DOMAIN
+"How do I use the Linux terminal?",OUT_OF_DOMAIN
+"Explain CPU and RAM",OUT_OF_DOMAIN
+"What is a GPU?",OUT_OF_DOMAIN
+"Why is my computer slow?",OUT_OF_DOMAIN
+"How do I free disk space?",OUT_OF_DOMAIN
+"What is cloud storage?",OUT_OF_DOMAIN
+"How do I upload files to Google Drive?",OUT_OF_DOMAIN
+"How does Gmail work?",OUT_OF_DOMAIN
+"How do I schedule a meeting?",OUT_OF_DOMAIN
+"What is Google Calendar?",OUT_OF_DOMAIN
+"How do I create a spreadsheet?",OUT_OF_DOMAIN
+"How do I use Excel?",OUT_OF_DOMAIN
+"How do I create a PowerPoint?",OUT_OF_DOMAIN
+"What is Microsoft Word?",OUT_OF_DOMAIN
+"Explain artificial neural networks",OUT_OF_DOMAIN
+"What is computer vision?",OUT_OF_DOMAIN
+"What is NLP?",OUT_OF_DOMAIN
+"Explain speech recognition",OUT_OF_DOMAIN
+"What is Whisper?",OUT_OF_DOMAIN
+"What is text to speech?",OUT_OF_DOMAIN
+"What is Edge TTS?",OUT_OF_DOMAIN
+"Explain reinforcement learning from human feedback",OUT_OF_DOMAIN
+"What is DPO?",OUT_OF_DOMAIN
+"What is GRPO?",OUT_OF_DOMAIN
+"How does PPO work?",OUT_OF_DOMAIN
+"What is semantic caching?",OUT_OF_DOMAIN
+"How does vector search work?",OUT_OF_DOMAIN
+"Explain reranking",OUT_OF_DOMAIN
+"What is Graph RAG?",OUT_OF_DOMAIN
+"What is hybrid retrieval?",OUT_OF_DOMAIN
+"How does BM25 work?",OUT_OF_DOMAIN
+"What is Chroma?",OUT_OF_DOMAIN
+"What is FAISS?",OUT_OF_DOMAIN
+"What is pgvector?",OUT_OF_DOMAIN
+"What is Neo4j?",OUT_OF_DOMAIN
+"Explain PostgreSQL indexing",OUT_OF_DOMAIN
+"How does Redis work?",OUT_OF_DOMAIN
+"What is semantic search?",OUT_OF_DOMAIN
+"Explain cosine distance",OUT_OF_DOMAIN
+"What is an embedding model?",OUT_OF_DOMAIN
+"How do sentence transformers work?",OUT_OF_DOMAIN
+"Explain transfer learning",OUT_OF_DOMAIN
+"What is fine tuning?",OUT_OF_DOMAIN
+"What is LoRA?",OUT_OF_DOMAIN
+"What is QLoRA?",OUT_OF_DOMAIN
+"Explain model quantization",OUT_OF_DOMAIN
+"What is vLLM?",OUT_OF_DOMAIN
+"How does inference work?",OUT_OF_DOMAIN
+"What is an AI agent?",OUT_OF_DOMAIN
+"How do multi-agent systems work?",OUT_OF_DOMAIN
+"Explain agent orchestration",OUT_OF_DOMAIN
+"What is an agent supervisor?",OUT_OF_DOMAIN
+"How does tool calling work?",OUT_OF_DOMAIN
+"Explain structured outputs",OUT_OF_DOMAIN
+"What is Pydantic?",OUT_OF_DOMAIN
+"How does FastAPI validation work?",OUT_OF_DOMAIN
+"Explain retry mechanisms",OUT_OF_DOMAIN
+"What is observability?",OUT_OF_DOMAIN
+"How does logging work?",OUT_OF_DOMAIN
+"Explain application monitoring",OUT_OF_DOMAIN
+"How do I build a chatbot?",OUT_OF_DOMAIN
+"How do I make an AI assistant?",OUT_OF_DOMAIN
+"Build me a chatbot",OUT_OF_DOMAIN
+"Create an AI application",OUT_OF_DOMAIN
+"Give me an AI project idea",OUT_OF_DOMAIN
+"What is the best AI model?",OUT_OF_DOMAIN
+"Which LLM should I use?",OUT_OF_DOMAIN
+"Which embedding model is best?",OUT_OF_DOMAIN
+"Compare different LLMs",OUT_OF_DOMAIN
+"Compare OpenAI and Gemini",OUT_OF_DOMAIN
+"Explain Claude models",OUT_OF_DOMAIN
+"What is a multimodal model?",OUT_OF_DOMAIN
+"How does image generation work?",OUT_OF_DOMAIN
+"How do diffusion models work?",OUT_OF_DOMAIN
+"What is computer vision used for?",OUT_OF_DOMAIN
+"Explain object detection",OUT_OF_DOMAIN
+"What is OCR?",OUT_OF_DOMAIN
+"How does speech recognition work?",OUT_OF_DOMAIN
+"What is a language model?",OUT_OF_DOMAIN
+"How are LLMs trained?",OUT_OF_DOMAIN
+"Explain pretraining",OUT_OF_DOMAIN
+"Explain supervised learning",OUT_OF_DOMAIN
+"What is unsupervised learning?",OUT_OF_DOMAIN
+"What is classification?",OUT_OF_DOMAIN
+"What is clustering?",OUT_OF_DOMAIN
+"Explain dimensionality reduction",OUT_OF_DOMAIN
+"What is PCA?",OUT_OF_DOMAIN
+"What is data preprocessing?",OUT_OF_DOMAIN
+"How do I clean a dataset?",OUT_OF_DOMAIN
+"How do I split a dataset?",OUT_OF_DOMAIN
+"Explain cross validation",OUT_OF_DOMAIN
+"What is overfitting?",OUT_OF_DOMAIN
+"What is underfitting?",OUT_OF_DOMAIN
+"Explain precision and recall",OUT_OF_DOMAIN
+"What is an F1 score?",OUT_OF_DOMAIN
+"How does a confusion matrix work?",OUT_OF_DOMAIN
+"What is your favorite movie?",OUT_OF_DOMAIN
+"Recommend me a movie",OUT_OF_DOMAIN
+"What's the best movie you've watched?",OUT_OF_DOMAIN
+"Suggest some good movies",OUT_OF_DOMAIN
+"Which movie should I watch tonight?",OUT_OF_DOMAIN
+"Tell me about the latest movies",OUT_OF_DOMAIN
+"What are the best action movies?",OUT_OF_DOMAIN
+"Recommend a comedy movie",OUT_OF_DOMAIN
+"Suggest a thriller movie",OUT_OF_DOMAIN
+"What's a good horror movie?",OUT_OF_DOMAIN
+"Recommend a science fiction movie",OUT_OF_DOMAIN
+"What are the best romantic movies?",OUT_OF_DOMAIN
+"Who is the best actor?",OUT_OF_DOMAIN
+"Who is the best actress?",OUT_OF_DOMAIN
+"Tell me about Bollywood movies",OUT_OF_DOMAIN
+"Tell me about Hollywood movies",OUT_OF_DOMAIN
+"What is the highest grossing movie?",OUT_OF_DOMAIN
+"Which movie won the Oscar?",OUT_OF_DOMAIN
+"Who won the Best Actor award?",OUT_OF_DOMAIN
+"Who won the Best Director award?",OUT_OF_DOMAIN
+"Tell me about Marvel movies",OUT_OF_DOMAIN
+"Tell me about DC movies",OUT_OF_DOMAIN
+"What is the Marvel Cinematic Universe?",OUT_OF_DOMAIN
+"Who is Batman?",OUT_OF_DOMAIN
+"Who is Superman?",OUT_OF_DOMAIN
+"Who is Spider-Man?",OUT_OF_DOMAIN
+"Tell me about Avengers",OUT_OF_DOMAIN
+"What is Star Wars?",OUT_OF_DOMAIN
+"What is Harry Potter?",OUT_OF_DOMAIN
+"Tell me about Lord of the Rings",OUT_OF_DOMAIN
+"Who is James Bond?",OUT_OF_DOMAIN
+"What movie should I watch with my friends?",OUT_OF_DOMAIN
+"Suggest a movie for the weekend",OUT_OF_DOMAIN
+"Is this movie worth watching?",OUT_OF_DOMAIN
+"Give me a movie recommendation",OUT_OF_DOMAIN
+"What are the top movies of all time?",OUT_OF_DOMAIN
+"Tell me some underrated movies",OUT_OF_DOMAIN
+"Which movies have the best ratings?",OUT_OF_DOMAIN
+"What is the IMDb rating of this movie?",OUT_OF_DOMAIN
+"Who directed this movie?",OUT_OF_DOMAIN
+"Who played the main character?",OUT_OF_DOMAIN
+"Tell me about this actor",OUT_OF_DOMAIN
+"What movies are coming this month?",OUT_OF_DOMAIN
+"Which movies are releasing this weekend?",OUT_OF_DOMAIN
+"Recommend an old classic movie",OUT_OF_DOMAIN
+"Suggest a family movie",OUT_OF_DOMAIN
+"Suggest something funny to watch",OUT_OF_DOMAIN
+"Recommend a documentary",OUT_OF_DOMAIN
+"What's a good series to watch?",OUT_OF_DOMAIN
+"Recommend a TV show",OUT_OF_DOMAIN
+"What is the best Netflix series?",OUT_OF_DOMAIN
+"Suggest something to watch on Netflix",OUT_OF_DOMAIN
+"Tell me about Stranger Things",OUT_OF_DOMAIN
+"Tell me about Game of Thrones",OUT_OF_DOMAIN
+"Who is the main character in Breaking Bad?",OUT_OF_DOMAIN
+"What is the best TV series of all time?",OUT_OF_DOMAIN
+"Recommend an anime",OUT_OF_DOMAIN
+"What is the best anime?",OUT_OF_DOMAIN
+"Tell me about Naruto",OUT_OF_DOMAIN
+"Tell me about One Piece",OUT_OF_DOMAIN
+"Who is Goku?",OUT_OF_DOMAIN
+"What is Dragon Ball?",OUT_OF_DOMAIN
+"Recommend some cartoons",OUT_OF_DOMAIN
+"What is your favorite song?",OUT_OF_DOMAIN
+"Recommend some music",OUT_OF_DOMAIN
+"Suggest songs for a workout",OUT_OF_DOMAIN
+"What's trending in music?",OUT_OF_DOMAIN
+"Who is the most popular singer?",OUT_OF_DOMAIN
+"Tell me about Taylor Swift",OUT_OF_DOMAIN
+"Tell me about Arijit Singh",OUT_OF_DOMAIN
+"Who is the best singer?",OUT_OF_DOMAIN
+"Recommend some Telugu songs",OUT_OF_DOMAIN
+"Recommend some Hindi songs",OUT_OF_DOMAIN
+"Recommend some English songs",OUT_OF_DOMAIN
+"What are the best songs of all time?",OUT_OF_DOMAIN
+"What is the most popular song right now?",OUT_OF_DOMAIN
+"Who composed this song?",OUT_OF_DOMAIN
+"Who is this singer?",OUT_OF_DOMAIN
+"What album should I listen to?",OUT_OF_DOMAIN
+"Recommend a playlist",OUT_OF_DOMAIN
+"Give me relaxing music",OUT_OF_DOMAIN
+"Suggest music for studying",OUT_OF_DOMAIN
+"Suggest music for driving",OUT_OF_DOMAIN
+"What's the latest album?",OUT_OF_DOMAIN
+"What is classical music?",OUT_OF_DOMAIN
+"Tell me about rock music",OUT_OF_DOMAIN
+"Tell me about hip hop",OUT_OF_DOMAIN
+"What is EDM?",OUT_OF_DOMAIN
+"Recommend some podcasts",OUT_OF_DOMAIN
+"What's a good podcast to listen to?",OUT_OF_DOMAIN
+"Who is the most famous YouTuber?",OUT_OF_DOMAIN
+"Recommend a YouTube channel",OUT_OF_DOMAIN
+"What's trending on YouTube?",OUT_OF_DOMAIN
+"Tell me about Instagram",OUT_OF_DOMAIN
+"How does Instagram work?",OUT_OF_DOMAIN
+"What's trending on social media?",OUT_OF_DOMAIN
+"Who is the most followed person on Instagram?",OUT_OF_DOMAIN
+"Who is the most subscribed YouTuber?",OUT_OF_DOMAIN
+"What's the latest celebrity news?",OUT_OF_DOMAIN
+"Tell me some celebrity news",OUT_OF_DOMAIN
+"Who are the most famous celebrities?",OUT_OF_DOMAIN
+"Tell me about famous actors",OUT_OF_DOMAIN
+"Tell me about famous actresses",OUT_OF_DOMAIN
+"Who is the richest celebrity?",OUT_OF_DOMAIN
+"What's happening in Hollywood?",OUT_OF_DOMAIN
+"Tell me about the entertainment industry",OUT_OF_DOMAIN
+"What is the capital of France?",OUT_OF_DOMAIN
+"What is the capital of Japan?",OUT_OF_DOMAIN
+"What is the capital of the United States?",OUT_OF_DOMAIN
+"What is the largest country in the world?",OUT_OF_DOMAIN
+"What is the smallest country in the world?",OUT_OF_DOMAIN
+"Which country has the largest population?",OUT_OF_DOMAIN
+"What is the population of China?",OUT_OF_DOMAIN
+"Where is Japan?",OUT_OF_DOMAIN
+"Where is Australia?",OUT_OF_DOMAIN
+"Where is Germany?",OUT_OF_DOMAIN
+"Where is France?",OUT_OF_DOMAIN
+"Where is the United States?",OUT_OF_DOMAIN
+"Where is Canada?",OUT_OF_DOMAIN
+"Tell me about Europe",OUT_OF_DOMAIN
+"Tell me about Asia",OUT_OF_DOMAIN
+"Tell me about Africa",OUT_OF_DOMAIN
+"Tell me about South America",OUT_OF_DOMAIN
+"What is the largest continent?",OUT_OF_DOMAIN
+"What is the smallest continent?",OUT_OF_DOMAIN
+"What is the largest ocean?",OUT_OF_DOMAIN
+"What is the deepest ocean?",OUT_OF_DOMAIN
+"Where is the Pacific Ocean?",OUT_OF_DOMAIN
+"Where is the Atlantic Ocean?",OUT_OF_DOMAIN
+"What is the tallest mountain?",OUT_OF_DOMAIN
+"Where is Mount Everest?",OUT_OF_DOMAIN
+"How tall is Mount Everest?",OUT_OF_DOMAIN
+"What is the longest river?",OUT_OF_DOMAIN
+"Where is the Amazon River?",OUT_OF_DOMAIN
+"What is the largest desert?",OUT_OF_DOMAIN
+"Where is the Sahara Desert?",OUT_OF_DOMAIN
+"Tell me about Antarctica",OUT_OF_DOMAIN
+"What is the North Pole?",OUT_OF_DOMAIN
+"What is the South Pole?",OUT_OF_DOMAIN
+"Where is the equator?",OUT_OF_DOMAIN
+"What is a volcano?",OUT_OF_DOMAIN
+"Where are the Himalayas?",OUT_OF_DOMAIN
+"Tell me about the Himalayas",OUT_OF_DOMAIN
+"What are the Seven Wonders of the World?",OUT_OF_DOMAIN
+"What is the population of Hyderabad?",OUT_OF_DOMAIN
+"What is Hyderabad famous for?",OUT_OF_DOMAIN
+"Where should I visit in Hyderabad?",OUT_OF_DOMAIN
+"What are the tourist places in Hyderabad?",OUT_OF_DOMAIN
+"What should I see in Tirupati?",OUT_OF_DOMAIN
+"Suggest places to visit in India",OUT_OF_DOMAIN
+"What are the best tourist destinations in India?",OUT_OF_DOMAIN
+"Plan a trip to Goa",OUT_OF_DOMAIN
+"Plan a trip to Hyderabad",OUT_OF_DOMAIN
+"Plan a trip to Kerala",OUT_OF_DOMAIN
+"Where should I go on vacation?",OUT_OF_DOMAIN
+"Suggest a honeymoon destination",OUT_OF_DOMAIN
+"Suggest a weekend trip",OUT_OF_DOMAIN
+"What are the best beaches in India?",OUT_OF_DOMAIN
+"What are the best hill stations in India?",OUT_OF_DOMAIN
+"Which country should I visit?",OUT_OF_DOMAIN
+"How do I get a passport?",OUT_OF_DOMAIN
+"How do I get a visa?",OUT_OF_DOMAIN
+"What documents do I need to travel?",OUT_OF_DOMAIN
+"How much does a flight ticket cost?",OUT_OF_DOMAIN
+"Find cheap flights",OUT_OF_DOMAIN
+"Which airline is best?",OUT_OF_DOMAIN
+"What is the best time to visit Goa?",OUT_OF_DOMAIN
+"Where can I stay in Hyderabad?",OUT_OF_DOMAIN
+"Recommend a hotel",OUT_OF_DOMAIN
+"Find a good restaurant",OUT_OF_DOMAIN
+"Recommend a restaurant near me",OUT_OF_DOMAIN
+"What should I eat in Hyderabad?",OUT_OF_DOMAIN
+"Where can I get good biryani?",OUT_OF_DOMAIN
+"What is the best biryani in India?",OUT_OF_DOMAIN
+"How do I make biryani?",OUT_OF_DOMAIN
+"Give me a pizza recipe",OUT_OF_DOMAIN
+"How do I make dosa?",OUT_OF_DOMAIN
+"How do I make idli?",OUT_OF_DOMAIN
+"How do I cook rice?",OUT_OF_DOMAIN
+"Give me a chicken recipe",OUT_OF_DOMAIN
+"Give me a vegetarian recipe",OUT_OF_DOMAIN
+"What should I cook today?",OUT_OF_DOMAIN
+"Suggest something for breakfast",OUT_OF_DOMAIN
+"What should I eat for lunch?",OUT_OF_DOMAIN
+"What should I eat for dinner?",OUT_OF_DOMAIN
+"Recommend healthy snacks",OUT_OF_DOMAIN
+"What is the best restaurant in Hyderabad?",OUT_OF_DOMAIN
+"Where can I get good coffee?",OUT_OF_DOMAIN
+"Recommend a cafe",OUT_OF_DOMAIN
+"What is the best dessert?",OUT_OF_DOMAIN
+"How do I bake a cake?",OUT_OF_DOMAIN
+"How do I make ice cream?",OUT_OF_DOMAIN
+"What is the most popular food in India?",OUT_OF_DOMAIN
+"Tell me about Indian cuisine",OUT_OF_DOMAIN
+"Tell me about Telugu cuisine",OUT_OF_DOMAIN
+"How do I lose weight?",OUT_OF_DOMAIN
+"How can I gain muscle?",OUT_OF_DOMAIN
+"Give me a gym workout",OUT_OF_DOMAIN
+"Give me a chest workout",OUT_OF_DOMAIN
+"How do I train my legs?",OUT_OF_DOMAIN
+"How many calories should I eat?",OUT_OF_DOMAIN
+"How much protein should I eat?",OUT_OF_DOMAIN
+"How much sleep do I need?",OUT_OF_DOMAIN
+"How can I improve my sleep?",OUT_OF_DOMAIN
+"Why am I tired?",OUT_OF_DOMAIN
+"How can I reduce stress?",OUT_OF_DOMAIN
+"How can I meditate?",OUT_OF_DOMAIN
+"What is yoga?",OUT_OF_DOMAIN
+"Give me a yoga routine",OUT_OF_DOMAIN
+"How do I build muscle?",OUT_OF_DOMAIN
+"How do I lose belly fat?",OUT_OF_DOMAIN
+"How many steps should I walk?",OUT_OF_DOMAIN
+"Is running good for health?",OUT_OF_DOMAIN
+"What is the best exercise?",OUT_OF_DOMAIN
+"How often should I exercise?",OUT_OF_DOMAIN
+"What is the solar system?",OUT_OF_DOMAIN
+"How many planets are there?",OUT_OF_DOMAIN
+"What is the closest planet to the Sun?",OUT_OF_DOMAIN
+"What is the largest planet?",OUT_OF_DOMAIN
+"What is the smallest planet?",OUT_OF_DOMAIN
+"What is the hottest planet?",OUT_OF_DOMAIN
+"What is the coldest planet?",OUT_OF_DOMAIN
+"Why does the Earth rotate?",OUT_OF_DOMAIN
+"Why does the Earth revolve around the Sun?",OUT_OF_DOMAIN
+"How old is the Earth?",OUT_OF_DOMAIN
+"How old is the universe?",OUT_OF_DOMAIN
+"How big is the universe?",OUT_OF_DOMAIN
+"Are there aliens?",OUT_OF_DOMAIN
+"Is there life on Mars?",OUT_OF_DOMAIN
+"Tell me about Mars",OUT_OF_DOMAIN
+"Tell me about Jupiter",OUT_OF_DOMAIN
+"Tell me about Saturn",OUT_OF_DOMAIN
+"Why does Saturn have rings?",OUT_OF_DOMAIN
+"Tell me about the Moon",OUT_OF_DOMAIN
+"Why does the Moon change shape?",OUT_OF_DOMAIN
+"What causes an eclipse?",OUT_OF_DOMAIN
+"What is a solar eclipse?",OUT_OF_DOMAIN
+"What is a lunar eclipse?",OUT_OF_DOMAIN
+"What is a black hole?",OUT_OF_DOMAIN
+"How are stars formed?",OUT_OF_DOMAIN
+"What is a galaxy?",OUT_OF_DOMAIN
+"What is the Milky Way?",OUT_OF_DOMAIN
+"What is a supernova?",OUT_OF_DOMAIN
+"How do rockets work?",OUT_OF_DOMAIN
+"How do astronauts live in space?",OUT_OF_DOMAIN
+"How do astronauts sleep?",OUT_OF_DOMAIN
+"What does NASA do?",OUT_OF_DOMAIN
+"Tell me about SpaceX",OUT_OF_DOMAIN
+"When is the next space mission?",OUT_OF_DOMAIN
+"Who was the first person on the Moon?",OUT_OF_DOMAIN
+"Who was the first person in space?",OUT_OF_DOMAIN
+"Tell me about the Apollo missions",OUT_OF_DOMAIN
+"Who won the cricket match?",OUT_OF_DOMAIN
+"Who is the best cricketer?",OUT_OF_DOMAIN
+"Who is the best batsman?",OUT_OF_DOMAIN
+"Who is the best bowler?",OUT_OF_DOMAIN
+"Who is the fastest bowler?",OUT_OF_DOMAIN
+"Tell me about Virat Kohli",OUT_OF_DOMAIN
+"Tell me about MS Dhoni",OUT_OF_DOMAIN
+"Tell me about Rohit Sharma",OUT_OF_DOMAIN
+"Who is Sachin Tendulkar?",OUT_OF_DOMAIN
+"What is the IPL?",OUT_OF_DOMAIN
+"Which IPL team is the best?",OUT_OF_DOMAIN
+"When is the next IPL match?",OUT_OF_DOMAIN
+"Who won the IPL last year?",OUT_OF_DOMAIN
+"What is the cricket World Cup?",OUT_OF_DOMAIN
+"Who won the World Cup?",OUT_OF_DOMAIN
+"What is the current cricket score?",OUT_OF_DOMAIN
+"Explain the rules of cricket",OUT_OF_DOMAIN
+"How does a cricket match work?",OUT_OF_DOMAIN
+"Who is the best football player?",OUT_OF_DOMAIN
+"Who won the football World Cup?",OUT_OF_DOMAIN
+"What is the FIFA World Cup?",OUT_OF_DOMAIN
+"Tell me about Lionel Messi",OUT_OF_DOMAIN
+"Tell me about Cristiano Ronaldo",OUT_OF_DOMAIN
+"Which football team is the best?",OUT_OF_DOMAIN
+"What's the football score?",OUT_OF_DOMAIN
+"Explain the rules of football",OUT_OF_DOMAIN
+"Who is the fastest runner?",OUT_OF_DOMAIN
+"Tell me about the Olympics",OUT_OF_DOMAIN
+"When are the next Olympics?",OUT_OF_DOMAIN
+"Who won the gold medal?",OUT_OF_DOMAIN
+"What is Formula One?",OUT_OF_DOMAIN
+"Who is the best F1 driver?",OUT_OF_DOMAIN
+"Tell me about Formula One racing",OUT_OF_DOMAIN
+"Who won the latest race?",OUT_OF_DOMAIN
+"What is tennis?",OUT_OF_DOMAIN
+"Who is the best tennis player?",OUT_OF_DOMAIN
+"Who won Wimbledon?",OUT_OF_DOMAIN
+"Tell me about the NBA",OUT_OF_DOMAIN
+"Who is the best basketball player?",OUT_OF_DOMAIN
+"Who won the NBA championship?",OUT_OF_DOMAIN
+"Who is the richest person in the world?",OUT_OF_DOMAIN
+"What is the stock market?",OUT_OF_DOMAIN
+"Should I buy stocks?",OUT_OF_DOMAIN
+"Should I invest in Bitcoin?",OUT_OF_DOMAIN
+"What is cryptocurrency?",OUT_OF_DOMAIN
+"How does Bitcoin work?",OUT_OF_DOMAIN
+"What is Ethereum?",OUT_OF_DOMAIN
+"What is the price of gold?",OUT_OF_DOMAIN
+"What is inflation?",OUT_OF_DOMAIN
+"What is GDP?",OUT_OF_DOMAIN
+"What is the economy?",OUT_OF_DOMAIN
+"Explain personal finance",OUT_OF_DOMAIN
+"How do I save money?",OUT_OF_DOMAIN
+"How do I create a budget?",OUT_OF_DOMAIN
+"What is a mutual fund?",OUT_OF_DOMAIN
+"Which mutual fund should I choose?",OUT_OF_DOMAIN
+"How does a credit card work?",OUT_OF_DOMAIN
+"How do I apply for a loan?",OUT_OF_DOMAIN
+"What is a bank account?",OUT_OF_DOMAIN
+"How do I open a bank account?",OUT_OF_DOMAIN
+"What is insurance?",OUT_OF_DOMAIN
+"How does health insurance work?",OUT_OF_DOMAIN
+"What is life insurance?",OUT_OF_DOMAIN
+"Which phone should I buy?",OUT_OF_DOMAIN
+"Which laptop should I buy?",OUT_OF_DOMAIN
+"Recommend a smartphone",OUT_OF_DOMAIN
+"Recommend wireless earbuds",OUT_OF_DOMAIN
+"Which headphones are best?",OUT_OF_DOMAIN
+"Which TV should I buy?",OUT_OF_DOMAIN
+"Which smartwatch is best?",OUT_OF_DOMAIN
+"Compare iPhone and Samsung phones",OUT_OF_DOMAIN
+"What is the best Android phone?",OUT_OF_DOMAIN
+"What is the latest iPhone?",OUT_OF_DOMAIN
+"How much does an iPhone cost?",OUT_OF_DOMAIN
+"How do I connect my Bluetooth earbuds?",OUT_OF_DOMAIN
+"Why is my Bluetooth disconnecting?",OUT_OF_DOMAIN
+"Why is my WiFi slow?",OUT_OF_DOMAIN
+"How do I fix my laptop?",OUT_OF_DOMAIN
+"Why is my phone overheating?",OUT_OF_DOMAIN
+"Why is my phone battery draining?",OUT_OF_DOMAIN
+"How do I reset my phone?",OUT_OF_DOMAIN
+"How do I install Windows?",OUT_OF_DOMAIN
+"How do I update my computer?",OUT_OF_DOMAIN
+"How do I free up storage?",OUT_OF_DOMAIN
+"How do I recover deleted files?",OUT_OF_DOMAIN
+"What is Google?",OUT_OF_DOMAIN
+"What is Microsoft?",OUT_OF_DOMAIN
+"What is Apple?",OUT_OF_DOMAIN
+"What is Amazon?",OUT_OF_DOMAIN
+"How does Google Maps work?",OUT_OF_DOMAIN
+"How does Gmail work?",OUT_OF_DOMAIN
+"How does WhatsApp work?",OUT_OF_DOMAIN
+"How do I create an Instagram account?",OUT_OF_DOMAIN
+"How do I use Facebook?",OUT_OF_DOMAIN
+"How do I create a YouTube channel?",OUT_OF_DOMAIN
+"How does Spotify work?",OUT_OF_DOMAIN
+"What is Netflix?",OUT_OF_DOMAIN
+"What is machine learning?",OUT_OF_DOMAIN
+"Explain machine learning to me",OUT_OF_DOMAIN
+"How does machine learning work?",OUT_OF_DOMAIN
+"What is a learning model?",OUT_OF_DOMAIN
+"How do I train a machine learning model?",OUT_OF_DOMAIN
+"Which machine learning algorithm is best?",OUT_OF_DOMAIN
+"What is a production environment?",OUT_OF_DOMAIN
+"How do I deploy a model to production?",OUT_OF_DOMAIN
+"What is production data?",OUT_OF_DOMAIN
+"How do I move an application to production?",OUT_OF_DOMAIN
+"What is a production server?",OUT_OF_DOMAIN
+"Why did my application fail?",OUT_OF_DOMAIN
+"Why did my Python program fail?",OUT_OF_DOMAIN
+"Why did my API fail?",OUT_OF_DOMAIN
+"Why did my database connection fail?",OUT_OF_DOMAIN
+"Why did my code stop working?",OUT_OF_DOMAIN
+"What causes software failures?",OUT_OF_DOMAIN
+"How do I debug a software failure?",OUT_OF_DOMAIN
+"What is system failure?",OUT_OF_DOMAIN
+"How do I troubleshoot a computer?",OUT_OF_DOMAIN
+"Why did my computer shut down?",OUT_OF_DOMAIN
+"Why did my laptop suddenly stop?",OUT_OF_DOMAIN
+"Why is my phone shutting down?",OUT_OF_DOMAIN
+"Why is my server down?",OUT_OF_DOMAIN
+"Why is my website down?",OUT_OF_DOMAIN
+"Why is my application unavailable?",OUT_OF_DOMAIN
+"Analyze my server downtime",OUT_OF_DOMAIN
+"Analyze website downtime",OUT_OF_DOMAIN
+"Show my API downtime",OUT_OF_DOMAIN
+"Why is my internet connection unstable?",OUT_OF_DOMAIN
+"Why did my network go down?",OUT_OF_DOMAIN
+"Analyze my network failures",OUT_OF_DOMAIN
+"How do I monitor server health?",OUT_OF_DOMAIN
+"What is server monitoring?",OUT_OF_DOMAIN
+"How does system monitoring work?",OUT_OF_DOMAIN
+"Explain application monitoring",OUT_OF_DOMAIN
+"What is aircraft manufacturing?",OUT_OF_DOMAIN
+"How are aircraft wings designed?",OUT_OF_DOMAIN
+"How are plane wings shaped?",OUT_OF_DOMAIN
+"What materials are used in aircraft wings?",OUT_OF_DOMAIN
+"How does an airplane fly?",OUT_OF_DOMAIN
+"How does a wing generate lift?",OUT_OF_DOMAIN
+"What is an aircraft wing?",OUT_OF_DOMAIN
+"Explain aircraft aerodynamics",OUT_OF_DOMAIN
+"What is wing design?",OUT_OF_DOMAIN
+"How are airplanes manufactured?",OUT_OF_DOMAIN
+"Who manufactures aircraft?",OUT_OF_DOMAIN
+"What is Boeing?",OUT_OF_DOMAIN
+"What is Airbus?",OUT_OF_DOMAIN
+"Tell me about aircraft engineering",OUT_OF_DOMAIN
+"Explain aerospace engineering",OUT_OF_DOMAIN
+"How does an aircraft engine work?",OUT_OF_DOMAIN
+"What is aircraft maintenance?",OUT_OF_DOMAIN
+"How often are airplanes maintained?",OUT_OF_DOMAIN
+"Why do airplanes experience turbulence?",OUT_OF_DOMAIN
+"How high can an airplane fly?",OUT_OF_DOMAIN
+"How fast can an airplane fly?",OUT_OF_DOMAIN
+"What is the largest airplane?",OUT_OF_DOMAIN
+"What is the fastest aircraft?",OUT_OF_DOMAIN
+"Tell me about fighter jets",OUT_OF_DOMAIN
+"How does a jet engine work?",OUT_OF_DOMAIN
+"What is a production line?",OUT_OF_DOMAIN
+"How does a factory production line work?",OUT_OF_DOMAIN
+"What is manufacturing?",OUT_OF_DOMAIN
+"Explain manufacturing processes",OUT_OF_DOMAIN
+"What is industrial automation?",OUT_OF_DOMAIN
+"What is a manufacturing plant?",OUT_OF_DOMAIN
+"How does factory automation work?",OUT_OF_DOMAIN
+"What is predictive maintenance?",OUT_OF_DOMAIN
+"Explain predictive maintenance",OUT_OF_DOMAIN
+"What is preventive maintenance?",OUT_OF_DOMAIN
+"What is industrial IoT?",OUT_OF_DOMAIN
+"What are industrial sensors?",OUT_OF_DOMAIN
+"How do temperature sensors work?",OUT_OF_DOMAIN
+"How does a pressure sensor work?",OUT_OF_DOMAIN
+"What is a PLC?",OUT_OF_DOMAIN
+"Explain SCADA",OUT_OF_DOMAIN
+"What is robotics?",OUT_OF_DOMAIN
+"How do industrial robots work?",OUT_OF_DOMAIN
+"What is a robotic arm?",OUT_OF_DOMAIN
+"How does automation work?",OUT_OF_DOMAIN
+"What is a digital twin?",OUT_OF_DOMAIN
+"Explain digital twins",OUT_OF_DOMAIN
+"What is an industrial digital twin?",OUT_OF_DOMAIN
+"What is IoT?",OUT_OF_DOMAIN
+"How does IoT work?",OUT_OF_DOMAIN
+"What is an industrial machine?",OUT_OF_DOMAIN
+"What is machine health monitoring?",OUT_OF_DOMAIN
+"What is equipment monitoring?",OUT_OF_DOMAIN
+"Explain equipment maintenance",OUT_OF_DOMAIN
+"How does equipment maintenance work?",OUT_OF_DOMAIN
+"What is downtime?",OUT_OF_DOMAIN
+"What does downtime mean in manufacturing?",OUT_OF_DOMAIN
+"How is downtime calculated?",OUT_OF_DOMAIN
+"What is machine availability?",OUT_OF_DOMAIN
+"How is availability calculated?",OUT_OF_DOMAIN
+"What is MTBF?",OUT_OF_DOMAIN
+"What is MTTR?",OUT_OF_DOMAIN
+"Explain mean time between failures",OUT_OF_DOMAIN
+"Explain mean time to repair",OUT_OF_DOMAIN
+"What is OEE?",OUT_OF_DOMAIN
+"How is OEE calculated?",OUT_OF_DOMAIN
+"What is a failure rate?",OUT_OF_DOMAIN
+"How is failure rate calculated?",OUT_OF_DOMAIN
+"What is reliability engineering?",OUT_OF_DOMAIN
+"Explain reliability engineering",OUT_OF_DOMAIN
+"What is root cause analysis?",OUT_OF_DOMAIN
+"How does root cause analysis work?",OUT_OF_DOMAIN
+"What is fault diagnosis?",OUT_OF_DOMAIN
+"Explain fault detection",OUT_OF_DOMAIN
+"What is anomaly detection?",OUT_OF_DOMAIN
+"How does anomaly detection work?",OUT_OF_DOMAIN
+"What is predictive analytics?",OUT_OF_DOMAIN
+"Explain predictive analytics",OUT_OF_DOMAIN
+"What is time series forecasting?",OUT_OF_DOMAIN
+"How does time series forecasting work?",OUT_OF_DOMAIN
+"What is sensor data?",OUT_OF_DOMAIN
+"How do I analyze sensor data?",OUT_OF_DOMAIN
+"What is equipment data?",OUT_OF_DOMAIN
+"How do I visualize production data?",OUT_OF_DOMAIN
+"How do I create a production dashboard?",OUT_OF_DOMAIN
+"How do I build a manufacturing dashboard?",OUT_OF_DOMAIN
+"How do I design a factory monitoring system?",OUT_OF_DOMAIN
+"Build me a predictive maintenance system",OUT_OF_DOMAIN
+"How do I build an IoT monitoring application?",OUT_OF_DOMAIN
+"How do I collect sensor data?",OUT_OF_DOMAIN
+"How do I store industrial data?",OUT_OF_DOMAIN
+"How do I visualize sensor readings?",OUT_OF_DOMAIN
+"What is aircraft data?",OUT_OF_DOMAIN
+"How do I analyze flight data?",OUT_OF_DOMAIN
+"What is flight data analysis?",OUT_OF_DOMAIN
+"How do aircraft sensors work?",OUT_OF_DOMAIN
+"How does aircraft telemetry work?",OUT_OF_DOMAIN
+"What is aircraft telemetry?",OUT_OF_DOMAIN
+"Analyze aircraft flight data",OUT_OF_DOMAIN
+"Analyze airplane performance",OUT_OF_DOMAIN
+"Why did the airplane engine fail?",OUT_OF_DOMAIN
+"Why did an aircraft engine stop?",OUT_OF_DOMAIN
+"Why did a flight get delayed?",OUT_OF_DOMAIN
+"Why was my flight cancelled?",OUT_OF_DOMAIN
+"Why did the aircraft have a technical issue?",OUT_OF_DOMAIN
+"How do pilots handle engine failures?",OUT_OF_DOMAIN
+"What happens when an aircraft loses an engine?",OUT_OF_DOMAIN
+"How does an aircraft emergency system work?",OUT_OF_DOMAIN
+"Why did the airplane lose altitude?",OUT_OF_DOMAIN
+"How does aircraft navigation work?",OUT_OF_DOMAIN
+"How does an aircraft autopilot work?",OUT_OF_DOMAIN
+"What is aircraft navigation?",OUT_OF_DOMAIN
+"What is aviation?",OUT_OF_DOMAIN
+"Explain aviation safety",OUT_OF_DOMAIN
+"What are aircraft safety regulations?",OUT_OF_DOMAIN
+"What is the history of aviation?",OUT_OF_DOMAIN
+"Who invented the airplane?",OUT_OF_DOMAIN
+"When was the first airplane built?",OUT_OF_DOMAIN
+"Who invented the jet engine?",OUT_OF_DOMAIN
+"Tell me about the Wright brothers",OUT_OF_DOMAIN

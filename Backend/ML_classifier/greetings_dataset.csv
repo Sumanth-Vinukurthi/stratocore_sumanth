@@ -1,0 +1,438 @@
+query,label
+Hi,GREETING
+Hello,GREETING
+Hey,GREETING
+Hi there,GREETING
+Hello there,GREETING
+Good morning,GREETING
+Good afternoon,GREETING
+Good evening,GREETING
+Hey there,GREETING
+Hello there,GREETING
+How are you?,GREETING
+How are you doing?,GREETING
+What's up?,GREETING
+How's it going?,GREETING
+Nice to meet you,GREETING
+Good to see you,GREETING
+Are you there?,GREETING
+Can we talk?,GREETING
+Can we chat?,GREETING
+Let's chat,GREETING
+Let's talk,GREETING
+I want to chat,GREETING
+I want to talk to you,GREETING
+Just saying hello,GREETING
+Just wanted to say hi,GREETING
+I'm back,GREETING
+Hi again,GREETING
+Hello again,GREETING
+Hey again,GREETING
+Hey assistant,GREETING
+Hello assistant,GREETING
+Hi assistant,GREETING
+Hey AI,GREETING
+Hello AI,GREETING
+Hi AI,GREETING
+Hey chatbot,GREETING
+Hello chatbot,GREETING
+Hi chatbot,GREETING
+Hey bot,GREETING
+Hello bot,GREETING
+Hi bot,GREETING
+Good morning assistant,GREETING
+Good afternoon assistant,GREETING
+Good evening assistant,GREETING
+"Hey, how are you?",GREETING
+"Hi, how are you?",GREETING
+"Hello, how are you?",GREETING
+"Hey, what's up?",GREETING
+"Hi, what's up?",GREETING
+"Hello, what's up?",GREETING
+Hope you're doing well,GREETING
+How is everything?,GREETING
+How's everything going?,GREETING
+How have you been?,GREETING
+How are you today?,GREETING
+What's going on?,GREETING
+What are you up to?,GREETING
+Are you online?,GREETING
+Are you available?,GREETING
+Can you help me?,GREETING
+"Hello, can you help me?",GREETING
+"Hi, can you help me?",GREETING
+"Hey, can you help me?",GREETING
+Can you hear me?,GREETING
+Can you talk to me?,GREETING
+Let's have a chat,GREETING
+Let's have a conversation,GREETING
+"Hello, let's chat",GREETING
+"Hi, let's chat",GREETING
+"Hey, let's chat",GREETING
+"Hello, let's talk",GREETING
+"Hi, let's talk",GREETING
+"Hey, let's talk",GREETING
+Yo,GREETING
+Yo there,GREETING
+Heyyy,GREETING
+Heyy,GREETING
+Hii,GREETING
+Hiii,GREETING
+Helloo,GREETING
+Helo,GREETING
+Hii there,GREETING
+Hey!,GREETING
+Hello!,GREETING
+Hi!,GREETING
+Good morning!,GREETING
+Good evening!,GREETING
+Good afternoon!,GREETING
+Thanks,GREETING
+Thank you,GREETING
+Thanks a lot,GREETING
+Thank you so much,GREETING
+Appreciate it,GREETING
+Much appreciated,GREETING
+Goodbye,GREETING
+Bye,GREETING
+Bye bye,GREETING
+See you,GREETING
+See you later,GREETING
+Talk to you later,GREETING
+Have a good day,GREETING
+Have a nice day,GREETING
+Good night,GREETING
+Take care,GREETING
+"Hey, how are you?",GREETING
+I just joined,GREETING
+I'm here to chat,GREETING
+I wanted to drop by,GREETING
+Just checking in,GREETING
+I'm checking in,GREETING
+Hope everything is going well,GREETING
+Hope you're having a good day,GREETING
+I hope you're doing well,GREETING
+Nice to have you here,GREETING
+Good to be here,GREETING
+Glad you're here,GREETING
+Glad to be talking to you,GREETING
+It's good to talk to you,GREETING
+It's nice talking to you,GREETING
+Happy to be here,GREETING
+I'm glad to be here,GREETING
+Good to have you around,GREETING
+Pleasure to meet you,GREETING
+Pleased to meet you,GREETING
+It's a pleasure to meet you,GREETING
+How's everything on your end?,GREETING
+How are things with you?,GREETING
+How has your day been?,GREETING
+How's your day going so far?,GREETING
+How have things been?,GREETING
+How's life going?,GREETING
+How are things treating you?,GREETING
+How's everything with you?,GREETING
+Everything good?,GREETING
+All good?,GREETING
+You doing okay?,GREETING
+Doing alright?,GREETING
+Everything going alright?,GREETING
+How's it going so far?,GREETING
+How's your day treating you?,GREETING
+What's happening?,GREETING
+What's new?,GREETING
+Anything new?,GREETING
+What's going on with you?,GREETING
+What's happening today?,GREETING
+How's everything today?,GREETING
+How are things today?,GREETING
+How's your evening going?,GREETING
+How's your morning going?,GREETING
+How's your afternoon going?,GREETING
+Hope your morning is going well,GREETING
+Hope your afternoon is going well,GREETING
+Hope your evening is going well,GREETING
+Wishing you a good morning,GREETING
+Wishing you a good day,GREETING
+Wishing you a pleasant evening,GREETING
+I hope your day is going well,GREETING
+I hope everything is fine,GREETING
+Hope everything is fine,GREETING
+Hope all is well,GREETING
+I hope all is well,GREETING
+Just dropping in to say hello,GREETING
+Just dropping by,GREETING
+I thought I'd say hello,GREETING
+I thought I'd check in,GREETING
+I wanted to say hello,GREETING
+I wanted to say hi,GREETING
+Stopping by to say hello,GREETING
+Stopping by to say hi,GREETING
+Just checking whether you're around,GREETING
+Checking if you're available,GREETING
+Checking if you're around,GREETING
+I was wondering if you're around,GREETING
+Are you around right now?,GREETING
+Are you available right now?,GREETING
+Are you with me?,GREETING
+Can we have a quick chat?,GREETING
+Mind having a chat?,GREETING
+Fancy a quick chat?,GREETING
+Up for a conversation?,GREETING
+Do you feel like chatting?,GREETING
+I'd like to have a conversation,GREETING
+I'd like to chat,GREETING
+I feel like chatting,GREETING
+Let's have a quick conversation,GREETING
+Let's catch up,GREETING
+Can we catch up?,GREETING
+Good to catch up with you,GREETING
+It's good having you here,GREETING
+I'm glad we can talk,GREETING
+Glad I found you,GREETING
+Good to have someone to talk to,GREETING
+I was looking for you,GREETING
+There you are,GREETING
+"Ah, you're here",GREETING
+"Oh, you're here",GREETING
+Looks like you're available,GREETING
+I see you're online,GREETING
+Looks like you're online,GREETING
+Nice seeing you again,GREETING
+Good to see you again,GREETING
+It's been a while,GREETING
+Long time no see,GREETING
+Back again,GREETING
+Here again,GREETING
+I'm back again,GREETING
+Hii how are you,GREETING
+Heyy whats up,GREETING
+helo there,GREETING
+hii assistant,GREETING
+hey hows everything,GREETING
+good mornin,GREETING
+gud morning,GREETING
+hello theree,GREETING
+hey buddy how are things,GREETING
+hi there how is it going,GREETING
+"I've got some time to chat",GREETING
+"I've come to have a chat",GREETING
+"I thought we could talk",GREETING
+"I'd like to talk for a bit",GREETING
+"I feel like having a conversation",GREETING
+"I came back for another chat",GREETING
+"Here for a quick conversation",GREETING
+"Just here for a little chat",GREETING
+"I'd like to speak with you",GREETING
+"I'd like to have a word with you",GREETING
+"Can we have a little conversation?",GREETING
+"Do you have a moment?",GREETING
+"Got a minute to chat?",GREETING
+"Do you have some time?",GREETING
+"Is now a good time to talk?",GREETING
+"Is this a good time to chat?",GREETING
+"Can I have a moment of your time?",GREETING
+"Mind if we talk for a while?",GREETING
+"Can I hang around for a bit?",GREETING
+"Are you free right now?",GREETING
+"Are you around at the moment?",GREETING
+"Are you still here?",GREETING
+"Did I catch you at a good time?",GREETING
+"Hope I didn't interrupt",GREETING
+"Sorry to bother you",GREETING
+"Hope I'm not disturbing you",GREETING
+"Thanks for being here",GREETING
+"Good to have someone here",GREETING
+"Nice having you around",GREETING
+"Glad I could find you",GREETING
+"Happy to see you",GREETING
+"Always nice to talk to you",GREETING
+"Good talking to you again",GREETING
+"Nice chatting with you again",GREETING
+"It's nice having a chat with you",GREETING
+"It's good catching up",GREETING
+"Feels good to be back",GREETING
+"Back here once again",GREETING
+"Made it back",GREETING
+"I'm here once more",GREETING
+"I've returned",GREETING
+"Back for another conversation",GREETING
+"Just came back",GREETING
+"Checking back in",GREETING
+"Checking in once again",GREETING
+"Here I am again",GREETING
+"Look who's back",GREETING
+"Guess who's back",GREETING
+"Back at it again",GREETING
+"Starting another chat",GREETING
+"Ready for a conversation",GREETING
+"Ready to chat",GREETING
+"I'm ready to talk",GREETING
+"I'm in the mood to chat",GREETING
+"I'm up for a chat",GREETING
+"I'm here and ready",GREETING
+"Let's spend a little time chatting",GREETING
+"Let's talk for a moment",GREETING
+"Let's have a friendly chat",GREETING
+"Let's have a quick talk",GREETING
+"Mind if I chat with you?",GREETING
+"Would you like to chat?",GREETING
+"Can we talk for a minute?",GREETING
+"Can we talk for a moment?",GREETING
+"Can we have a quick talk?",GREETING
+"Could we have a conversation?",GREETING
+"Would you mind chatting?",GREETING
+"Are you in the mood for a chat?",GREETING
+"Fancy talking for a bit?",GREETING
+"Up for a little conversation?",GREETING
+"Free for a quick chat?",GREETING
+"Got time for me?",GREETING
+"Can I keep you company for a while?",GREETING
+"Mind keeping me company?",GREETING
+"Let's spend some time together",GREETING
+"Good to have you back",GREETING
+"Welcome back",GREETING
+"Welcome",GREETING
+"Glad to be back",GREETING
+"Nice to be back",GREETING
+"Happy to be back",GREETING
+"Back after a short break",GREETING
+"I've been away for a while",GREETING
+"It's been some time",GREETING
+"Feels like it's been ages",GREETING
+"Haven't talked in a while",GREETING
+"We haven't chatted in a while",GREETING
+"Long time since we talked",GREETING
+"Nice to reconnect",GREETING
+"Good to reconnect",GREETING
+"Happy to reconnect",GREETING
+"Nice catching up again",GREETING
+"Good catching up again",GREETING
+"Hope things have been good",GREETING
+"Hope life has been treating you well",GREETING
+"Hope everything's been okay",GREETING
+"Hope you've had a good day",GREETING
+"Hope your day is treating you kindly",GREETING
+"How's your day treating you?",GREETING
+"How's everything been lately?",GREETING
+"How have things been lately?",GREETING
+"How have you been lately?",GREETING
+"How's everything going these days?",GREETING
+"How are things going these days?",GREETING
+"How's life been lately?",GREETING
+"How's life treating you?",GREETING
+"Everything going smoothly?",GREETING
+"Things going well?",GREETING
+"Everything alright with you?",GREETING
+"All well on your side?",GREETING
+"All okay with you?",GREETING
+"Doing well today?",GREETING
+"Feeling good today?",GREETING
+"Having a good day?",GREETING
+"Having a nice day?",GREETING
+"How's your morning been?",GREETING
+"How's your afternoon been?",GREETING
+"How's your evening been?",GREETING
+"How's your night going?",GREETING
+"How has your morning started?",GREETING
+"How's the morning treating you?",GREETING
+"Hope you're having a nice morning",GREETING
+"Hope you're having a nice afternoon",GREETING
+"Hope you're having a nice evening",GREETING
+"Hope you're enjoying your day",GREETING
+"Hope today is treating you well",GREETING
+"Sending you good vibes",GREETING
+"Just stopping in",GREETING
+"Just popping in",GREETING
+"Just dropping in",GREETING
+"Just checking in with you",GREETING
+"Just stopping by for a moment",GREETING
+"Just popping by to chat",GREETING
+"Just dropping by for a chat",GREETING
+"Just wanted to drop in",GREETING
+"I decided to stop by",GREETING
+"I thought I'd drop in",GREETING
+"I thought I'd stop by",GREETING
+"Just passing through",GREETING
+"Passing by to say hello",GREETING
+"Stopping by for a quick chat",GREETING
+"Popping in for a quick chat",GREETING
+"Just wanted some company",GREETING
+"Just looking for someone to talk to",GREETING
+"I was in the mood for a chat",GREETING
+"I felt like talking",GREETING
+"I felt like chatting",GREETING
+"I wanted some conversation",GREETING
+"I was hoping to chat",GREETING
+"I was hoping you'd be around",GREETING
+"I hoped you'd be online",GREETING
+"Glad you're available",GREETING
+"Good to know you're around",GREETING
+"Nice knowing you're here",GREETING
+"Great to have you here",GREETING
+"Good seeing you here",GREETING
+"Happy to find you online",GREETING
+"Nice finding you here",GREETING
+"Good to find you available",GREETING
+"Looks like you're around",GREETING
+"Looks like you're free",GREETING
+"Seems like you're available",GREETING
+"I see you're here",GREETING
+"I see you're around",GREETING
+"Looks like we can chat",GREETING
+"Seems like a good time to talk",GREETING
+"Seems like we can have a chat",GREETING
+"Shall we chat?",GREETING
+"Shall we talk?",GREETING
+"Shall we have a conversation?",GREETING
+"Care for a chat?",GREETING
+"Care for a conversation?",GREETING
+"Want to have a quick chat?",GREETING
+"Want to talk for a bit?",GREETING
+"Want to catch up?",GREETING
+"Would you like some company?",GREETING
+"Would you like to talk?",GREETING
+"Would you like to have a chat?",GREETING
+"Could we chat for a while?",GREETING
+"Could we talk for a bit?",GREETING
+"Can we spend a little time chatting?",GREETING
+"Let's catch up for a minute",GREETING
+"Let's catch up for a while",GREETING
+"Let's reconnect",GREETING
+"Let's start a conversation",GREETING
+"Let's get chatting",GREETING
+"Let's have a friendly conversation",GREETING
+"Let's talk a little",GREETING
+"Let's chat a little",GREETING
+"Let's just chat",GREETING
+"Let's just talk",GREETING
+"Just here to say hello",GREETING
+"Stopping by to greet you",GREETING
+"Here to say hi",GREETING
+"Just wanted to greet you",GREETING
+"Thought I'd come say hello",GREETING
+"Thought I'd come say hi",GREETING
+"Coming by to say hello",GREETING
+"Coming by to say hi",GREETING
+"Sending a quick hello",GREETING
+"Sending you a quick hello",GREETING
+"Here's a quick hello",GREETING
+"Just a quick hello",GREETING
+"Just a quick hi",GREETING
+"A quick hello from me",GREETING
+"A quick hi from me",GREETING
+"Hello from my side",GREETING
+"Greetings from my side",GREETING
+"Sending greetings",GREETING
+"Warm greetings",GREETING
+"Many greetings",GREETING
+"Pleasant to meet you",GREETING
+"Very nice to meet you",GREETING
+"Happy to meet you",GREETING
+"Glad to meet you",GREETING
+"Good meeting you",GREETING
+"Nice making your acquaintance",GREETING
+"How nice to meet you",GREETING
+"Pleasure having you here",GREETING
+"Great meeting you",GREETING
+"Good to make your acquaintance",GREETING

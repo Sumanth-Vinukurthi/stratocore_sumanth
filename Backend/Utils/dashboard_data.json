@@ -1,0 +1,55 @@
+{
+    "backend": {
+        "total_requests": 1106,
+        "successful_requests": 1052,
+        "failed_requests": 16,
+        "active_sessions": 16
+    },
+    "chat": {
+        "total_queries": 176,
+        "text_queries": 204,
+        "reports_generated": 8,
+        "interrupts_triggered": 63
+    },
+    "voice": {
+        "voice_queries": 12,
+        "output_voice": 5
+    },
+    "documents": {
+        "documents_uploaded": 20,
+        "ocr_processed": 0
+    },
+    "retrieval": {
+        "vector_searches": 88,
+        "graph_searches": 88,
+        "tool_calls": 88,
+        "hybrid_rag_calls": 75,
+        "citations_generated": 88
+    },
+    "llm": {
+        "guardrail_calls": 204,
+        "entity_extraction_calls": 99,
+        "final_answer_generation_calls": 63,
+        "retry_count": 27
+    },
+    "guardrails": {
+        "prompt_injection_or_jailbreak": 1,
+        "toxicity_detected": 0,
+        "profanity_detected": 0,
+        "pii_masked": 40
+    },
+    "feedback": {
+        "helpful": 5,
+        "incorrect_answer": 1,
+        "hallucination": 1,
+        "missing_information": 1,
+        "poor_explanation": 1,
+        "other": 0
+    },
+    "type_of_requests": {
+        "greeting": 24,
+        "out_of_scope": 14,
+        "in_domain": 27,
+        "in_memory": 2
+    }
+}

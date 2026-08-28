@@ -1,0 +1,938 @@
+<div class="profile-page">
+
+    <!-- ====================================================== -->
+    <!-- PAGE HEADER -->
+    <!-- ====================================================== -->
+
+    <div class="page-header">
+
+        <button
+            type="button"
+            class="back-button"
+            (click)="goBack()">
+
+            <span class="material-symbols-rounded">
+                arrow_back
+            </span>
+
+            Back to workspace
+
+        </button>
+
+
+        <div class="header-content">
+
+            <span class="eyebrow">
+                ACCOUNT
+            </span>
+
+            <h1>
+                My Profile
+            </h1>
+
+            <p>
+                Manage your account information and security.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ====================================================== -->
+    <!-- PROFILE CONTENT -->
+    <!-- ====================================================== -->
+
+    <div class="profile-grid">
+
+
+        <!-- ================================================== -->
+        <!-- PROFILE IDENTITY -->
+        <!-- ================================================== -->
+
+        <section class="profile-card">
+
+            <div class="profile-identity">
+
+                <div class="profile-avatar">
+                    {{ getUserInitials() }}
+                </div>
+
+
+                <div class="identity-details">
+
+                    <h2>
+                        {{ currentUser()?.name || 'User' }}
+                    </h2>
+
+                    <p>
+                        {{ currentUser()?.email || '' }}
+                    </p>
+
+                    <span class="identity-role">
+                        StratoCore Workspace User
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-actions">
+
+                <button
+                    type="button"
+                    class="usage-button"
+                    (click)="openTokenUsage()">
+
+                    <span class="material-symbols-rounded">
+                        data_usage
+                    </span>
+
+                    <span class="usage-button-content">
+
+                        <strong>
+                            Token Usage
+                        </strong>
+
+                        <small>
+                            AI consumption
+                        </small>
+
+                    </span>
+
+                    <span class="material-symbols-rounded usage-arrow">
+                        chevron_right
+                    </span>
+
+                </button>
+
+
+                <div class="profile-status">
+
+                    <span class="status-dot"></span>
+
+                    <span>
+                        Account active
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- ACCOUNT INFORMATION -->
+        <!-- ================================================== -->
+
+        <section class="settings-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Account information
+                    </h2>
+
+                    <p>
+                        Your basic account details.
+                    </p>
+
+                </div>
+
+                <span class="material-symbols-rounded card-icon">
+                    person
+                </span>
+
+            </div>
+
+
+            <div class="info-list">
+
+
+                <div class="info-row">
+
+                    <div class="info-label">
+
+                        <span class="material-symbols-rounded">
+                            badge
+                        </span>
+
+                        <span>
+                            Name
+                        </span>
+
+                    </div>
+
+
+                    <span class="info-value">
+
+                        {{ currentUser()?.name || '—' }}
+
+                    </span>
+
+                </div>
+
+
+                <div class="info-row">
+
+                    <div class="info-label">
+
+                        <span class="material-symbols-rounded">
+                            mail
+                        </span>
+
+                        <span>
+                            Email
+                        </span>
+
+                    </div>
+
+
+                    <span class="info-value">
+
+                        {{ currentUser()?.email || '—' }}
+
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- SECURITY -->
+        <!-- ================================================== -->
+
+        <section class="settings-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Security
+                    </h2>
+
+                    <p>
+                        Your account authentication status.
+                    </p>
+
+                </div>
+
+                <span class="material-symbols-rounded card-icon">
+                    security
+                </span>
+
+            </div>
+
+
+            <div class="security-row">
+
+                <div class="security-info">
+
+                    <div class="security-icon">
+
+                        <span class="material-symbols-rounded">
+                            lock
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Password protected
+                        </strong>
+
+                        <p>
+                            Your password is securely hashed and never stored in plain text.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="security-status">
+
+                <span class="material-symbols-rounded">
+                    verified_user
+                </span>
+
+                <span>
+                    Secure authenticated access enabled
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- SESSION -->
+        <!-- ================================================== -->
+
+        <section class="settings-card session-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Current session
+                    </h2>
+
+                    <p>
+                        Manage your active StratoCore session.
+                    </p>
+
+                </div>
+
+                <span class="material-symbols-rounded card-icon">
+                    devices
+                </span>
+
+            </div>
+
+
+            <div class="session-info">
+
+                <div class="session-item">
+
+                    <span class="material-symbols-rounded">
+                        computer
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Current device
+                        </strong>
+
+                        <p>
+                            This browser session is currently authenticated.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <span class="session-active">
+                    Active
+                </span>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="logout-button"
+                (click)="logout()">
+
+                <span class="material-symbols-rounded">
+                    logout
+                </span>
+
+                Sign out of this device
+
+            </button>
+
+        </section>
+
+    </div>
+
+    @if(tokenUsageOpen) {
+
+        <div
+            class="usage-overlay"
+            (click)="closeTokenUsage()">
+
+            <section
+                class="usage-modal"
+                (click)="$event.stopPropagation()">
+
+
+                <!-- ================================================== -->
+                <!-- MODAL HEADER -->
+                <!-- ================================================== -->
+
+                <div class="usage-modal-header">
+
+                    <div class="usage-modal-title">
+
+                        <div class="usage-modal-icon">
+
+                            <span class="material-symbols-rounded">
+                                data_usage
+                            </span>
+
+                        </div>
+
+                        <div>
+
+                            <span class="usage-eyebrow">
+                                AI CONSUMPTION
+                            </span>
+
+                            <h2>
+                                Token Usage
+                            </h2>
+
+                            <p>
+                                Track your daily model consumption.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="usage-close"
+                        (click)="closeTokenUsage()"
+                        title="Close">
+
+                        <span class="material-symbols-rounded">
+                            close
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <div class="usage-modal-body">
+                    <!-- ================================================== -->
+                    <!-- LOADING -->
+                    <!-- ================================================== -->
+
+                    @if(tokenUsageLoading) {
+
+                        <div class="usage-loading">
+
+                            <span class="material-symbols-rounded spinning">
+                                progress_activity
+                            </span>
+
+                            <span>
+                                Loading token usage...
+                            </span>
+
+                        </div>
+
+                    }
+
+
+                    <!-- ================================================== -->
+                    <!-- ERROR -->
+                    <!-- ================================================== -->
+
+                    @else if(tokenUsageError) {
+
+                        <div class="usage-error">
+
+                            <span class="material-symbols-rounded">
+                                error
+                            </span>
+
+                            <strong>
+                                Unable to load token usage
+                            </strong>
+
+                            <button
+                                type="button"
+                                (click)="loadTokenUsage()">
+
+                                Try again
+
+                            </button>
+
+                        </div>
+
+                    }
+
+
+                    @else {
+
+                        <!-- ================================================== -->
+                        <!-- SUMMARY -->
+                        <!-- ================================================== -->
+
+                        <div class="usage-summary">
+
+                            <div class="usage-stat">
+
+                                <span class="material-symbols-rounded">
+                                    input
+                                </span>
+
+                                <small>
+                                    INPUT TOKENS
+                                </small>
+
+                                <strong>
+                                    {{ formatNumber(getTotalInputTokens()) }}
+                                </strong>
+
+                            </div>
+
+
+                            <div class="usage-stat">
+
+                                <span class="material-symbols-rounded">
+                                    output
+                                </span>
+
+                                <small>
+                                    OUTPUT TOKENS
+                                </small>
+
+                                <strong>
+                                    {{ formatNumber(getTotalOutputTokens()) }}
+                                </strong>
+
+                            </div>
+
+
+                            <div class="usage-stat">
+
+                                <span class="material-symbols-rounded">
+                                    token
+                                </span>
+
+                                <small>
+                                    TOTAL TOKENS
+                                </small>
+
+                                <strong>
+                                    {{ formatNumber(getTotalTokens()) }}
+                                </strong>
+
+                            </div>
+
+
+                            <div class="usage-stat cost-stat">
+
+                                <span class="material-symbols-rounded">
+                                    payments
+                                </span>
+
+                                <small>
+                                    TOTAL COST
+                                </small>
+
+                                <strong>
+                                    {{ formatCost(getTotalCost()) }}
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ================================================== -->
+                        <!-- USAGE TREND -->
+                        <!-- ================================================== -->
+
+                        @if(tokenUsage.length > 0) {
+
+                            <div class="usage-chart-section">
+
+                                <div class="usage-chart-header">
+
+                                    <div>
+
+                                        <span class="usage-chart-eyebrow">
+                                            USAGE ANALYTICS
+                                        </span>
+
+                                        <h3>
+                                            Token consumption trend
+                                        </h3>
+
+                                        <p>
+                                            Daily total tokens across your usage history.
+                                        </p>
+
+                                    </div>
+
+                                    <div class="usage-chart-badge">
+
+                                        <span class="material-symbols-rounded">
+                                            trending_up
+                                        </span>
+
+                                        <span>
+                                            Total tokens
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="usage-chart">
+
+                                    <svg
+                                        viewBox="0 0 1000 260"
+                                        preserveAspectRatio="none"
+                                        role="img"
+                                        aria-label="Daily token consumption trend">
+
+
+                                        <!-- GRID -->
+
+                                        <line
+                                            x1="40"
+                                            y1="40"
+                                            x2="960"
+                                            y2="40"
+                                            class="chart-grid-line">
+                                        </line>
+
+                                        <line
+                                            x1="40"
+                                            y1="122"
+                                            x2="960"
+                                            y2="122"
+                                            class="chart-grid-line">
+                                        </line>
+
+                                        <line
+                                            x1="40"
+                                            y1="205"
+                                            x2="960"
+                                            y2="205"
+                                            class="chart-axis-line">
+                                        </line>
+
+
+                                        <!-- AREA -->
+
+                                        <polygon
+                                            [attr.points]="getChartAreaPoints()"
+                                            class="chart-area">
+                                        </polygon>
+
+
+                                        <!-- TREND LINE -->
+
+                                        <polyline
+                                            [attr.points]="getChartPoints()"
+                                            class="chart-line">
+                                        </polyline>
+
+
+                                        <!-- DATA POINTS -->
+
+                                        @for(
+                                            usage of tokenUsage;
+                                            track usage.date;
+                                            let i = $index
+                                        ) {
+
+                                            <circle
+                                                [attr.cx]="getChartX(i)"
+                                                [attr.cy]="getChartY(usage.total_tokens)"
+                                                r="5"
+                                                class="chart-point">
+
+                                                <title>
+                                                    {{ usage.date | date:'MMM d, y' }}
+                                                    — {{ formatNumber(usage.total_tokens) }} tokens
+                                                </title>
+
+                                            </circle>
+
+                                        }
+
+
+                                        <!-- X AXIS LABELS -->
+
+                                        @for(
+                                            index of getChartLabelIndexes();
+                                            track index
+                                        ) {
+
+                                            <text
+                                                [attr.x]="getChartX(index)"
+                                                y="238"
+                                                text-anchor="middle"
+                                                class="chart-label">
+
+                                                {{ tokenUsage[index].date | date:'MMM d' }}
+
+                                            </text>
+
+                                        }
+
+                                    </svg>
+
+                                </div>
+
+                            </div>
+
+                        }
+
+
+                        <!-- ================================================== -->
+                        <!-- DAILY USAGE -->
+                        <!-- ================================================== -->
+
+                        <div class="daily-section">
+
+                            <div class="daily-header">
+
+                                <div>
+
+                                    <h3>
+                                        Daily usage
+                                    </h3>
+
+                                    <p>
+                                        Slide to explore your usage history.
+                                    </p>
+
+                                </div>
+
+                                <span class="material-symbols-rounded">
+                                    swipe
+                                </span>
+
+                            </div>
+
+
+                            @if(tokenUsage.length === 0) {
+
+                                <div class="usage-empty">
+
+                                    <span class="material-symbols-rounded">
+                                        data_usage
+                                    </span>
+
+                                    <strong>
+                                        No usage data yet
+                                    </strong>
+
+                                    <p>
+                                        Token consumption will appear here once AI operations are performed.
+                                    </p>
+
+                                </div>
+
+                            }
+
+                            @else {
+
+                                <div class="usage-slider">
+
+                                    @for(
+                                        usage of tokenUsage;
+                                        track usage.date
+                                    ) {
+
+                                        <article class="usage-day-card">
+
+                                            <div class="usage-day-header">
+
+                                                <div>
+
+                                                    <span>
+                                                        {{ usage.date | date:'MMM d, y' }}
+                                                    </span>
+
+                                                    <small>
+                                                        Daily consumption
+                                                    </small>
+
+                                                </div>
+
+                                                <div class="day-icon">
+
+                                                    <span class="material-symbols-rounded">
+                                                        calendar_today
+                                                    </span>
+
+                                                </div>
+
+                                            </div>
+
+
+                                            <div class="day-total">
+
+                                                <small>
+                                                    TOTAL TOKENS
+                                                </small>
+
+                                                <strong>
+                                                    {{ formatNumber(usage.total_tokens) }}
+                                                </strong>
+
+                                            </div>
+
+
+                                            <!-- DAILY USAGE BAR -->
+
+                                            <div class="daily-usage-track">
+
+                                                <div
+                                                    class="daily-usage-fill"
+                                                    [style.width.%]="getUsagePercentage(usage.total_tokens)">
+                                                </div>
+
+                                            </div>
+
+
+                                            <div class="daily-usage-label">
+
+                                                <span>
+                                                    Usage intensity
+                                                </span>
+
+                                                <strong>
+                                                    {{ getUsagePercentage(usage.total_tokens).toFixed(0) }}%
+                                                </strong>
+
+                                            </div>
+
+
+                                            <!-- INPUT / OUTPUT -->
+
+                                            <div class="token-flow">
+
+                                                <div class="flow-label">
+
+                                                    <span class="flow-dot input-dot"></span>
+
+                                                    <span>
+                                                        Input
+                                                    </span>
+
+                                                    <strong>
+                                                        {{ formatNumber(usage.input_tokens) }}
+                                                    </strong>
+
+                                                </div>
+
+
+                                                <div class="flow-bar">
+
+                                                    <div
+                                                        class="flow-input"
+                                                        [style.width.%]="getInputPercentage(usage)">
+                                                    </div>
+
+                                                </div>
+
+
+                                                <div class="flow-label">
+
+                                                    <span class="flow-dot output-dot"></span>
+
+                                                    <span>
+                                                        Output
+                                                    </span>
+
+                                                    <strong>
+                                                        {{ formatNumber(usage.output_tokens) }}
+                                                    </strong>
+
+                                                </div>
+
+
+                                                <div class="flow-bar">
+
+                                                    <div
+                                                        class="flow-output"
+                                                        [style.width.%]="getOutputPercentage(usage)">
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+
+                                            <div class="token-breakdown">
+
+                                                <div class="breakdown-item">
+
+                                                    <span>
+                                                        Total
+                                                    </span>
+
+                                                    <strong>
+                                                        {{ formatNumber(usage.total_tokens) }}
+                                                    </strong>
+
+                                                </div>
+
+
+                                                <div class="breakdown-item">
+
+                                                    <span>
+                                                        Cost
+                                                    </span>
+
+                                                    <strong>
+                                                        {{ formatCost(usage.cost) }}
+                                                    </strong>
+
+                                                </div>
+
+                                            </div>
+
+                                        </article>
+
+                                    }
+
+                                </div>
+
+                            }
+                            <div class="usage-insight">
+
+                                <div class="usage-insight-icon">
+
+                                    <span class="material-symbols-rounded">
+                                        auto_awesome
+                                    </span>
+
+                                </div>
+
+
+                                <div class="usage-insight-content">
+
+                                    <span>
+                                        USAGE INTELLIGENCE
+                                    </span>
+
+                                    <p>
+                                        {{ getUsageTrend() }}
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    }
+                </div>
+
+            </section>
+
+        </div>
+
+    }
+
+</div>

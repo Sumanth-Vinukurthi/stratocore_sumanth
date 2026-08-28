@@ -1,0 +1,191 @@
+<div
+  class="sidebar"
+  [class.collapsed]="!isSidebarOpen()">
+
+
+  <!-- ========================================================
+       COLLAPSE / EXPAND
+       ======================================================== -->
+
+  <button
+    type="button"
+    class="collapse-btn"
+    (click)="toggleSidebar()"
+    [attr.aria-label]="
+      isSidebarOpen()
+        ? 'Collapse sidebar'
+        : 'Expand sidebar'
+    "
+    [title]="
+      isSidebarOpen()
+        ? 'Collapse sidebar'
+        : 'Expand sidebar'
+    ">
+
+    <span class="material-symbols-rounded">
+
+      @if(isSidebarOpen()) {
+        chevron_left
+      }
+      @else {
+        chevron_right
+      }
+
+    </span>
+
+  </button>
+
+
+  <!-- ========================================================
+       NEW SESSION
+       ======================================================== -->
+
+  <button
+    type="button"
+    class="new-chat"
+    (click)="createSession()"
+    title="New Session">
+
+    <span class="material-symbols-rounded">
+      add
+    </span>
+
+    <span class="button-label">
+      New Session
+    </span>
+
+  </button>
+
+
+  <!-- ========================================================
+       UPLOAD
+       ======================================================== -->
+
+  <button
+    type="button"
+    class="upload-btn"
+    (click)="fileInput.click()"
+    [disabled]="uploading"
+    title="Upload & Ingest">
+
+    <span class="material-symbols-rounded">
+
+      @if(uploading) {
+        progress_activity
+      }
+      @else {
+        upload_file
+      }
+
+    </span>
+
+    <span class="button-label">
+
+      @if(uploading) {
+        {{ uploadFileName }}
+      }
+      @else {
+        Upload & Ingest
+      }
+
+    </span>
+
+  </button>
+
+
+  <input
+    #fileInput
+    hidden
+    type="file"
+    accept=".pdf,.txt,.xml,.csv"
+    (change)="uploadDocument($event)"
+  />
+
+
+  <!-- ========================================================
+       CHAT HISTORY
+       ======================================================== -->
+
+  <p class="title">
+    CHAT HISTORY
+  </p>
+
+
+  <div class="section">
+
+    @for(
+      session of sessions;
+      track session.session_id
+    ){
+
+      <div
+        class="item"
+        [class.active]="
+          currentSessionId === session.session_id
+        "
+        [title]="
+          session.title || 'New Conversation'
+        ">
+
+
+        <div
+          class="session-info"
+          (click)="selectSession(session.session_id)">
+
+          <span class="material-symbols-rounded">
+            forum
+          </span>
+
+          <span class="session-label">
+            {{ session.title }}
+          </span>
+
+        </div>
+
+
+        <button
+          type="button"
+          class="delete-btn"
+          (click)="deleteSession(
+            session.session_id,
+            $event
+          )"
+          title="Delete session">
+
+          <span class="material-symbols-rounded">
+            delete
+          </span>
+
+        </button>
+
+      </div>
+
+    }
+
+  </div>
+
+
+  <!-- ========================================================
+       SETTINGS
+       ======================================================== -->
+
+  <div class="bottom">
+
+    <div
+      class="item settings"
+      (click)="goToSettings()"
+      title="Settings">
+
+      <span class="material-symbols-rounded">
+        settings
+      </span>
+
+      <span class="settings-label">
+        Settings
+      </span>
+
+    </div>
+
+  </div>
+
+</div>

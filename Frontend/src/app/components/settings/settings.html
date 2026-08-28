@@ -1,0 +1,94 @@
+<div class="settings-container">
+
+  <h1>
+    {{ title }}
+  </h1>
+
+
+  <!-- ========================================================
+       APPEARANCE
+       ======================================================== -->
+
+  <div class="settings-section">
+
+    <h3>
+      Appearance
+    </h3>
+
+    <label>
+
+      <input
+        type="checkbox"
+        [ngModel]="darkMode"
+        (ngModelChange)="toggleDarkMode($event)"
+      />
+
+      <span>
+        Dark Mode
+      </span>
+
+    </label>
+
+  </div>
+
+
+  <!-- ========================================================
+       NOTIFICATIONS
+       ======================================================== -->
+
+  <div class="settings-section">
+
+    <h3>
+      Notifications
+    </h3>
+
+    <label>
+
+      <input
+        type="checkbox"
+        [ngModel]="notifications"
+        (ngModelChange)="toggleNotifications($event)"
+      />
+
+      <span>
+        Enable Notifications
+      </span>
+
+    </label>
+
+  </div>
+
+
+  <!-- ========================================================
+       SYSTEM
+       ======================================================== -->
+
+  <div class="settings-section">
+
+    <h3>
+      System
+    </h3>
+
+
+    <button
+      type="button"
+      class="btn"
+      (click)="clearCache()">
+
+      Clear Cache
+
+    </button>
+
+
+    <button
+      type="button"
+      class="btn"
+      (click)="resetDefaults()">
+
+      Reset Defaults
+
+    </button>
+
+  </div>
+
+</div>

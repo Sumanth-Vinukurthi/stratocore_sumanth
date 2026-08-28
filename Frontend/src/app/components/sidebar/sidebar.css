@@ -1,0 +1,610 @@
+:host {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+.sidebar {
+
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--card-color);
+
+  border-right:
+    1px solid var(--border-color);
+
+  padding: 12px;
+
+  overflow: hidden;
+
+  backdrop-filter: blur(12px);
+
+  color: var(--text-color);
+
+  transition:
+    padding 0.25s ease;
+
+}
+
+
+/* ============================================================
+   COLLAPSE BUTTON
+   ============================================================ */
+
+.collapse-btn {
+
+  width: 36px;
+  height: 36px;
+
+  margin-left: auto;
+  margin-bottom: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: var(--secondary-color);
+
+  color: var(--text-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  flex-shrink: 0;
+
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+}
+
+
+.collapse-btn:hover {
+
+  background: var(--secondary-color);
+
+  box-shadow:
+    0 0 10px var(--primary-color);
+
+}
+
+
+.collapse-btn
+.material-symbols-rounded {
+
+  font-size: 20px;
+
+}
+
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.new-chat,
+.upload-btn {
+
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 14px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  color: #fff;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+
+}
+
+
+.new-chat {
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary-color),
+      var(--secondary-color)
+    );
+
+  box-shadow:
+    0 0 12px var(--primary-color);
+
+}
+
+
+.new-chat:hover {
+
+  box-shadow:
+    0 0 18px var(--primary-color);
+
+}
+
+
+.upload-btn {
+
+  margin-top: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #10B981,
+      var(--primary-color)
+    );
+
+  box-shadow:
+    0 0 12px rgba(16,185,129,0.6);
+
+}
+
+
+.upload-btn:hover {
+
+  box-shadow:
+    0 0 18px rgba(16,185,129,0.7);
+
+}
+
+
+.upload-btn:disabled {
+
+  opacity: 0.7;
+
+  cursor: not-allowed;
+
+}
+
+
+/* ============================================================
+   SECTION TITLE
+   ============================================================ */
+
+.title {
+
+  font-size: 12px;
+  font-weight: 700;
+
+  color: var(--text-secondary);
+
+  margin:
+    24px 0 12px;
+
+  white-space: nowrap;
+
+}
+
+
+/* ============================================================
+   SESSION LIST
+   ============================================================ */
+
+.section {
+
+  flex: 1;
+
+  min-height: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+}
+
+
+.section::-webkit-scrollbar {
+
+  width: 6px;
+
+}
+
+
+.section::-webkit-scrollbar-thumb {
+
+  background:
+    var(--border-color);
+
+  border-radius: 999px;
+
+}
+
+
+/* ============================================================
+   SESSION ITEM
+   ============================================================ */
+
+.item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  margin-bottom: 6px;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+
+}
+
+
+.item:hover {
+
+  background:
+    var(--secondary-color);
+
+}
+
+
+.item.active {
+
+  background:
+    var(--secondary-color);
+
+  color:
+    var(--primary-color);
+
+  font-weight: 600;
+
+}
+
+
+.session-info {
+
+  flex: 1;
+
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+}
+
+
+.session-label {
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+}
+
+
+/* ============================================================
+   DELETE
+   ============================================================ */
+
+.delete-btn {
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  opacity: 0;
+
+  color:
+    var(--text-secondary);
+
+  border-radius: 8px;
+
+  padding: 4px;
+
+  transition:
+    all 0.2s ease;
+
+}
+
+
+.item:hover .delete-btn {
+
+  opacity: 1;
+
+}
+
+
+.delete-btn:hover {
+
+  color: #EF4444;
+
+  background:
+    rgba(239,68,68,0.2);
+
+}
+
+
+/* ============================================================
+   SETTINGS
+   ============================================================ */
+
+.bottom {
+
+  margin-top: auto;
+
+  flex-shrink: 0;
+
+}
+
+
+.settings {
+
+  color:
+    var(--text-color);
+
+}
+
+
+.settings:hover {
+
+  background:
+    var(--secondary-color);
+
+  box-shadow:
+    0 0 8px var(--primary-color);
+
+}
+
+
+/* ============================================================
+   COLLAPSED MODE
+   ============================================================ */
+
+.sidebar.collapsed {
+
+  padding: 12px 8px;
+
+}
+
+
+/* ------------------------------------------------------------
+   Hide text
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.button-label,
+
+.sidebar.collapsed
+.title,
+
+.sidebar.collapsed
+.session-label,
+
+.sidebar.collapsed
+.settings-label {
+
+  display: none;
+
+}
+
+
+/* ------------------------------------------------------------
+   Top collapse button
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.collapse-btn {
+
+  width: 52px;
+  height: 40px;
+
+  margin: 0 auto 14px;
+
+  flex-shrink: 0;
+
+}
+
+
+/* ------------------------------------------------------------
+   New Session + Upload
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.new-chat,
+
+.sidebar.collapsed
+.upload-btn {
+
+  width: 52px;
+  height: 52px;
+
+  min-height: 52px;
+
+  padding: 0;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  border-radius: 14px;
+
+  flex-shrink: 0;
+
+}
+
+
+/* New Session spacing */
+
+.sidebar.collapsed
+.new-chat {
+
+  margin-bottom: 10px;
+
+}
+
+
+/* Upload spacing */
+
+.sidebar.collapsed
+.upload-btn {
+
+  margin-top: 0;
+  margin-bottom: 18px;
+
+}
+
+
+/* ------------------------------------------------------------
+   Chat history
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.section {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 8px;
+
+  width: 100%;
+
+  min-height: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+}
+
+
+/* ------------------------------------------------------------
+   Session items
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.section
+.item {
+
+  width: 52px;
+  height: 52px;
+
+  min-height: 52px;
+
+  padding: 0;
+
+  margin: 0;
+
+  flex-shrink: 0;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+/* Session icon container */
+
+.sidebar.collapsed
+.session-info {
+
+  width: 100%;
+  height: 100%;
+
+  flex: none;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 0;
+
+}
+
+
+/* Don't show delete button */
+
+.sidebar.collapsed
+.delete-btn {
+
+  display: none;
+
+}
+
+
+/* ------------------------------------------------------------
+   Settings
+   ------------------------------------------------------------ */
+
+.sidebar.collapsed
+.bottom {
+
+  margin-top: 12px;
+
+  flex-shrink: 0;
+
+}
+
+
+.sidebar.collapsed
+.settings {
+
+  width: 52px;
+  height: 52px;
+
+  min-height: 52px;
+
+  padding: 0;
+
+  margin: 0 auto;
+
+  justify-content: center;
+
+  align-items: center;
+
+}
+
+
+/* ============================================================
+   MATERIAL ICON SIZING
+   ============================================================ */
+
+.material-symbols-rounded {
+
+  flex-shrink: 0;
+
+}

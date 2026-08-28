@@ -1,0 +1,478 @@
+<div class="auth-page">
+
+  <div class="auth-background">
+
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+
+  </div>
+
+
+  <div class="auth-container">
+
+    <!-- BRAND -->
+
+    <div class="brand">
+
+      <div class="brand-icon">
+
+        <span class="material-symbols-rounded">
+          smart_toy
+        </span>
+
+      </div>
+
+      <div>
+
+        <h1>StratoCore</h1>
+
+        <span>
+          Enterprise AI Platform
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <!-- CARD -->
+
+    <div class="auth-card">
+
+      <div class="card-header">
+
+        <p class="eyebrow">
+          SECURE ACCESS
+        </p>
+
+        <h2>
+          Welcome back
+        </h2>
+
+        <p>
+          Sign in to continue to your AI workspace.
+        </p>
+
+      </div>
+
+
+      <!-- ERROR -->
+
+      @if (formErrorMessage) {
+
+        <div class="form-error-message">
+
+          <span class="material-symbols-rounded">
+            error
+          </span>
+
+          <span>
+            {{ formErrorMessage }}
+          </span>
+
+        </div>
+
+      }
+
+
+      <!-- ================================================== -->
+      <!-- PASSWORD LOGIN -->
+      <!-- ================================================== -->
+
+      @if (loginMode === 'password') {
+
+        <form
+          (ngSubmit)="login(loginForm)"
+          #loginForm="ngForm"
+        >
+
+          <!-- EMAIL -->
+
+          <div 
+            class="field"
+            [class.field-error]="emailError"
+          >
+
+            <label for="email">
+              Email address
+            </label>
+
+            <div class="input-wrapper">
+
+              <span class="material-symbols-rounded">
+                mail
+              </span>
+
+              <input
+                #emailInput
+                id="email"
+                name="email"
+                type="email"
+                [(ngModel)]="email"
+                placeholder="you@company.com"
+                autocomplete="email"
+                required
+                (input)="clearEmailError()"
+              />
+
+              @if (emailError) {
+
+                <div class="field-error-message">
+
+                  <span class="material-symbols-rounded">
+                    error
+                  </span>
+
+                  <span>
+                    {{ emailError }}
+                  </span>
+
+                </div>
+
+              }
+
+            </div>
+
+          </div>
+
+
+          <!-- PASSWORD -->
+
+          <div
+            class="field"
+            [class.field-error]="passwordError"
+          >
+
+            <label for="password">
+              Password
+            </label>
+
+            <div class="input-wrapper">
+
+              <span class="material-symbols-rounded">
+                lock
+              </span>
+
+              <input
+                #passwordInput
+                id="password"
+                name="password"
+                [type]="showPassword ? 'text' : 'password'"
+                [(ngModel)]="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+                (input)="clearPasswordError()"
+              />
+
+              <button
+                type="button"
+                class="password-toggle"
+                (click)="togglePassword()"
+                [attr.aria-label]="
+                  showPassword
+                    ? 'Hide password'
+                    : 'Show password'
+                "
+              >
+
+                <span class="material-symbols-rounded">
+                  {{
+                    showPassword
+                      ? 'visibility_off'
+                      : 'visibility'
+                  }}
+                </span>
+
+              </button>
+
+            </div>
+
+            @if (passwordError) {
+
+              <div class="field-error-message">
+
+                <span class="material-symbols-rounded">
+                  error
+                </span>
+
+                <span>
+                  {{ passwordError }}
+                </span>
+
+              </div>
+
+            }
+
+          </div>
+
+
+          <!-- PASSWORD SUBMIT -->
+
+          <button
+            class="submit-button"
+            type="submit"
+            [disabled]="loading"
+          >
+
+            @if (loading) {
+
+              <span class="spinner"></span>
+
+              Signing in...
+
+            } @else {
+
+              <span>
+                Sign in
+              </span>
+
+              <span class="material-symbols-rounded">
+                arrow_forward
+              </span>
+
+            }
+
+          </button>
+
+        </form>
+
+
+        <!-- FACE LOGIN OPTION -->
+
+        <button
+          type="button"
+          class="face-option-button"
+          (click)="switchToFaceLogin()"
+        >
+
+          <span class="material-symbols-rounded">
+            face
+          </span>
+
+          <span>
+            Sign in with Face
+          </span>
+
+        </button>
+
+      }
+
+
+      <!-- ================================================== -->
+      <!-- FACE LOGIN -->
+      <!-- ================================================== -->
+
+      @if (loginMode === 'face') {
+
+        <!-- EMAIL -->
+
+        <div class="field">
+
+          <label for="face-email">
+            Email address
+          </label>
+
+          <div class="input-wrapper">
+
+            <span class="material-symbols-rounded">
+              mail
+            </span>
+
+            <input
+              #faceEmailInput
+              id="face-email"
+              name="faceEmail"
+              type="email"
+              [(ngModel)]="email"
+              placeholder="you@company.com"
+              autocomplete="email"
+            />
+
+          </div>
+
+        </div>
+
+
+        <!-- CAMERA -->
+
+        <div 
+          #cameraContainer
+          class="camera-container"
+        >
+
+          @if (cameraActive) {
+
+            <video
+              #videoElement
+              class="camera-preview"
+              autoplay
+              muted
+              playsinline
+            ></video>
+
+            <div class="camera-overlay">
+
+              <div class="face-frame"></div>
+
+            </div>
+
+          } @else {
+
+            <div class="camera-placeholder">
+
+              <span class="material-symbols-rounded">
+                photo_camera
+              </span>
+
+              @if (cameraLoading) {
+
+                <span>
+                  Starting camera...
+                </span>
+
+              } @else {
+
+                <span>
+                  Camera is ready
+                </span>
+
+              }
+
+            </div>
+
+          }
+
+        </div>
+
+        @if (faceErrorMessage) {
+
+          <div class="face-error-message">
+
+            <span class="material-symbols-rounded">
+              error
+            </span>
+
+            <span>
+              {{ faceErrorMessage }}
+            </span>
+
+          </div>
+
+        }
+
+
+        <!-- CAMERA BUTTON -->
+
+        @if (!cameraActive) {
+
+          <button
+            type="button"
+            class="submit-button"
+            [disabled]="cameraLoading"
+            (click)="startCamera()"
+          >
+
+            @if (cameraLoading) {
+
+              <span class="spinner"></span>
+
+              Starting camera...
+
+            } @else {
+
+              <span class="material-symbols-rounded">
+                photo_camera
+              </span>
+
+              Start Camera
+
+            }
+
+          </button>
+
+        } @else {
+
+          <button
+            type="button"
+            class="submit-button"
+            [disabled]="faceLoading"
+            (click)="captureFace()"
+          >
+
+            @if (faceLoading) {
+
+              <span class="spinner"></span>
+
+              Verifying face...
+
+            } @else {
+
+              <span class="material-symbols-rounded">
+                face
+              </span>
+
+              Verify with Face
+
+            }
+
+          </button>
+
+        }
+
+
+        <!-- BACK TO PASSWORD -->
+
+        <button
+          type="button"
+          class="back-password-button"
+          (click)="switchToPasswordLogin()"
+        >
+
+          <span class="material-symbols-rounded">
+            arrow_back
+          </span>
+
+          Login with password
+
+        </button>
+
+      }
+
+
+      <!-- DIVIDER -->
+
+      <div class="divider">
+
+        <span></span>
+
+        <p>New to StratoCore?</p>
+
+        <span></span>
+
+      </div>
+
+
+      <a
+        routerLink="/register"
+        class="register-link"
+      >
+        Create an account
+      </a>
+
+    </div>
+
+
+    <p class="security-note">
+
+      <span class="material-symbols-rounded">
+        verified_user
+      </span>
+
+      Secure authenticated access
+
+    </p>
+
+  </div>
+
+</div>

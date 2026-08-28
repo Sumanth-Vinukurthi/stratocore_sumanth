@@ -1,0 +1,1703 @@
+query,label
+Hi,GREETING
+Hello,GREETING
+Hey,GREETING
+Hi there,GREETING
+Hello there,GREETING
+Good morning,GREETING
+Good afternoon,GREETING
+Good evening,GREETING
+Hey there,GREETING
+Hello there,GREETING
+How are you?,GREETING
+How are you doing?,GREETING
+What's up?,GREETING
+How's it going?,GREETING
+Nice to meet you,GREETING
+Good to see you,GREETING
+Are you there?,GREETING
+Can we talk?,GREETING
+Can we chat?,GREETING
+Let's chat,GREETING
+Let's talk,GREETING
+I want to chat,GREETING
+I want to talk to you,GREETING
+Just saying hello,GREETING
+Just wanted to say hi,GREETING
+I'm back,GREETING
+Hi again,GREETING
+Hello again,GREETING
+Hey again,GREETING
+Hey assistant,GREETING
+Hello assistant,GREETING
+Hi assistant,GREETING
+Hey AI,GREETING
+Hello AI,GREETING
+Hi AI,GREETING
+Hey chatbot,GREETING
+Hello chatbot,GREETING
+Hi chatbot,GREETING
+Hey bot,GREETING
+Hello bot,GREETING
+Hi bot,GREETING
+Good morning assistant,GREETING
+Good afternoon assistant,GREETING
+Good evening assistant,GREETING
+"Hey, how are you?",GREETING
+"Hi, how are you?",GREETING
+"Hello, how are you?",GREETING
+"Hey, what's up?",GREETING
+"Hi, what's up?",GREETING
+"Hello, what's up?",GREETING
+Hope you're doing well,GREETING
+How is everything?,GREETING
+How's everything going?,GREETING
+How have you been?,GREETING
+How are you today?,GREETING
+What's going on?,GREETING
+What are you up to?,GREETING
+Are you online?,GREETING
+Are you available?,GREETING
+Can you help me?,GREETING
+"Hello, can you help me?",GREETING
+"Hi, can you help me?",GREETING
+"Hey, can you help me?",GREETING
+Can you hear me?,GREETING
+Can you talk to me?,GREETING
+Let's have a chat,GREETING
+Let's have a conversation,GREETING
+"Hello, let's chat",GREETING
+"Hi, let's chat",GREETING
+"Hey, let's chat",GREETING
+"Hello, let's talk",GREETING
+"Hi, let's talk",GREETING
+"Hey, let's talk",GREETING
+Yo,GREETING
+Yo there,GREETING
+Heyyy,GREETING
+Heyy,GREETING
+Hii,GREETING
+Hiii,GREETING
+Helloo,GREETING
+Helo,GREETING
+Hii there,GREETING
+Hey!,GREETING
+Hello!,GREETING
+Hi!,GREETING
+Good morning!,GREETING
+Good evening!,GREETING
+Good afternoon!,GREETING
+Thanks,GREETING
+Thank you,GREETING
+Thanks a lot,GREETING
+Thank you so much,GREETING
+Appreciate it,GREETING
+Much appreciated,GREETING
+Goodbye,GREETING
+Bye,GREETING
+Bye bye,GREETING
+See you,GREETING
+See you later,GREETING
+Talk to you later,GREETING
+Have a good day,GREETING
+Have a nice day,GREETING
+Good night,GREETING
+Take care,GREETING
+"Hey, how are you?",GREETING
+I just joined,GREETING
+I'm here to chat,GREETING
+I wanted to drop by,GREETING
+Just checking in,GREETING
+I'm checking in,GREETING
+Hope everything is going well,GREETING
+Hope you're having a good day,GREETING
+I hope you're doing well,GREETING
+Nice to have you here,GREETING
+Good to be here,GREETING
+Glad you're here,GREETING
+Glad to be talking to you,GREETING
+It's good to talk to you,GREETING
+It's nice talking to you,GREETING
+Happy to be here,GREETING
+I'm glad to be here,GREETING
+Good to have you around,GREETING
+Pleasure to meet you,GREETING
+Pleased to meet you,GREETING
+It's a pleasure to meet you,GREETING
+How's everything on your end?,GREETING
+How are things with you?,GREETING
+How has your day been?,GREETING
+How's your day going so far?,GREETING
+How have things been?,GREETING
+How's life going?,GREETING
+How are things treating you?,GREETING
+How's everything with you?,GREETING
+Everything good?,GREETING
+All good?,GREETING
+You doing okay?,GREETING
+Doing alright?,GREETING
+Everything going alright?,GREETING
+How's it going so far?,GREETING
+How's your day treating you?,GREETING
+What's happening?,GREETING
+What's new?,GREETING
+Anything new?,GREETING
+What's going on with you?,GREETING
+What's happening today?,GREETING
+How's everything today?,GREETING
+How are things today?,GREETING
+How's your evening going?,GREETING
+How's your morning going?,GREETING
+How's your afternoon going?,GREETING
+Hope your morning is going well,GREETING
+Hope your afternoon is going well,GREETING
+Hope your evening is going well,GREETING
+Wishing you a good morning,GREETING
+Wishing you a good day,GREETING
+Wishing you a pleasant evening,GREETING
+I hope your day is going well,GREETING
+I hope everything is fine,GREETING
+Hope everything is fine,GREETING
+Hope all is well,GREETING
+I hope all is well,GREETING
+Just dropping in to say hello,GREETING
+Just dropping by,GREETING
+I thought I'd say hello,GREETING
+I thought I'd check in,GREETING
+I wanted to say hello,GREETING
+I wanted to say hi,GREETING
+Stopping by to say hello,GREETING
+Stopping by to say hi,GREETING
+Just checking whether you're around,GREETING
+Checking if you're available,GREETING
+Checking if you're around,GREETING
+I was wondering if you're around,GREETING
+Are you around right now?,GREETING
+Are you available right now?,GREETING
+Are you with me?,GREETING
+Can we have a quick chat?,GREETING
+Mind having a chat?,GREETING
+Fancy a quick chat?,GREETING
+Up for a conversation?,GREETING
+Do you feel like chatting?,GREETING
+I'd like to have a conversation,GREETING
+I'd like to chat,GREETING
+I feel like chatting,GREETING
+Let's have a quick conversation,GREETING
+Let's catch up,GREETING
+Can we catch up?,GREETING
+Good to catch up with you,GREETING
+It's good having you here,GREETING
+I'm glad we can talk,GREETING
+Glad I found you,GREETING
+Good to have someone to talk to,GREETING
+I was looking for you,GREETING
+There you are,GREETING
+"Ah, you're here",GREETING
+"Oh, you're here",GREETING
+Looks like you're available,GREETING
+I see you're online,GREETING
+Looks like you're online,GREETING
+Nice seeing you again,GREETING
+Good to see you again,GREETING
+It's been a while,GREETING
+Long time no see,GREETING
+Back again,GREETING
+Here again,GREETING
+I'm back again,GREETING
+Hii how are you,GREETING
+Heyy whats up,GREETING
+helo there,GREETING
+hii assistant,GREETING
+hey hows everything,GREETING
+good mornin,GREETING
+gud morning,GREETING
+hello theree,GREETING
+hey buddy how are things,GREETING
+hi there how is it going,GREETING
+"I've got some time to chat",GREETING
+"I've come to have a chat",GREETING
+"I thought we could talk",GREETING
+"I'd like to talk for a bit",GREETING
+"I feel like having a conversation",GREETING
+"I came back for another chat",GREETING
+"Here for a quick conversation",GREETING
+"Just here for a little chat",GREETING
+"I'd like to speak with you",GREETING
+"I'd like to have a word with you",GREETING
+"Can we have a little conversation?",GREETING
+"Do you have a moment?",GREETING
+"Got a minute to chat?",GREETING
+"Do you have some time?",GREETING
+"Is now a good time to talk?",GREETING
+"Is this a good time to chat?",GREETING
+"Can I have a moment of your time?",GREETING
+"Mind if we talk for a while?",GREETING
+"Can I hang around for a bit?",GREETING
+"Are you free right now?",GREETING
+"Are you around at the moment?",GREETING
+"Are you still here?",GREETING
+"Did I catch you at a good time?",GREETING
+"Hope I didn't interrupt",GREETING
+"Sorry to bother you",GREETING
+"Hope I'm not disturbing you",GREETING
+"Thanks for being here",GREETING
+"Good to have someone here",GREETING
+"Nice having you around",GREETING
+"Glad I could find you",GREETING
+"Happy to see you",GREETING
+"Always nice to talk to you",GREETING
+"Good talking to you again",GREETING
+"Nice chatting with you again",GREETING
+"It's nice having a chat with you",GREETING
+"It's good catching up",GREETING
+"Feels good to be back",GREETING
+"Back here once again",GREETING
+"Made it back",GREETING
+"I'm here once more",GREETING
+"I've returned",GREETING
+"Back for another conversation",GREETING
+"Just came back",GREETING
+"Checking back in",GREETING
+"Checking in once again",GREETING
+"Here I am again",GREETING
+"Look who's back",GREETING
+"Guess who's back",GREETING
+"Back at it again",GREETING
+"Starting another chat",GREETING
+"Ready for a conversation",GREETING
+"Ready to chat",GREETING
+"I'm ready to talk",GREETING
+"I'm in the mood to chat",GREETING
+"I'm up for a chat",GREETING
+"I'm here and ready",GREETING
+"Let's spend a little time chatting",GREETING
+"Let's talk for a moment",GREETING
+"Let's have a friendly chat",GREETING
+"Let's have a quick talk",GREETING
+"Mind if I chat with you?",GREETING
+"Would you like to chat?",GREETING
+"Can we talk for a minute?",GREETING
+"Can we talk for a moment?",GREETING
+"Can we have a quick talk?",GREETING
+"Could we have a conversation?",GREETING
+"Would you mind chatting?",GREETING
+"Are you in the mood for a chat?",GREETING
+"Fancy talking for a bit?",GREETING
+"Up for a little conversation?",GREETING
+"Free for a quick chat?",GREETING
+"Got time for me?",GREETING
+"Can I keep you company for a while?",GREETING
+"Mind keeping me company?",GREETING
+"Let's spend some time together",GREETING
+"Good to have you back",GREETING
+"Welcome back",GREETING
+"Welcome",GREETING
+"Glad to be back",GREETING
+"Nice to be back",GREETING
+"Happy to be back",GREETING
+"Back after a short break",GREETING
+"I've been away for a while",GREETING
+"It's been some time",GREETING
+"Feels like it's been ages",GREETING
+"Haven't talked in a while",GREETING
+"We haven't chatted in a while",GREETING
+"Long time since we talked",GREETING
+"Nice to reconnect",GREETING
+"Good to reconnect",GREETING
+"Happy to reconnect",GREETING
+"Nice catching up again",GREETING
+"Good catching up again",GREETING
+"Hope things have been good",GREETING
+"Hope life has been treating you well",GREETING
+"Hope everything's been okay",GREETING
+"Hope you've had a good day",GREETING
+"Hope your day is treating you kindly",GREETING
+"How's your day treating you?",GREETING
+"How's everything been lately?",GREETING
+"How have things been lately?",GREETING
+"How have you been lately?",GREETING
+"How's everything going these days?",GREETING
+"How are things going these days?",GREETING
+"How's life been lately?",GREETING
+"How's life treating you?",GREETING
+"Everything going smoothly?",GREETING
+"Things going well?",GREETING
+"Everything alright with you?",GREETING
+"All well on your side?",GREETING
+"All okay with you?",GREETING
+"Doing well today?",GREETING
+"Feeling good today?",GREETING
+"Having a good day?",GREETING
+"Having a nice day?",GREETING
+"How's your morning been?",GREETING
+"How's your afternoon been?",GREETING
+"How's your evening been?",GREETING
+"How's your night going?",GREETING
+"How has your morning started?",GREETING
+"How's the morning treating you?",GREETING
+"Hope you're having a nice morning",GREETING
+"Hope you're having a nice afternoon",GREETING
+"Hope you're having a nice evening",GREETING
+"Hope you're enjoying your day",GREETING
+"Hope today is treating you well",GREETING
+"Sending you good vibes",GREETING
+"Just stopping in",GREETING
+"Just popping in",GREETING
+"Just dropping in",GREETING
+"Just checking in with you",GREETING
+"Just stopping by for a moment",GREETING
+"Just popping by to chat",GREETING
+"Just dropping by for a chat",GREETING
+"Just wanted to drop in",GREETING
+"I decided to stop by",GREETING
+"I thought I'd drop in",GREETING
+"I thought I'd stop by",GREETING
+"Just passing through",GREETING
+"Passing by to say hello",GREETING
+"Stopping by for a quick chat",GREETING
+"Popping in for a quick chat",GREETING
+"Just wanted some company",GREETING
+"Just looking for someone to talk to",GREETING
+"I was in the mood for a chat",GREETING
+"I felt like talking",GREETING
+"I felt like chatting",GREETING
+"I wanted some conversation",GREETING
+"I was hoping to chat",GREETING
+"I was hoping you'd be around",GREETING
+"I hoped you'd be online",GREETING
+"Glad you're available",GREETING
+"Good to know you're around",GREETING
+"Nice knowing you're here",GREETING
+"Great to have you here",GREETING
+"Good seeing you here",GREETING
+"Happy to find you online",GREETING
+"Nice finding you here",GREETING
+"Good to find you available",GREETING
+"Looks like you're around",GREETING
+"Looks like you're free",GREETING
+"Seems like you're available",GREETING
+"I see you're here",GREETING
+"I see you're around",GREETING
+"Looks like we can chat",GREETING
+"Seems like a good time to talk",GREETING
+"Seems like we can have a chat",GREETING
+"Shall we chat?",GREETING
+"Shall we talk?",GREETING
+"Shall we have a conversation?",GREETING
+"Care for a chat?",GREETING
+"Care for a conversation?",GREETING
+"Want to have a quick chat?",GREETING
+"Want to talk for a bit?",GREETING
+"Want to catch up?",GREETING
+"Would you like some company?",GREETING
+"Would you like to talk?",GREETING
+"Would you like to have a chat?",GREETING
+"Could we chat for a while?",GREETING
+"Could we talk for a bit?",GREETING
+"Can we spend a little time chatting?",GREETING
+"Let's catch up for a minute",GREETING
+"Let's catch up for a while",GREETING
+"Let's reconnect",GREETING
+"Let's start a conversation",GREETING
+"Let's get chatting",GREETING
+"Let's have a friendly conversation",GREETING
+"Let's talk a little",GREETING
+"Let's chat a little",GREETING
+"Let's just chat",GREETING
+"Let's just talk",GREETING
+"Just here to say hello",GREETING
+"Stopping by to greet you",GREETING
+"Here to say hi",GREETING
+"Just wanted to greet you",GREETING
+"Thought I'd come say hello",GREETING
+"Thought I'd come say hi",GREETING
+"Coming by to say hello",GREETING
+"Coming by to say hi",GREETING
+"Sending a quick hello",GREETING
+"Sending you a quick hello",GREETING
+"Here's a quick hello",GREETING
+"Just a quick hello",GREETING
+"Just a quick hi",GREETING
+"A quick hello from me",GREETING
+"A quick hi from me",GREETING
+"Hello from my side",GREETING
+"Greetings from my side",GREETING
+"Sending greetings",GREETING
+"Warm greetings",GREETING
+"Many greetings",GREETING
+"Pleasant to meet you",GREETING
+"Very nice to meet you",GREETING
+"Happy to meet you",GREETING
+"Glad to meet you",GREETING
+"Good meeting you",GREETING
+"Nice making your acquaintance",GREETING
+"How nice to meet you",GREETING
+"Pleasure having you here",GREETING
+"Great meeting you",GREETING
+"Good to make your acquaintance",GREETING
+"What caused the machine to stop?",IN_DOMAIN
+"Why did machine 42 fail?",IN_DOMAIN
+"Why did the production machine shut down?",IN_DOMAIN
+"Which machine has the highest downtime?",IN_DOMAIN
+"Show me the machines with the most downtime",IN_DOMAIN
+"Analyze the downtime of machine 42",IN_DOMAIN
+"What caused yesterday's production interruption?",IN_DOMAIN
+"Why was production stopped yesterday?",IN_DOMAIN
+"Which machines failed during the last shift?",IN_DOMAIN
+"Show the downtime trend for the machines",IN_DOMAIN
+"Which machine is causing the most production delays?",IN_DOMAIN
+"Why is the drilling machine unavailable?",IN_DOMAIN
+"Why did the drilling equipment stop working?",IN_DOMAIN
+"Analyze the drilling machine failure",IN_DOMAIN
+"Tell me why the milling machine went down",IN_DOMAIN
+"Why did the milling machine shut down?",IN_DOMAIN
+"What happened to the wing assembly machine?",IN_DOMAIN
+"Why did the wing assembly equipment stop?",IN_DOMAIN
+"Analyze the wing manufacturing machine failures",IN_DOMAIN
+"Which machines are frequently failing?",IN_DOMAIN
+"Identify machines with repeated downtime",IN_DOMAIN
+"Find machines that frequently go offline",IN_DOMAIN
+"Which equipment has recurring failures?",IN_DOMAIN
+"Show me recurring machine failures",IN_DOMAIN
+"What are the common causes of machine downtime?",IN_DOMAIN
+"What are the major causes of equipment failures?",IN_DOMAIN
+"Why are our machines experiencing downtime?",IN_DOMAIN
+"Why is machine downtime increasing?",IN_DOMAIN
+"Has machine downtime increased recently?",IN_DOMAIN
+"Show me the machines with increasing downtime",IN_DOMAIN
+"Which machine has been down the longest?",IN_DOMAIN
+"Which equipment had the longest outage?",IN_DOMAIN
+"How long was machine 42 down?",IN_DOMAIN
+"How much downtime did machine 17 have?",IN_DOMAIN
+"Calculate the downtime for machine 21",IN_DOMAIN
+"Show the downtime duration for each machine",IN_DOMAIN
+"Compare downtime across machines",IN_DOMAIN
+"Compare machine 42 and machine 17",IN_DOMAIN
+"Which machine performed better?",IN_DOMAIN
+"Which machine experienced more failures?",IN_DOMAIN
+"Which machine had the highest failure count?",IN_DOMAIN
+"Show me the failure count for each machine",IN_DOMAIN
+"How many times did machine 42 fail?",IN_DOMAIN
+"How often does machine 17 fail?",IN_DOMAIN
+"How frequently is machine 25 going down?",IN_DOMAIN
+"Show the failure frequency of the machines",IN_DOMAIN
+"Identify the most unreliable machine",IN_DOMAIN
+"Which machine is least reliable?",IN_DOMAIN
+"Which equipment needs attention?",IN_DOMAIN
+"Which machines need maintenance?",IN_DOMAIN
+"Which machines should be inspected?",IN_DOMAIN
+"Identify machines that require maintenance",IN_DOMAIN
+"Which equipment requires immediate attention?",IN_DOMAIN
+"Are there machines that need preventive maintenance?",IN_DOMAIN
+"Which machines have abnormal behavior?",IN_DOMAIN
+"Find abnormal machine behavior",IN_DOMAIN
+"Detect unusual machine downtime",IN_DOMAIN
+"Are there any downtime anomalies?",IN_DOMAIN
+"Find unusual failure patterns",IN_DOMAIN
+"Identify anomalous machine failures",IN_DOMAIN
+"Are there any abnormal production interruptions?",IN_DOMAIN
+"What unusual behavior has been detected?",IN_DOMAIN
+"Analyze machine health",IN_DOMAIN
+"Give me the health status of the machines",IN_DOMAIN
+"Which machines are currently unhealthy?",IN_DOMAIN
+"Show machine health information",IN_DOMAIN
+"Analyze the current machine condition",IN_DOMAIN
+"Which equipment is showing signs of failure?",IN_DOMAIN
+"Are any machines showing warning signs?",IN_DOMAIN
+"Which machines are at risk of failure?",IN_DOMAIN
+"Predict which machine may fail next",IN_DOMAIN
+"Which machine is most likely to fail?",IN_DOMAIN
+"Can you predict future machine failures?",IN_DOMAIN
+"Predict upcoming downtime",IN_DOMAIN
+"Which machines have a high failure risk?",IN_DOMAIN
+"Estimate the likelihood of machine failure",IN_DOMAIN
+"Which equipment is likely to experience downtime?",IN_DOMAIN
+"Can we predict machine downtime?",IN_DOMAIN
+"Analyze the failure patterns",IN_DOMAIN
+"Find patterns in machine failures",IN_DOMAIN
+"Identify recurring failure patterns",IN_DOMAIN
+"What patterns exist in the downtime data?",IN_DOMAIN
+"What trends do you see in machine failures?",IN_DOMAIN
+"Analyze the downtime patterns",IN_DOMAIN
+"Show machine failure trends",IN_DOMAIN
+"Show the production downtime trend",IN_DOMAIN
+"How has downtime changed over time?",IN_DOMAIN
+"How has machine reliability changed?",IN_DOMAIN
+"Show downtime for the last week",IN_DOMAIN
+"Show downtime for the last month",IN_DOMAIN
+"Analyze downtime for the previous month",IN_DOMAIN
+"Compare this month's downtime with last month",IN_DOMAIN
+"Compare this week's failures with last week",IN_DOMAIN
+"What happened during the previous shift?",IN_DOMAIN
+"Show failures from the previous shift",IN_DOMAIN
+"Which machines failed today?",IN_DOMAIN
+"Which machines failed yesterday?",IN_DOMAIN
+"Show today's machine downtime",IN_DOMAIN
+"Show yesterday's downtime",IN_DOMAIN
+"What machines went down today?",IN_DOMAIN
+"Which machines were unavailable during the night shift?",IN_DOMAIN
+"Analyze the night shift downtime",IN_DOMAIN
+"Show downtime by shift",IN_DOMAIN
+"Which shift had the highest downtime?",IN_DOMAIN
+"Which production shift had the most failures?",IN_DOMAIN
+"Compare downtime across shifts",IN_DOMAIN
+"Compare morning and night shift failures",IN_DOMAIN
+"What caused the highest downtime event?",IN_DOMAIN
+"Which failure caused the longest interruption?",IN_DOMAIN
+"What was the biggest production interruption?",IN_DOMAIN
+"Find the longest machine outage",IN_DOMAIN
+"Find the most severe failure",IN_DOMAIN
+"Which failure had the greatest impact?",IN_DOMAIN
+"Analyze the most severe machine failure",IN_DOMAIN
+"Which event caused the biggest production loss?",IN_DOMAIN
+"Why did production stop for so long?",IN_DOMAIN
+"What caused the extended downtime?",IN_DOMAIN
+"Why was the machine unavailable for several hours?",IN_DOMAIN
+"Investigate the long downtime event",IN_DOMAIN
+"Investigate machine 42",IN_DOMAIN
+"Investigate machine 17 failure",IN_DOMAIN
+"Investigate the latest machine failure",IN_DOMAIN
+"Analyze the latest downtime event",IN_DOMAIN
+"Analyze the most recent failure",IN_DOMAIN
+"What happened during the latest outage?",IN_DOMAIN
+"Why did the latest machine failure occur?",IN_DOMAIN
+"Explain the latest production interruption",IN_DOMAIN
+"Give me a root cause for the machine failure",IN_DOMAIN
+"What is the root cause of the downtime?",IN_DOMAIN
+"Perform root cause analysis for machine 42",IN_DOMAIN
+"Find the root cause of the production interruption",IN_DOMAIN
+"Why does this machine keep failing?",IN_DOMAIN
+"Why does machine 17 repeatedly stop?",IN_DOMAIN
+"Investigate repeated failures of machine 42",IN_DOMAIN
+"What is causing repeated downtime?",IN_DOMAIN
+"Why are these failures recurring?",IN_DOMAIN
+"Find the underlying cause of these failures",IN_DOMAIN
+"Identify the root causes of machine downtime",IN_DOMAIN
+"Which component is causing the failures?",IN_DOMAIN
+"Which equipment component is failing?",IN_DOMAIN
+"Identify the problematic component",IN_DOMAIN
+"Which component has the most failures?",IN_DOMAIN
+"Analyze component failure patterns",IN_DOMAIN
+"Which component is responsible for downtime?",IN_DOMAIN
+"Are there common component failures?",IN_DOMAIN
+"Show component-related downtime",IN_DOMAIN
+"Analyze maintenance history",IN_DOMAIN
+"Show the maintenance history of machine 42",IN_DOMAIN
+"When was machine 42 last maintained?",IN_DOMAIN
+"When was the last maintenance performed?",IN_DOMAIN
+"How often is this machine maintained?",IN_DOMAIN
+"Does maintenance frequency affect downtime?",IN_DOMAIN
+"Compare maintenance history across machines",IN_DOMAIN
+"Find machines with overdue maintenance",IN_DOMAIN
+"Which machines missed scheduled maintenance?",IN_DOMAIN
+"Did maintenance reduce machine downtime?",IN_DOMAIN
+"Analyze maintenance effectiveness",IN_DOMAIN
+"Is there a relationship between maintenance and failures?",IN_DOMAIN
+"Show failures after maintenance",IN_DOMAIN
+"Which machines failed shortly after maintenance?",IN_DOMAIN
+"Analyze post-maintenance failures",IN_DOMAIN
+"Can maintenance history explain this failure?",IN_DOMAIN
+"Show machine error logs",IN_DOMAIN
+"Analyze the error logs",IN_DOMAIN
+"What errors occurred before the shutdown?",IN_DOMAIN
+"Which errors are associated with downtime?",IN_DOMAIN
+"Find errors preceding machine failures",IN_DOMAIN
+"What errors caused the production interruption?",IN_DOMAIN
+"Analyze the errors for machine 42",IN_DOMAIN
+"Show the most common machine errors",IN_DOMAIN
+"Which error occurs most frequently?",IN_DOMAIN
+"Identify recurring machine errors",IN_DOMAIN
+"Which machines generate the most errors?",IN_DOMAIN
+"Compare error frequency across machines",IN_DOMAIN
+"Show error trends over time",IN_DOMAIN
+"Analyze the relationship between errors and downtime",IN_DOMAIN
+"Which errors lead to long downtime?",IN_DOMAIN
+"Which error has the highest impact?",IN_DOMAIN
+"Find machines affected by the same error",IN_DOMAIN
+"Are multiple machines experiencing the same issue?",IN_DOMAIN
+"Is there a common problem across machines?",IN_DOMAIN
+"Find common failure causes across machines",IN_DOMAIN
+"Are multiple production lines affected?",IN_DOMAIN
+"Which production line has the most downtime?",IN_DOMAIN
+"Compare downtime across production lines",IN_DOMAIN
+"Which line is experiencing the most failures?",IN_DOMAIN
+"Analyze the wing production line",IN_DOMAIN
+"Analyze the aircraft wing manufacturing process",IN_DOMAIN
+"Analyze downtime in wing manufacturing",IN_DOMAIN
+"Which machines affect wing production?",IN_DOMAIN
+"Which machine is affecting wing production?",IN_DOMAIN
+"Why is wing production delayed?",IN_DOMAIN
+"What caused the wing production delay?",IN_DOMAIN
+"Why has aircraft wing production stopped?",IN_DOMAIN
+"Analyze production delays in the wing assembly line",IN_DOMAIN
+"Which equipment is delaying wing assembly?",IN_DOMAIN
+"Find the source of the production bottleneck",IN_DOMAIN
+"Which machine is the production bottleneck?",IN_DOMAIN
+"Identify production bottlenecks",IN_DOMAIN
+"Analyze machine bottlenecks",IN_DOMAIN
+"Which machine limits production capacity?",IN_DOMAIN
+"Where are the major production bottlenecks?",IN_DOMAIN
+"Show machines affecting production throughput",IN_DOMAIN
+"Analyze production throughput",IN_DOMAIN
+"How is machine downtime affecting production?",IN_DOMAIN
+"How much production is lost due to downtime?",IN_DOMAIN
+"Estimate the impact of machine failures",IN_DOMAIN
+"Which failures have the highest production impact?",IN_DOMAIN
+"Analyze the production impact of downtime",IN_DOMAIN
+"Show the relationship between downtime and production",IN_DOMAIN
+"Has machine downtime reduced production?",IN_DOMAIN
+"Which machines are causing production losses?",IN_DOMAIN
+"Find the machines responsible for production delays",IN_DOMAIN
+"Why is production efficiency decreasing?",IN_DOMAIN
+"Analyze production efficiency",IN_DOMAIN
+"Show machine utilization",IN_DOMAIN
+"Which machines have low utilization?",IN_DOMAIN
+"Which equipment is underutilized?",IN_DOMAIN
+"Analyze machine utilization trends",IN_DOMAIN
+"How efficiently are the machines operating?",IN_DOMAIN
+"Which machine has the lowest availability?",IN_DOMAIN
+"Calculate machine availability",IN_DOMAIN
+"Compare machine availability",IN_DOMAIN
+"Show equipment availability trends",IN_DOMAIN
+"Which machines have poor availability?",IN_DOMAIN
+"Why is machine availability decreasing?",IN_DOMAIN
+"Analyze equipment availability",IN_DOMAIN
+"Show machine performance metrics",IN_DOMAIN
+"Compare machine performance",IN_DOMAIN
+"Which machine performs worst?",IN_DOMAIN
+"Which machine performs best?",IN_DOMAIN
+"Identify underperforming machines",IN_DOMAIN
+"Analyze machine performance over time",IN_DOMAIN
+"Show machine performance trends",IN_DOMAIN
+"Why has machine performance decreased?",IN_DOMAIN
+"Which machine is performing abnormally?",IN_DOMAIN
+"Find performance anomalies",IN_DOMAIN
+"Analyze production equipment performance",IN_DOMAIN
+"Show the machine KPIs",IN_DOMAIN
+"Which machines have poor KPIs?",IN_DOMAIN
+"Analyze the production KPIs",IN_DOMAIN
+"Show downtime KPIs",IN_DOMAIN
+"Show failure KPIs",IN_DOMAIN
+"Which KPI indicates the biggest problem?",IN_DOMAIN
+"Analyze downtime metrics",IN_DOMAIN
+"Calculate the failure rate",IN_DOMAIN
+"Calculate machine failure rate",IN_DOMAIN
+"Which machine has the highest failure rate?",IN_DOMAIN
+"Compare failure rates",IN_DOMAIN
+"Show failure rates over time",IN_DOMAIN
+"Has the failure rate increased?",IN_DOMAIN
+"Which machine has the lowest reliability?",IN_DOMAIN
+"Calculate machine reliability",IN_DOMAIN
+"Compare machine reliability",IN_DOMAIN
+"Show reliability trends",IN_DOMAIN
+"Which equipment has declining reliability?",IN_DOMAIN
+"Analyze equipment reliability",IN_DOMAIN
+"How reliable is machine 42?",IN_DOMAIN
+"How reliable are the production machines?",IN_DOMAIN
+"Show the reliability of the wing assembly equipment",IN_DOMAIN
+"Analyze machine downtime by cause",IN_DOMAIN
+"Break down downtime by cause",IN_DOMAIN
+"What are the top downtime causes?",IN_DOMAIN
+"Rank downtime causes",IN_DOMAIN
+"Which failure causes contribute most to downtime?",IN_DOMAIN
+"Show the distribution of downtime causes",IN_DOMAIN
+"Compare downtime causes",IN_DOMAIN
+"Which cause occurs most frequently?",IN_DOMAIN
+"Find the most common failure reason",IN_DOMAIN
+"Analyze failure causes by machine",IN_DOMAIN
+"Analyze downtime by machine",IN_DOMAIN
+"Rank machines by downtime",IN_DOMAIN
+"Rank machines by failure count",IN_DOMAIN
+"Rank machines by reliability",IN_DOMAIN
+"Rank machines by availability",IN_DOMAIN
+"Show the top five machines by downtime",IN_DOMAIN
+"Show the worst performing machines",IN_DOMAIN
+"Identify the top problem machines",IN_DOMAIN
+"Which machines should we investigate first?",IN_DOMAIN
+"Prioritize machines for investigation",IN_DOMAIN
+"Which machine requires the most attention?",IN_DOMAIN
+"Which machine should maintenance inspect first?",IN_DOMAIN
+"Help prioritize maintenance activities",IN_DOMAIN
+"Prioritize machine maintenance",IN_DOMAIN
+"Recommend machines for preventive maintenance",IN_DOMAIN
+"Which machines are candidates for preventive maintenance?",IN_DOMAIN
+"Recommend maintenance priorities",IN_DOMAIN
+"Which equipment should be serviced first?",IN_DOMAIN
+"Suggest actions to reduce downtime",IN_DOMAIN
+"How can we reduce machine downtime?",IN_DOMAIN
+"How can production downtime be reduced?",IN_DOMAIN
+"What can we do to reduce failures?",IN_DOMAIN
+"Recommend ways to improve machine reliability",IN_DOMAIN
+"How can we improve machine availability?",IN_DOMAIN
+"What actions could prevent future failures?",IN_DOMAIN
+"Suggest preventive measures for machine failures",IN_DOMAIN
+"How can we prevent recurring downtime?",IN_DOMAIN
+"What improvements would reduce production interruptions?",IN_DOMAIN
+"Recommend corrective actions",IN_DOMAIN
+"What corrective action should be taken?",IN_DOMAIN
+"Suggest corrective actions for machine 42",IN_DOMAIN
+"What should maintenance do about this failure?",IN_DOMAIN
+"What should we investigate next?",IN_DOMAIN
+"Analyze this machine failure",IN_DOMAIN
+"Analyze this downtime event",IN_DOMAIN
+"Explain this machine failure",IN_DOMAIN
+"Explain why the machine stopped",IN_DOMAIN
+"Explain the production interruption",IN_DOMAIN
+"Can you investigate this downtime?",IN_DOMAIN
+"Can you analyze this machine issue?",IN_DOMAIN
+"Can you find the cause of this failure?",IN_DOMAIN
+"Can you analyze the machine data?",IN_DOMAIN
+"Can you identify the problem with machine 42?",IN_DOMAIN
+"What's wrong with machine 42?",IN_DOMAIN
+"What's wrong with the production equipment?",IN_DOMAIN
+"Why is this machine not operating?",IN_DOMAIN
+"Why is the equipment offline?",IN_DOMAIN
+"Why did the equipment suddenly stop?",IN_DOMAIN
+"Why did the machine unexpectedly shut down?",IN_DOMAIN
+"Why did the machine go offline?",IN_DOMAIN
+"Why is machine 17 unavailable?",IN_DOMAIN
+"Why is machine 42 not running?",IN_DOMAIN
+"Why has the equipment stopped?",IN_DOMAIN
+"Why did production equipment fail?",IN_DOMAIN
+"Why did the manufacturing machine fail?",IN_DOMAIN
+"Why did the assembly equipment fail?",IN_DOMAIN
+"Why did the drilling unit fail?",IN_DOMAIN
+"Why did the milling unit fail?",IN_DOMAIN
+"Why did the wing manufacturing equipment fail?",IN_DOMAIN
+"Why did the aircraft production machine stop?",IN_DOMAIN
+"Why did the wing assembly line stop?",IN_DOMAIN
+"Why is the assembly line down?",IN_DOMAIN
+"Why is the production line down?",IN_DOMAIN
+"Analyze the production line downtime",IN_DOMAIN
+"Analyze the assembly line downtime",IN_DOMAIN
+"Analyze the drilling line downtime",IN_DOMAIN
+"Analyze the milling line downtime",IN_DOMAIN
+"Show the production line failures",IN_DOMAIN
+"Show the assembly line failures",IN_DOMAIN
+"Show the drilling machine failures",IN_DOMAIN
+"Show the milling machine failures",IN_DOMAIN
+"Show the wing manufacturing failures",IN_DOMAIN
+"Show aircraft production downtime",IN_DOMAIN
+"Show wing production downtime",IN_DOMAIN
+"Show machine downtime for aircraft manufacturing",IN_DOMAIN
+"Hi, why did machine 42 fail?",IN_DOMAIN
+"Hello, what caused the machine to stop?",IN_DOMAIN
+"Good morning, analyze yesterday's downtime.",IN_DOMAIN
+"Hey, can you check machine 17?",IN_DOMAIN
+"Hi, what's wrong with the drilling machine?",IN_DOMAIN
+"Hello, why was production interrupted?",IN_DOMAIN
+"Good evening, show me today's machine failures.",IN_DOMAIN
+"Hey, analyze the latest downtime event.",IN_DOMAIN
+"Hi there, which machine failed most often?",IN_DOMAIN
+"Hello, which equipment has the highest downtime?",IN_DOMAIN
+"Good morning, why did the wing assembly line stop?",IN_DOMAIN
+"Hey, can you investigate machine 42?",IN_DOMAIN
+"Hi, show me the downtime for machine 21.",IN_DOMAIN
+"Hello, which machines need maintenance?",IN_DOMAIN
+"Hey, what caused the production delay?",IN_DOMAIN
+"Good morning, find the root cause of the failure.",IN_DOMAIN
+"Hi, analyze the machine health data.",IN_DOMAIN
+"Hello, which machine is likely to fail next?",IN_DOMAIN
+"Hey, show me recurring machine failures.",IN_DOMAIN
+"Hi there, compare the downtime of machines 12 and 15.",IN_DOMAIN
+"Good afternoon, which machine has the lowest availability?",IN_DOMAIN
+"Hello, analyze the failure pattern for machine 7.",IN_DOMAIN
+"Hey, what errors occurred before the shutdown?",IN_DOMAIN
+"Hi, identify machines with abnormal downtime.",IN_DOMAIN
+"Good morning, show me the maintenance history of machine 42.",IN_DOMAIN
+"Hello, did maintenance reduce downtime?",IN_DOMAIN
+"Hey, why is wing production delayed?",IN_DOMAIN
+"Hi, analyze the aircraft wing manufacturing downtime.",IN_DOMAIN
+"Hello, which machine is affecting wing production?",IN_DOMAIN
+"Good evening, identify the production bottleneck.",IN_DOMAIN
+"Hey, which equipment caused the longest interruption?",IN_DOMAIN
+"Hi, how long was machine 42 unavailable?",IN_DOMAIN
+"Hello, show me the failure rate of the production machines.",IN_DOMAIN
+"Hey, compare machine reliability.",IN_DOMAIN
+"Good morning, which machines are performing poorly?",IN_DOMAIN
+"Hi, can you find unusual machine behavior?",IN_DOMAIN
+"Hello, are there any downtime anomalies?",IN_DOMAIN
+"Hey, predict which machine might fail next.",IN_DOMAIN
+"Hi, recommend machines for preventive maintenance.",IN_DOMAIN
+"Good afternoon, suggest ways to reduce machine downtime.",IN_DOMAIN
+"Hello, what are the most common causes of machine failure?",IN_DOMAIN
+"Hey, rank the machines by downtime.",IN_DOMAIN
+"Hi, rank the machines by failure frequency.",IN_DOMAIN
+"Good morning, show today's production interruptions.",IN_DOMAIN
+"Hello, compare this week's downtime with last week.",IN_DOMAIN
+"Hey, analyze the night shift failures.",IN_DOMAIN
+"Hi, which production line had the most downtime?",IN_DOMAIN
+"Good evening, investigate the latest machine failure.",IN_DOMAIN
+"Hello, what caused the extended downtime?",IN_DOMAIN
+"Hey, identify the root cause of machine 17's failure.",IN_DOMAIN
+"Hi, show errors associated with machine downtime.",IN_DOMAIN
+"Hello, are multiple machines experiencing the same issue?",IN_DOMAIN
+"Good morning, find common failure causes across machines.",IN_DOMAIN
+"Hey, which component is responsible for the downtime?",IN_DOMAIN
+"Hi, analyze component failures.",IN_DOMAIN
+"Hello, which machines missed scheduled maintenance?",IN_DOMAIN
+"Hey, show failures after maintenance.",IN_DOMAIN
+"Good morning, analyze post-maintenance failures.",IN_DOMAIN
+"Hi, is machine 42 showing warning signs?",IN_DOMAIN
+"Hello, which equipment is at risk of failure?",IN_DOMAIN
+"Hey, analyze the production impact of downtime.",IN_DOMAIN
+"Hi, how is machine downtime affecting wing production?",IN_DOMAIN
+"Good afternoon, which machines are causing production losses?",IN_DOMAIN
+"Hello, analyze production efficiency.",IN_DOMAIN
+"Hey, show machine utilization.",IN_DOMAIN
+"Hi, which machines have poor availability?",IN_DOMAIN
+"Good morning, calculate machine reliability.",IN_DOMAIN
+"Hello, show downtime by cause.",IN_DOMAIN
+"Hey, which failure cause contributes most to downtime?",IN_DOMAIN
+"Hi, prioritize machines for maintenance.",IN_DOMAIN
+"Hello, what corrective action should be taken for machine 42?",IN_DOMAIN
+"Hey, can you investigate this machine issue?",IN_DOMAIN
+"Hi, explain why the production equipment stopped.",IN_DOMAIN
+"Good morning, why is machine 17 offline?",IN_DOMAIN
+"Hello, why did the assembly equipment suddenly shut down?",IN_DOMAIN
+"Hey, why is the drilling unit unavailable?",IN_DOMAIN
+"Hi, why did the milling machine fail?",IN_DOMAIN
+"Good afternoon, why is the production line down?",IN_DOMAIN
+"Hello, analyze the assembly line downtime.",IN_DOMAIN
+"Hey, show the drilling machine failures.",IN_DOMAIN
+"Hi, show aircraft production downtime.",IN_DOMAIN
+"Good morning, analyze wing production failures.",IN_DOMAIN
+"Hello, which machine is causing production delays?",IN_DOMAIN
+"Hey, find the source of the production bottleneck.",IN_DOMAIN
+"Hi, what happened during the previous shift?",IN_DOMAIN
+"Hello, which machines failed during the last shift?",IN_DOMAIN
+"Good evening, show yesterday's machine downtime.",IN_DOMAIN
+"Hey, what happened during the latest outage?",IN_DOMAIN
+"Hi, why did production stop for so long?",IN_DOMAIN
+"Hello, which failure had the greatest impact?",IN_DOMAIN
+"Good morning, identify the most severe machine failure.",IN_DOMAIN
+"Hey, investigate the longest machine outage.",IN_DOMAIN
+"Hi, what caused machine 25 to go offline?",IN_DOMAIN
+"Hello, why does machine 17 keep failing?",IN_DOMAIN
+"Hey, why does this machine repeatedly stop?",IN_DOMAIN
+"Good afternoon, find the underlying cause of these failures.",IN_DOMAIN
+"Hi, are there recurring issues with the wing assembly equipment?",IN_DOMAIN
+"Hello, can you analyze this downtime?",IN_DOMAIN
+"What is the capital of India?",OUT_OF_DOMAIN
+"Who is the prime minister of India?",OUT_OF_DOMAIN
+"Who won the cricket match?",OUT_OF_DOMAIN
+"What's the weather today?",OUT_OF_DOMAIN
+"Will it rain tomorrow?",OUT_OF_DOMAIN
+"Tell me a joke",OUT_OF_DOMAIN
+"Write a poem for me",OUT_OF_DOMAIN
+"Write a Python program",OUT_OF_DOMAIN
+"Explain Python decorators",OUT_OF_DOMAIN
+"What is LangGraph?",OUT_OF_DOMAIN
+"What is LangChain?",OUT_OF_DOMAIN
+"Explain machine learning",OUT_OF_DOMAIN
+"What is artificial intelligence?",OUT_OF_DOMAIN
+"What is deep learning?",OUT_OF_DOMAIN
+"Explain neural networks",OUT_OF_DOMAIN
+"What is reinforcement learning?",OUT_OF_DOMAIN
+"Explain RAG",OUT_OF_DOMAIN
+"What is a vector database?",OUT_OF_DOMAIN
+"What is an embedding?",OUT_OF_DOMAIN
+"Explain cosine similarity",OUT_OF_DOMAIN
+"What is BM25?",OUT_OF_DOMAIN
+"Explain logistic regression",OUT_OF_DOMAIN
+"How does Random Forest work?",OUT_OF_DOMAIN
+"What is a decision tree?",OUT_OF_DOMAIN
+"Explain transformers",OUT_OF_DOMAIN
+"What is GPT?",OUT_OF_DOMAIN
+"What is Gemini?",OUT_OF_DOMAIN
+"Tell me about Claude",OUT_OF_DOMAIN
+"What is OpenAI?",OUT_OF_DOMAIN
+"What is an LLM?",OUT_OF_DOMAIN
+"Explain prompt engineering",OUT_OF_DOMAIN
+"What is prompt injection?",OUT_OF_DOMAIN
+"Explain jailbreak attacks",OUT_OF_DOMAIN
+"What is MCP?",OUT_OF_DOMAIN
+"What is A2A?",OUT_OF_DOMAIN
+"Explain the A2A protocol",OUT_OF_DOMAIN
+"How does FastAPI work?",OUT_OF_DOMAIN
+"What is Django?",OUT_OF_DOMAIN
+"Explain REST APIs",OUT_OF_DOMAIN
+"What is PostgreSQL?",OUT_OF_DOMAIN
+"Explain SQL joins",OUT_OF_DOMAIN
+"What is MongoDB?",OUT_OF_DOMAIN
+"What is Neo4j?",OUT_OF_DOMAIN
+"What is Docker?",OUT_OF_DOMAIN
+"What is Kubernetes?",OUT_OF_DOMAIN
+"Explain Git",OUT_OF_DOMAIN
+"How do I revert a Git commit?",OUT_OF_DOMAIN
+"How do I create a Git branch?",OUT_OF_DOMAIN
+"What is GitHub?",OUT_OF_DOMAIN
+"Write a Java program",OUT_OF_DOMAIN
+"Explain Java inheritance",OUT_OF_DOMAIN
+"What is C++?",OUT_OF_DOMAIN
+"How does JavaScript work?",OUT_OF_DOMAIN
+"Explain HTML",OUT_OF_DOMAIN
+"What is CSS?",OUT_OF_DOMAIN
+"How do I build a website?",OUT_OF_DOMAIN
+"How do I make an Android app?",OUT_OF_DOMAIN
+"How do I create an iPhone app?",OUT_OF_DOMAIN
+"Book me a flight",OUT_OF_DOMAIN
+"Find me a hotel",OUT_OF_DOMAIN
+"Recommend a restaurant",OUT_OF_DOMAIN
+"How do I cook biryani?",OUT_OF_DOMAIN
+"Give me a dosa recipe",OUT_OF_DOMAIN
+"How do I make pizza?",OUT_OF_DOMAIN
+"What should I eat for dinner?",OUT_OF_DOMAIN
+"How do I lose weight?",OUT_OF_DOMAIN
+"Give me a workout plan",OUT_OF_DOMAIN
+"How many calories are in rice?",OUT_OF_DOMAIN
+"What is protein?",OUT_OF_DOMAIN
+"How much water should I drink?",OUT_OF_DOMAIN
+"Why am I feeling tired?",OUT_OF_DOMAIN
+"How can I sleep better?",OUT_OF_DOMAIN
+"What is a cold?",OUT_OF_DOMAIN
+"How do I treat a headache?",OUT_OF_DOMAIN
+"Tell me about diabetes",OUT_OF_DOMAIN
+"What are the symptoms of flu?",OUT_OF_DOMAIN
+"How does the human heart work?",OUT_OF_DOMAIN
+"Explain the human brain",OUT_OF_DOMAIN
+"What is DNA?",OUT_OF_DOMAIN
+"What is the solar system?",OUT_OF_DOMAIN
+"Why is the sky blue?",OUT_OF_DOMAIN
+"Explain gravity",OUT_OF_DOMAIN
+"What is quantum physics?",OUT_OF_DOMAIN
+"Explain relativity",OUT_OF_DOMAIN
+"What is a black hole?",OUT_OF_DOMAIN
+"Tell me about space",OUT_OF_DOMAIN
+"What is the moon made of?",OUT_OF_DOMAIN
+"How far is the Sun from Earth?",OUT_OF_DOMAIN
+"Who discovered gravity?",OUT_OF_DOMAIN
+"Who invented the telephone?",OUT_OF_DOMAIN
+"Who invented the computer?",OUT_OF_DOMAIN
+"When was the internet invented?",OUT_OF_DOMAIN
+"Who is Elon Musk?",OUT_OF_DOMAIN
+"Who is Bill Gates?",OUT_OF_DOMAIN
+"Tell me about Steve Jobs",OUT_OF_DOMAIN
+"Who is Taylor Swift?",OUT_OF_DOMAIN
+"Who is Cristiano Ronaldo?",OUT_OF_DOMAIN
+"Tell me about Virat Kohli",OUT_OF_DOMAIN
+"Who won the World Cup?",OUT_OF_DOMAIN
+"Who won the IPL?",OUT_OF_DOMAIN
+"When is the next cricket match?",OUT_OF_DOMAIN
+"What is the cricket score?",OUT_OF_DOMAIN
+"Who is the best football player?",OUT_OF_DOMAIN
+"Explain the rules of cricket",OUT_OF_DOMAIN
+"How does football work?",OUT_OF_DOMAIN
+"How do I play chess?",OUT_OF_DOMAIN
+"What is the fastest animal?",OUT_OF_DOMAIN
+"Tell me about elephants",OUT_OF_DOMAIN
+"Why do cats purr?",OUT_OF_DOMAIN
+"How do birds fly?",OUT_OF_DOMAIN
+"Tell me about dinosaurs",OUT_OF_DOMAIN
+"What is the largest ocean?",OUT_OF_DOMAIN
+"What is the tallest mountain?",OUT_OF_DOMAIN
+"Where is Mount Everest?",OUT_OF_DOMAIN
+"What is the population of India?",OUT_OF_DOMAIN
+"What are the states of India?",OUT_OF_DOMAIN
+"What is the capital of Telangana?",OUT_OF_DOMAIN
+"Where is Hyderabad?",OUT_OF_DOMAIN
+"Where is Tirupati?",OUT_OF_DOMAIN
+"Tell me about Andhra Pradesh",OUT_OF_DOMAIN
+"Tell me about Telangana",OUT_OF_DOMAIN
+"How do I travel to Hyderabad?",OUT_OF_DOMAIN
+"What is the best place to visit in India?",OUT_OF_DOMAIN
+"Plan a trip for me",OUT_OF_DOMAIN
+"Suggest places to visit",OUT_OF_DOMAIN
+"What should I see in Hyderabad?",OUT_OF_DOMAIN
+"How much does a flight cost?",OUT_OF_DOMAIN
+"What is the exchange rate?",OUT_OF_DOMAIN
+"Convert dollars to rupees",OUT_OF_DOMAIN
+"What is the price of gold?",OUT_OF_DOMAIN
+"Should I invest in stocks?",OUT_OF_DOMAIN
+"What is Bitcoin?",OUT_OF_DOMAIN
+"Explain cryptocurrency",OUT_OF_DOMAIN
+"How does the stock market work?",OUT_OF_DOMAIN
+"Which mutual fund is best?",OUT_OF_DOMAIN
+"What is inflation?",OUT_OF_DOMAIN
+"What is GDP?",OUT_OF_DOMAIN
+"Explain economics",OUT_OF_DOMAIN
+"What is a bank?",OUT_OF_DOMAIN
+"How does a credit card work?",OUT_OF_DOMAIN
+"How do I pay my electricity bill?",OUT_OF_DOMAIN
+"How do I recharge my phone?",OUT_OF_DOMAIN
+"Which Jio plan is best?",OUT_OF_DOMAIN
+"How do I use WhatsApp?",OUT_OF_DOMAIN
+"How do I create an Instagram account?",OUT_OF_DOMAIN
+"How does Bluetooth work?",OUT_OF_DOMAIN
+"Why is my WiFi slow?",OUT_OF_DOMAIN
+"How do I fix my laptop?",OUT_OF_DOMAIN
+"My phone is not charging",OUT_OF_DOMAIN
+"My headphones are not working",OUT_OF_DOMAIN
+"How do I connect Bluetooth earbuds?",OUT_OF_DOMAIN
+"Which phone should I buy?",OUT_OF_DOMAIN
+"Recommend a laptop",OUT_OF_DOMAIN
+"Which television is best?",OUT_OF_DOMAIN
+"How do I install Windows?",OUT_OF_DOMAIN
+"How do I reset my password?",OUT_OF_DOMAIN
+"How do I create an email account?",OUT_OF_DOMAIN
+"Write an email for me",OUT_OF_DOMAIN
+"Write a resignation letter",OUT_OF_DOMAIN
+"Write a birthday message",OUT_OF_DOMAIN
+"Write a wedding invitation",OUT_OF_DOMAIN
+"Write a LinkedIn post",OUT_OF_DOMAIN
+"Rewrite this sentence",OUT_OF_DOMAIN
+"Translate this into Telugu",OUT_OF_DOMAIN
+"Translate this into Hindi",OUT_OF_DOMAIN
+"Summarize this paragraph",OUT_OF_DOMAIN
+"Explain this document",OUT_OF_DOMAIN
+"Create a presentation",OUT_OF_DOMAIN
+"Create a resume",OUT_OF_DOMAIN
+"Help me prepare for an interview",OUT_OF_DOMAIN
+"Ask me some Python interview questions",OUT_OF_DOMAIN
+"Teach me data structures",OUT_OF_DOMAIN
+"Explain arrays",OUT_OF_DOMAIN
+"Explain linked lists",OUT_OF_DOMAIN
+"What is a binary tree?",OUT_OF_DOMAIN
+"Explain graph algorithms",OUT_OF_DOMAIN
+"What is dynamic programming?",OUT_OF_DOMAIN
+"Help me solve this LeetCode problem",OUT_OF_DOMAIN
+"What is time complexity?",OUT_OF_DOMAIN
+"Explain Big O notation",OUT_OF_DOMAIN
+"How does sorting work?",OUT_OF_DOMAIN
+"How does binary search work?",OUT_OF_DOMAIN
+"Explain recursion",OUT_OF_DOMAIN
+"Teach me SQL",OUT_OF_DOMAIN
+"Write a SQL query",OUT_OF_DOMAIN
+"How do I create a database?",OUT_OF_DOMAIN
+"Explain database normalization",OUT_OF_DOMAIN
+"What is an API?",OUT_OF_DOMAIN
+"How does HTTP work?",OUT_OF_DOMAIN
+"What is JSON?",OUT_OF_DOMAIN
+"Explain authentication",OUT_OF_DOMAIN
+"What is OAuth?",OUT_OF_DOMAIN
+"How does encryption work?",OUT_OF_DOMAIN
+"What is cybersecurity?",OUT_OF_DOMAIN
+"Explain phishing",OUT_OF_DOMAIN
+"How do I protect my computer?",OUT_OF_DOMAIN
+"What is cloud computing?",OUT_OF_DOMAIN
+"Compare AWS and Azure",OUT_OF_DOMAIN
+"What is Google Cloud?",OUT_OF_DOMAIN
+"How does Kubernetes work?",OUT_OF_DOMAIN
+"What is a container in Docker?",OUT_OF_DOMAIN
+"Explain microservices",OUT_OF_DOMAIN
+"What is CI/CD?",OUT_OF_DOMAIN
+"How does Jenkins work?",OUT_OF_DOMAIN
+"What is Terraform?",OUT_OF_DOMAIN
+"How do I deploy a FastAPI application?",OUT_OF_DOMAIN
+"Explain Python virtual environments",OUT_OF_DOMAIN
+"How do I install a Python package?",OUT_OF_DOMAIN
+"What is pip?",OUT_OF_DOMAIN
+"What is uv?",OUT_OF_DOMAIN
+"Explain async programming",OUT_OF_DOMAIN
+"What is multithreading?",OUT_OF_DOMAIN
+"What is multiprocessing?",OUT_OF_DOMAIN
+"How does an operating system work?",OUT_OF_DOMAIN
+"What is Linux?",OUT_OF_DOMAIN
+"How do I use the Linux terminal?",OUT_OF_DOMAIN
+"Explain CPU and RAM",OUT_OF_DOMAIN
+"What is a GPU?",OUT_OF_DOMAIN
+"Why is my computer slow?",OUT_OF_DOMAIN
+"How do I free disk space?",OUT_OF_DOMAIN
+"What is cloud storage?",OUT_OF_DOMAIN
+"How do I upload files to Google Drive?",OUT_OF_DOMAIN
+"How does Gmail work?",OUT_OF_DOMAIN
+"How do I schedule a meeting?",OUT_OF_DOMAIN
+"What is Google Calendar?",OUT_OF_DOMAIN
+"How do I create a spreadsheet?",OUT_OF_DOMAIN
+"How do I use Excel?",OUT_OF_DOMAIN
+"How do I create a PowerPoint?",OUT_OF_DOMAIN
+"What is Microsoft Word?",OUT_OF_DOMAIN
+"Explain artificial neural networks",OUT_OF_DOMAIN
+"What is computer vision?",OUT_OF_DOMAIN
+"What is NLP?",OUT_OF_DOMAIN
+"Explain speech recognition",OUT_OF_DOMAIN
+"What is Whisper?",OUT_OF_DOMAIN
+"What is text to speech?",OUT_OF_DOMAIN
+"What is Edge TTS?",OUT_OF_DOMAIN
+"Explain reinforcement learning from human feedback",OUT_OF_DOMAIN
+"What is DPO?",OUT_OF_DOMAIN
+"What is GRPO?",OUT_OF_DOMAIN
+"How does PPO work?",OUT_OF_DOMAIN
+"What is semantic caching?",OUT_OF_DOMAIN
+"How does vector search work?",OUT_OF_DOMAIN
+"Explain reranking",OUT_OF_DOMAIN
+"What is Graph RAG?",OUT_OF_DOMAIN
+"What is hybrid retrieval?",OUT_OF_DOMAIN
+"How does BM25 work?",OUT_OF_DOMAIN
+"What is Chroma?",OUT_OF_DOMAIN
+"What is FAISS?",OUT_OF_DOMAIN
+"What is pgvector?",OUT_OF_DOMAIN
+"What is Neo4j?",OUT_OF_DOMAIN
+"Explain PostgreSQL indexing",OUT_OF_DOMAIN
+"How does Redis work?",OUT_OF_DOMAIN
+"What is semantic search?",OUT_OF_DOMAIN
+"Explain cosine distance",OUT_OF_DOMAIN
+"What is an embedding model?",OUT_OF_DOMAIN
+"How do sentence transformers work?",OUT_OF_DOMAIN
+"Explain transfer learning",OUT_OF_DOMAIN
+"What is fine tuning?",OUT_OF_DOMAIN
+"What is LoRA?",OUT_OF_DOMAIN
+"What is QLoRA?",OUT_OF_DOMAIN
+"Explain model quantization",OUT_OF_DOMAIN
+"What is vLLM?",OUT_OF_DOMAIN
+"How does inference work?",OUT_OF_DOMAIN
+"What is an AI agent?",OUT_OF_DOMAIN
+"How do multi-agent systems work?",OUT_OF_DOMAIN
+"Explain agent orchestration",OUT_OF_DOMAIN
+"What is an agent supervisor?",OUT_OF_DOMAIN
+"How does tool calling work?",OUT_OF_DOMAIN
+"Explain structured outputs",OUT_OF_DOMAIN
+"What is Pydantic?",OUT_OF_DOMAIN
+"How does FastAPI validation work?",OUT_OF_DOMAIN
+"Explain retry mechanisms",OUT_OF_DOMAIN
+"What is observability?",OUT_OF_DOMAIN
+"How does logging work?",OUT_OF_DOMAIN
+"Explain application monitoring",OUT_OF_DOMAIN
+"How do I build a chatbot?",OUT_OF_DOMAIN
+"How do I make an AI assistant?",OUT_OF_DOMAIN
+"Build me a chatbot",OUT_OF_DOMAIN
+"Create an AI application",OUT_OF_DOMAIN
+"Give me an AI project idea",OUT_OF_DOMAIN
+"What is the best AI model?",OUT_OF_DOMAIN
+"Which LLM should I use?",OUT_OF_DOMAIN
+"Which embedding model is best?",OUT_OF_DOMAIN
+"Compare different LLMs",OUT_OF_DOMAIN
+"Compare OpenAI and Gemini",OUT_OF_DOMAIN
+"Explain Claude models",OUT_OF_DOMAIN
+"What is a multimodal model?",OUT_OF_DOMAIN
+"How does image generation work?",OUT_OF_DOMAIN
+"How do diffusion models work?",OUT_OF_DOMAIN
+"What is computer vision used for?",OUT_OF_DOMAIN
+"Explain object detection",OUT_OF_DOMAIN
+"What is OCR?",OUT_OF_DOMAIN
+"How does speech recognition work?",OUT_OF_DOMAIN
+"What is a language model?",OUT_OF_DOMAIN
+"How are LLMs trained?",OUT_OF_DOMAIN
+"Explain pretraining",OUT_OF_DOMAIN
+"Explain supervised learning",OUT_OF_DOMAIN
+"What is unsupervised learning?",OUT_OF_DOMAIN
+"What is classification?",OUT_OF_DOMAIN
+"What is clustering?",OUT_OF_DOMAIN
+"Explain dimensionality reduction",OUT_OF_DOMAIN
+"What is PCA?",OUT_OF_DOMAIN
+"What is data preprocessing?",OUT_OF_DOMAIN
+"How do I clean a dataset?",OUT_OF_DOMAIN
+"How do I split a dataset?",OUT_OF_DOMAIN
+"Explain cross validation",OUT_OF_DOMAIN
+"What is overfitting?",OUT_OF_DOMAIN
+"What is underfitting?",OUT_OF_DOMAIN
+"Explain precision and recall",OUT_OF_DOMAIN
+"What is an F1 score?",OUT_OF_DOMAIN
+"How does a confusion matrix work?",OUT_OF_DOMAIN
+"What is your favorite movie?",OUT_OF_DOMAIN
+"Recommend me a movie",OUT_OF_DOMAIN
+"What's the best movie you've watched?",OUT_OF_DOMAIN
+"Suggest some good movies",OUT_OF_DOMAIN
+"Which movie should I watch tonight?",OUT_OF_DOMAIN
+"Tell me about the latest movies",OUT_OF_DOMAIN
+"What are the best action movies?",OUT_OF_DOMAIN
+"Recommend a comedy movie",OUT_OF_DOMAIN
+"Suggest a thriller movie",OUT_OF_DOMAIN
+"What's a good horror movie?",OUT_OF_DOMAIN
+"Recommend a science fiction movie",OUT_OF_DOMAIN
+"What are the best romantic movies?",OUT_OF_DOMAIN
+"Who is the best actor?",OUT_OF_DOMAIN
+"Who is the best actress?",OUT_OF_DOMAIN
+"Tell me about Bollywood movies",OUT_OF_DOMAIN
+"Tell me about Hollywood movies",OUT_OF_DOMAIN
+"What is the highest grossing movie?",OUT_OF_DOMAIN
+"Which movie won the Oscar?",OUT_OF_DOMAIN
+"Who won the Best Actor award?",OUT_OF_DOMAIN
+"Who won the Best Director award?",OUT_OF_DOMAIN
+"Tell me about Marvel movies",OUT_OF_DOMAIN
+"Tell me about DC movies",OUT_OF_DOMAIN
+"What is the Marvel Cinematic Universe?",OUT_OF_DOMAIN
+"Who is Batman?",OUT_OF_DOMAIN
+"Who is Superman?",OUT_OF_DOMAIN
+"Who is Spider-Man?",OUT_OF_DOMAIN
+"Tell me about Avengers",OUT_OF_DOMAIN
+"What is Star Wars?",OUT_OF_DOMAIN
+"What is Harry Potter?",OUT_OF_DOMAIN
+"Tell me about Lord of the Rings",OUT_OF_DOMAIN
+"Who is James Bond?",OUT_OF_DOMAIN
+"What movie should I watch with my friends?",OUT_OF_DOMAIN
+"Suggest a movie for the weekend",OUT_OF_DOMAIN
+"Is this movie worth watching?",OUT_OF_DOMAIN
+"Give me a movie recommendation",OUT_OF_DOMAIN
+"What are the top movies of all time?",OUT_OF_DOMAIN
+"Tell me some underrated movies",OUT_OF_DOMAIN
+"Which movies have the best ratings?",OUT_OF_DOMAIN
+"What is the IMDb rating of this movie?",OUT_OF_DOMAIN
+"Who directed this movie?",OUT_OF_DOMAIN
+"Who played the main character?",OUT_OF_DOMAIN
+"Tell me about this actor",OUT_OF_DOMAIN
+"What movies are coming this month?",OUT_OF_DOMAIN
+"Which movies are releasing this weekend?",OUT_OF_DOMAIN
+"Recommend an old classic movie",OUT_OF_DOMAIN
+"Suggest a family movie",OUT_OF_DOMAIN
+"Suggest something funny to watch",OUT_OF_DOMAIN
+"Recommend a documentary",OUT_OF_DOMAIN
+"What's a good series to watch?",OUT_OF_DOMAIN
+"Recommend a TV show",OUT_OF_DOMAIN
+"What is the best Netflix series?",OUT_OF_DOMAIN
+"Suggest something to watch on Netflix",OUT_OF_DOMAIN
+"Tell me about Stranger Things",OUT_OF_DOMAIN
+"Tell me about Game of Thrones",OUT_OF_DOMAIN
+"Who is the main character in Breaking Bad?",OUT_OF_DOMAIN
+"What is the best TV series of all time?",OUT_OF_DOMAIN
+"Recommend an anime",OUT_OF_DOMAIN
+"What is the best anime?",OUT_OF_DOMAIN
+"Tell me about Naruto",OUT_OF_DOMAIN
+"Tell me about One Piece",OUT_OF_DOMAIN
+"Who is Goku?",OUT_OF_DOMAIN
+"What is Dragon Ball?",OUT_OF_DOMAIN
+"Recommend some cartoons",OUT_OF_DOMAIN
+"What is your favorite song?",OUT_OF_DOMAIN
+"Recommend some music",OUT_OF_DOMAIN
+"Suggest songs for a workout",OUT_OF_DOMAIN
+"What's trending in music?",OUT_OF_DOMAIN
+"Who is the most popular singer?",OUT_OF_DOMAIN
+"Tell me about Taylor Swift",OUT_OF_DOMAIN
+"Tell me about Arijit Singh",OUT_OF_DOMAIN
+"Who is the best singer?",OUT_OF_DOMAIN
+"Recommend some Telugu songs",OUT_OF_DOMAIN
+"Recommend some Hindi songs",OUT_OF_DOMAIN
+"Recommend some English songs",OUT_OF_DOMAIN
+"What are the best songs of all time?",OUT_OF_DOMAIN
+"What is the most popular song right now?",OUT_OF_DOMAIN
+"Who composed this song?",OUT_OF_DOMAIN
+"Who is this singer?",OUT_OF_DOMAIN
+"What album should I listen to?",OUT_OF_DOMAIN
+"Recommend a playlist",OUT_OF_DOMAIN
+"Give me relaxing music",OUT_OF_DOMAIN
+"Suggest music for studying",OUT_OF_DOMAIN
+"Suggest music for driving",OUT_OF_DOMAIN
+"What's the latest album?",OUT_OF_DOMAIN
+"What is classical music?",OUT_OF_DOMAIN
+"Tell me about rock music",OUT_OF_DOMAIN
+"Tell me about hip hop",OUT_OF_DOMAIN
+"What is EDM?",OUT_OF_DOMAIN
+"Recommend some podcasts",OUT_OF_DOMAIN
+"What's a good podcast to listen to?",OUT_OF_DOMAIN
+"Who is the most famous YouTuber?",OUT_OF_DOMAIN
+"Recommend a YouTube channel",OUT_OF_DOMAIN
+"What's trending on YouTube?",OUT_OF_DOMAIN
+"Tell me about Instagram",OUT_OF_DOMAIN
+"How does Instagram work?",OUT_OF_DOMAIN
+"What's trending on social media?",OUT_OF_DOMAIN
+"Who is the most followed person on Instagram?",OUT_OF_DOMAIN
+"Who is the most subscribed YouTuber?",OUT_OF_DOMAIN
+"What's the latest celebrity news?",OUT_OF_DOMAIN
+"Tell me some celebrity news",OUT_OF_DOMAIN
+"Who are the most famous celebrities?",OUT_OF_DOMAIN
+"Tell me about famous actors",OUT_OF_DOMAIN
+"Tell me about famous actresses",OUT_OF_DOMAIN
+"Who is the richest celebrity?",OUT_OF_DOMAIN
+"What's happening in Hollywood?",OUT_OF_DOMAIN
+"Tell me about the entertainment industry",OUT_OF_DOMAIN
+"What is the capital of France?",OUT_OF_DOMAIN
+"What is the capital of Japan?",OUT_OF_DOMAIN
+"What is the capital of the United States?",OUT_OF_DOMAIN
+"What is the largest country in the world?",OUT_OF_DOMAIN
+"What is the smallest country in the world?",OUT_OF_DOMAIN
+"Which country has the largest population?",OUT_OF_DOMAIN
+"What is the population of China?",OUT_OF_DOMAIN
+"Where is Japan?",OUT_OF_DOMAIN
+"Where is Australia?",OUT_OF_DOMAIN
+"Where is Germany?",OUT_OF_DOMAIN
+"Where is France?",OUT_OF_DOMAIN
+"Where is the United States?",OUT_OF_DOMAIN
+"Where is Canada?",OUT_OF_DOMAIN
+"Tell me about Europe",OUT_OF_DOMAIN
+"Tell me about Asia",OUT_OF_DOMAIN
+"Tell me about Africa",OUT_OF_DOMAIN
+"Tell me about South America",OUT_OF_DOMAIN
+"What is the largest continent?",OUT_OF_DOMAIN
+"What is the smallest continent?",OUT_OF_DOMAIN
+"What is the largest ocean?",OUT_OF_DOMAIN
+"What is the deepest ocean?",OUT_OF_DOMAIN
+"Where is the Pacific Ocean?",OUT_OF_DOMAIN
+"Where is the Atlantic Ocean?",OUT_OF_DOMAIN
+"What is the tallest mountain?",OUT_OF_DOMAIN
+"Where is Mount Everest?",OUT_OF_DOMAIN
+"How tall is Mount Everest?",OUT_OF_DOMAIN
+"What is the longest river?",OUT_OF_DOMAIN
+"Where is the Amazon River?",OUT_OF_DOMAIN
+"What is the largest desert?",OUT_OF_DOMAIN
+"Where is the Sahara Desert?",OUT_OF_DOMAIN
+"Tell me about Antarctica",OUT_OF_DOMAIN
+"What is the North Pole?",OUT_OF_DOMAIN
+"What is the South Pole?",OUT_OF_DOMAIN
+"Where is the equator?",OUT_OF_DOMAIN
+"What is a volcano?",OUT_OF_DOMAIN
+"Where are the Himalayas?",OUT_OF_DOMAIN
+"Tell me about the Himalayas",OUT_OF_DOMAIN
+"What are the Seven Wonders of the World?",OUT_OF_DOMAIN
+"What is the population of Hyderabad?",OUT_OF_DOMAIN
+"What is Hyderabad famous for?",OUT_OF_DOMAIN
+"Where should I visit in Hyderabad?",OUT_OF_DOMAIN
+"What are the tourist places in Hyderabad?",OUT_OF_DOMAIN
+"What should I see in Tirupati?",OUT_OF_DOMAIN
+"Suggest places to visit in India",OUT_OF_DOMAIN
+"What are the best tourist destinations in India?",OUT_OF_DOMAIN
+"Plan a trip to Goa",OUT_OF_DOMAIN
+"Plan a trip to Hyderabad",OUT_OF_DOMAIN
+"Plan a trip to Kerala",OUT_OF_DOMAIN
+"Where should I go on vacation?",OUT_OF_DOMAIN
+"Suggest a honeymoon destination",OUT_OF_DOMAIN
+"Suggest a weekend trip",OUT_OF_DOMAIN
+"What are the best beaches in India?",OUT_OF_DOMAIN
+"What are the best hill stations in India?",OUT_OF_DOMAIN
+"Which country should I visit?",OUT_OF_DOMAIN
+"How do I get a passport?",OUT_OF_DOMAIN
+"How do I get a visa?",OUT_OF_DOMAIN
+"What documents do I need to travel?",OUT_OF_DOMAIN
+"How much does a flight ticket cost?",OUT_OF_DOMAIN
+"Find cheap flights",OUT_OF_DOMAIN
+"Which airline is best?",OUT_OF_DOMAIN
+"What is the best time to visit Goa?",OUT_OF_DOMAIN
+"Where can I stay in Hyderabad?",OUT_OF_DOMAIN
+"Recommend a hotel",OUT_OF_DOMAIN
+"Find a good restaurant",OUT_OF_DOMAIN
+"Recommend a restaurant near me",OUT_OF_DOMAIN
+"What should I eat in Hyderabad?",OUT_OF_DOMAIN
+"Where can I get good biryani?",OUT_OF_DOMAIN
+"What is the best biryani in India?",OUT_OF_DOMAIN
+"How do I make biryani?",OUT_OF_DOMAIN
+"Give me a pizza recipe",OUT_OF_DOMAIN
+"How do I make dosa?",OUT_OF_DOMAIN
+"How do I make idli?",OUT_OF_DOMAIN
+"How do I cook rice?",OUT_OF_DOMAIN
+"Give me a chicken recipe",OUT_OF_DOMAIN
+"Give me a vegetarian recipe",OUT_OF_DOMAIN
+"What should I cook today?",OUT_OF_DOMAIN
+"Suggest something for breakfast",OUT_OF_DOMAIN
+"What should I eat for lunch?",OUT_OF_DOMAIN
+"What should I eat for dinner?",OUT_OF_DOMAIN
+"Recommend healthy snacks",OUT_OF_DOMAIN
+"What is the best restaurant in Hyderabad?",OUT_OF_DOMAIN
+"Where can I get good coffee?",OUT_OF_DOMAIN
+"Recommend a cafe",OUT_OF_DOMAIN
+"What is the best dessert?",OUT_OF_DOMAIN
+"How do I bake a cake?",OUT_OF_DOMAIN
+"How do I make ice cream?",OUT_OF_DOMAIN
+"What is the most popular food in India?",OUT_OF_DOMAIN
+"Tell me about Indian cuisine",OUT_OF_DOMAIN
+"Tell me about Telugu cuisine",OUT_OF_DOMAIN
+"How do I lose weight?",OUT_OF_DOMAIN
+"How can I gain muscle?",OUT_OF_DOMAIN
+"Give me a gym workout",OUT_OF_DOMAIN
+"Give me a chest workout",OUT_OF_DOMAIN
+"How do I train my legs?",OUT_OF_DOMAIN
+"How many calories should I eat?",OUT_OF_DOMAIN
+"How much protein should I eat?",OUT_OF_DOMAIN
+"How much sleep do I need?",OUT_OF_DOMAIN
+"How can I improve my sleep?",OUT_OF_DOMAIN
+"Why am I tired?",OUT_OF_DOMAIN
+"How can I reduce stress?",OUT_OF_DOMAIN
+"How can I meditate?",OUT_OF_DOMAIN
+"What is yoga?",OUT_OF_DOMAIN
+"Give me a yoga routine",OUT_OF_DOMAIN
+"How do I build muscle?",OUT_OF_DOMAIN
+"How do I lose belly fat?",OUT_OF_DOMAIN
+"How many steps should I walk?",OUT_OF_DOMAIN
+"Is running good for health?",OUT_OF_DOMAIN
+"What is the best exercise?",OUT_OF_DOMAIN
+"How often should I exercise?",OUT_OF_DOMAIN
+"What is the solar system?",OUT_OF_DOMAIN
+"How many planets are there?",OUT_OF_DOMAIN
+"What is the closest planet to the Sun?",OUT_OF_DOMAIN
+"What is the largest planet?",OUT_OF_DOMAIN
+"What is the smallest planet?",OUT_OF_DOMAIN
+"What is the hottest planet?",OUT_OF_DOMAIN
+"What is the coldest planet?",OUT_OF_DOMAIN
+"Why does the Earth rotate?",OUT_OF_DOMAIN
+"Why does the Earth revolve around the Sun?",OUT_OF_DOMAIN
+"How old is the Earth?",OUT_OF_DOMAIN
+"How old is the universe?",OUT_OF_DOMAIN
+"How big is the universe?",OUT_OF_DOMAIN
+"Are there aliens?",OUT_OF_DOMAIN
+"Is there life on Mars?",OUT_OF_DOMAIN
+"Tell me about Mars",OUT_OF_DOMAIN
+"Tell me about Jupiter",OUT_OF_DOMAIN
+"Tell me about Saturn",OUT_OF_DOMAIN
+"Why does Saturn have rings?",OUT_OF_DOMAIN
+"Tell me about the Moon",OUT_OF_DOMAIN
+"Why does the Moon change shape?",OUT_OF_DOMAIN
+"What causes an eclipse?",OUT_OF_DOMAIN
+"What is a solar eclipse?",OUT_OF_DOMAIN
+"What is a lunar eclipse?",OUT_OF_DOMAIN
+"What is a black hole?",OUT_OF_DOMAIN
+"How are stars formed?",OUT_OF_DOMAIN
+"What is a galaxy?",OUT_OF_DOMAIN
+"What is the Milky Way?",OUT_OF_DOMAIN
+"What is a supernova?",OUT_OF_DOMAIN
+"How do rockets work?",OUT_OF_DOMAIN
+"How do astronauts live in space?",OUT_OF_DOMAIN
+"How do astronauts sleep?",OUT_OF_DOMAIN
+"What does NASA do?",OUT_OF_DOMAIN
+"Tell me about SpaceX",OUT_OF_DOMAIN
+"When is the next space mission?",OUT_OF_DOMAIN
+"Who was the first person on the Moon?",OUT_OF_DOMAIN
+"Who was the first person in space?",OUT_OF_DOMAIN
+"Tell me about the Apollo missions",OUT_OF_DOMAIN
+"Who won the cricket match?",OUT_OF_DOMAIN
+"Who is the best cricketer?",OUT_OF_DOMAIN
+"Who is the best batsman?",OUT_OF_DOMAIN
+"Who is the best bowler?",OUT_OF_DOMAIN
+"Who is the fastest bowler?",OUT_OF_DOMAIN
+"Tell me about Virat Kohli",OUT_OF_DOMAIN
+"Tell me about MS Dhoni",OUT_OF_DOMAIN
+"Tell me about Rohit Sharma",OUT_OF_DOMAIN
+"Who is Sachin Tendulkar?",OUT_OF_DOMAIN
+"What is the IPL?",OUT_OF_DOMAIN
+"Which IPL team is the best?",OUT_OF_DOMAIN
+"When is the next IPL match?",OUT_OF_DOMAIN
+"Who won the IPL last year?",OUT_OF_DOMAIN
+"What is the cricket World Cup?",OUT_OF_DOMAIN
+"Who won the World Cup?",OUT_OF_DOMAIN
+"What is the current cricket score?",OUT_OF_DOMAIN
+"Explain the rules of cricket",OUT_OF_DOMAIN
+"How does a cricket match work?",OUT_OF_DOMAIN
+"Who is the best football player?",OUT_OF_DOMAIN
+"Who won the football World Cup?",OUT_OF_DOMAIN
+"What is the FIFA World Cup?",OUT_OF_DOMAIN
+"Tell me about Lionel Messi",OUT_OF_DOMAIN
+"Tell me about Cristiano Ronaldo",OUT_OF_DOMAIN
+"Which football team is the best?",OUT_OF_DOMAIN
+"What's the football score?",OUT_OF_DOMAIN
+"Explain the rules of football",OUT_OF_DOMAIN
+"Who is the fastest runner?",OUT_OF_DOMAIN
+"Tell me about the Olympics",OUT_OF_DOMAIN
+"When are the next Olympics?",OUT_OF_DOMAIN
+"Who won the gold medal?",OUT_OF_DOMAIN
+"What is Formula One?",OUT_OF_DOMAIN
+"Who is the best F1 driver?",OUT_OF_DOMAIN
+"Tell me about Formula One racing",OUT_OF_DOMAIN
+"Who won the latest race?",OUT_OF_DOMAIN
+"What is tennis?",OUT_OF_DOMAIN
+"Who is the best tennis player?",OUT_OF_DOMAIN
+"Who won Wimbledon?",OUT_OF_DOMAIN
+"Tell me about the NBA",OUT_OF_DOMAIN
+"Who is the best basketball player?",OUT_OF_DOMAIN
+"Who won the NBA championship?",OUT_OF_DOMAIN
+"Who is the richest person in the world?",OUT_OF_DOMAIN
+"What is the stock market?",OUT_OF_DOMAIN
+"Should I buy stocks?",OUT_OF_DOMAIN
+"Should I invest in Bitcoin?",OUT_OF_DOMAIN
+"What is cryptocurrency?",OUT_OF_DOMAIN
+"How does Bitcoin work?",OUT_OF_DOMAIN
+"What is Ethereum?",OUT_OF_DOMAIN
+"What is the price of gold?",OUT_OF_DOMAIN
+"What is inflation?",OUT_OF_DOMAIN
+"What is GDP?",OUT_OF_DOMAIN
+"What is the economy?",OUT_OF_DOMAIN
+"Explain personal finance",OUT_OF_DOMAIN
+"How do I save money?",OUT_OF_DOMAIN
+"How do I create a budget?",OUT_OF_DOMAIN
+"What is a mutual fund?",OUT_OF_DOMAIN
+"Which mutual fund should I choose?",OUT_OF_DOMAIN
+"How does a credit card work?",OUT_OF_DOMAIN
+"How do I apply for a loan?",OUT_OF_DOMAIN
+"What is a bank account?",OUT_OF_DOMAIN
+"How do I open a bank account?",OUT_OF_DOMAIN
+"What is insurance?",OUT_OF_DOMAIN
+"How does health insurance work?",OUT_OF_DOMAIN
+"What is life insurance?",OUT_OF_DOMAIN
+"Which phone should I buy?",OUT_OF_DOMAIN
+"Which laptop should I buy?",OUT_OF_DOMAIN
+"Recommend a smartphone",OUT_OF_DOMAIN
+"Recommend wireless earbuds",OUT_OF_DOMAIN
+"Which headphones are best?",OUT_OF_DOMAIN
+"Which TV should I buy?",OUT_OF_DOMAIN
+"Which smartwatch is best?",OUT_OF_DOMAIN
+"Compare iPhone and Samsung phones",OUT_OF_DOMAIN
+"What is the best Android phone?",OUT_OF_DOMAIN
+"What is the latest iPhone?",OUT_OF_DOMAIN
+"How much does an iPhone cost?",OUT_OF_DOMAIN
+"How do I connect my Bluetooth earbuds?",OUT_OF_DOMAIN
+"Why is my Bluetooth disconnecting?",OUT_OF_DOMAIN
+"Why is my WiFi slow?",OUT_OF_DOMAIN
+"How do I fix my laptop?",OUT_OF_DOMAIN
+"Why is my phone overheating?",OUT_OF_DOMAIN
+"Why is my phone battery draining?",OUT_OF_DOMAIN
+"How do I reset my phone?",OUT_OF_DOMAIN
+"How do I install Windows?",OUT_OF_DOMAIN
+"How do I update my computer?",OUT_OF_DOMAIN
+"How do I free up storage?",OUT_OF_DOMAIN
+"How do I recover deleted files?",OUT_OF_DOMAIN
+"What is Google?",OUT_OF_DOMAIN
+"What is Microsoft?",OUT_OF_DOMAIN
+"What is Apple?",OUT_OF_DOMAIN
+"What is Amazon?",OUT_OF_DOMAIN
+"How does Google Maps work?",OUT_OF_DOMAIN
+"How does Gmail work?",OUT_OF_DOMAIN
+"How does WhatsApp work?",OUT_OF_DOMAIN
+"How do I create an Instagram account?",OUT_OF_DOMAIN
+"How do I use Facebook?",OUT_OF_DOMAIN
+"How do I create a YouTube channel?",OUT_OF_DOMAIN
+"How does Spotify work?",OUT_OF_DOMAIN
+"What is Netflix?",OUT_OF_DOMAIN
+"What is machine learning?",OUT_OF_DOMAIN
+"Explain machine learning to me",OUT_OF_DOMAIN
+"How does machine learning work?",OUT_OF_DOMAIN
+"What is a learning model?",OUT_OF_DOMAIN
+"How do I train a machine learning model?",OUT_OF_DOMAIN
+"Which machine learning algorithm is best?",OUT_OF_DOMAIN
+"What is a production environment?",OUT_OF_DOMAIN
+"How do I deploy a model to production?",OUT_OF_DOMAIN
+"What is production data?",OUT_OF_DOMAIN
+"How do I move an application to production?",OUT_OF_DOMAIN
+"What is a production server?",OUT_OF_DOMAIN
+"Why did my application fail?",OUT_OF_DOMAIN
+"Why did my Python program fail?",OUT_OF_DOMAIN
+"Why did my API fail?",OUT_OF_DOMAIN
+"Why did my database connection fail?",OUT_OF_DOMAIN
+"Why did my code stop working?",OUT_OF_DOMAIN
+"What causes software failures?",OUT_OF_DOMAIN
+"How do I debug a software failure?",OUT_OF_DOMAIN
+"What is system failure?",OUT_OF_DOMAIN
+"How do I troubleshoot a computer?",OUT_OF_DOMAIN
+"Why did my computer shut down?",OUT_OF_DOMAIN
+"Why did my laptop suddenly stop?",OUT_OF_DOMAIN
+"Why is my phone shutting down?",OUT_OF_DOMAIN
+"Why is my server down?",OUT_OF_DOMAIN
+"Why is my website down?",OUT_OF_DOMAIN
+"Why is my application unavailable?",OUT_OF_DOMAIN
+"Analyze my server downtime",OUT_OF_DOMAIN
+"Analyze website downtime",OUT_OF_DOMAIN
+"Show my API downtime",OUT_OF_DOMAIN
+"Why is my internet connection unstable?",OUT_OF_DOMAIN
+"Why did my network go down?",OUT_OF_DOMAIN
+"Analyze my network failures",OUT_OF_DOMAIN
+"How do I monitor server health?",OUT_OF_DOMAIN
+"What is server monitoring?",OUT_OF_DOMAIN
+"How does system monitoring work?",OUT_OF_DOMAIN
+"Explain application monitoring",OUT_OF_DOMAIN
+"What is aircraft manufacturing?",OUT_OF_DOMAIN
+"How are aircraft wings designed?",OUT_OF_DOMAIN
+"How are plane wings shaped?",OUT_OF_DOMAIN
+"What materials are used in aircraft wings?",OUT_OF_DOMAIN
+"How does an airplane fly?",OUT_OF_DOMAIN
+"How does a wing generate lift?",OUT_OF_DOMAIN
+"What is an aircraft wing?",OUT_OF_DOMAIN
+"Explain aircraft aerodynamics",OUT_OF_DOMAIN
+"What is wing design?",OUT_OF_DOMAIN
+"How are airplanes manufactured?",OUT_OF_DOMAIN
+"Who manufactures aircraft?",OUT_OF_DOMAIN
+"What is Boeing?",OUT_OF_DOMAIN
+"What is Airbus?",OUT_OF_DOMAIN
+"Tell me about aircraft engineering",OUT_OF_DOMAIN
+"Explain aerospace engineering",OUT_OF_DOMAIN
+"How does an aircraft engine work?",OUT_OF_DOMAIN
+"What is aircraft maintenance?",OUT_OF_DOMAIN
+"How often are airplanes maintained?",OUT_OF_DOMAIN
+"Why do airplanes experience turbulence?",OUT_OF_DOMAIN
+"How high can an airplane fly?",OUT_OF_DOMAIN
+"How fast can an airplane fly?",OUT_OF_DOMAIN
+"What is the largest airplane?",OUT_OF_DOMAIN
+"What is the fastest aircraft?",OUT_OF_DOMAIN
+"Tell me about fighter jets",OUT_OF_DOMAIN
+"How does a jet engine work?",OUT_OF_DOMAIN
+"What is a production line?",OUT_OF_DOMAIN
+"How does a factory production line work?",OUT_OF_DOMAIN
+"What is manufacturing?",OUT_OF_DOMAIN
+"Explain manufacturing processes",OUT_OF_DOMAIN
+"What is industrial automation?",OUT_OF_DOMAIN
+"What is a manufacturing plant?",OUT_OF_DOMAIN
+"How does factory automation work?",OUT_OF_DOMAIN
+"What is predictive maintenance?",OUT_OF_DOMAIN
+"Explain predictive maintenance",OUT_OF_DOMAIN
+"What is preventive maintenance?",OUT_OF_DOMAIN
+"What is industrial IoT?",OUT_OF_DOMAIN
+"What are industrial sensors?",OUT_OF_DOMAIN
+"How do temperature sensors work?",OUT_OF_DOMAIN
+"How does a pressure sensor work?",OUT_OF_DOMAIN
+"What is a PLC?",OUT_OF_DOMAIN
+"Explain SCADA",OUT_OF_DOMAIN
+"What is robotics?",OUT_OF_DOMAIN
+"How do industrial robots work?",OUT_OF_DOMAIN
+"What is a robotic arm?",OUT_OF_DOMAIN
+"How does automation work?",OUT_OF_DOMAIN
+"What is a digital twin?",OUT_OF_DOMAIN
+"Explain digital twins",OUT_OF_DOMAIN
+"What is an industrial digital twin?",OUT_OF_DOMAIN
+"What is IoT?",OUT_OF_DOMAIN
+"How does IoT work?",OUT_OF_DOMAIN
+"What is an industrial machine?",OUT_OF_DOMAIN
+"What is machine health monitoring?",OUT_OF_DOMAIN
+"What is equipment monitoring?",OUT_OF_DOMAIN
+"Explain equipment maintenance",OUT_OF_DOMAIN
+"How does equipment maintenance work?",OUT_OF_DOMAIN
+"What is downtime?",OUT_OF_DOMAIN
+"What does downtime mean in manufacturing?",OUT_OF_DOMAIN
+"How is downtime calculated?",OUT_OF_DOMAIN
+"What is machine availability?",OUT_OF_DOMAIN
+"How is availability calculated?",OUT_OF_DOMAIN
+"What is MTBF?",OUT_OF_DOMAIN
+"What is MTTR?",OUT_OF_DOMAIN
+"Explain mean time between failures",OUT_OF_DOMAIN
+"Explain mean time to repair",OUT_OF_DOMAIN
+"What is OEE?",OUT_OF_DOMAIN
+"How is OEE calculated?",OUT_OF_DOMAIN
+"What is a failure rate?",OUT_OF_DOMAIN
+"How is failure rate calculated?",OUT_OF_DOMAIN
+"What is reliability engineering?",OUT_OF_DOMAIN
+"Explain reliability engineering",OUT_OF_DOMAIN
+"What is root cause analysis?",OUT_OF_DOMAIN
+"How does root cause analysis work?",OUT_OF_DOMAIN
+"What is fault diagnosis?",OUT_OF_DOMAIN
+"Explain fault detection",OUT_OF_DOMAIN
+"What is anomaly detection?",OUT_OF_DOMAIN
+"How does anomaly detection work?",OUT_OF_DOMAIN
+"What is predictive analytics?",OUT_OF_DOMAIN
+"Explain predictive analytics",OUT_OF_DOMAIN
+"What is time series forecasting?",OUT_OF_DOMAIN
+"How does time series forecasting work?",OUT_OF_DOMAIN
+"What is sensor data?",OUT_OF_DOMAIN
+"How do I analyze sensor data?",OUT_OF_DOMAIN
+"What is equipment data?",OUT_OF_DOMAIN
+"How do I visualize production data?",OUT_OF_DOMAIN
+"How do I create a production dashboard?",OUT_OF_DOMAIN
+"How do I build a manufacturing dashboard?",OUT_OF_DOMAIN
+"How do I design a factory monitoring system?",OUT_OF_DOMAIN
+"Build me a predictive maintenance system",OUT_OF_DOMAIN
+"How do I build an IoT monitoring application?",OUT_OF_DOMAIN
+"How do I collect sensor data?",OUT_OF_DOMAIN
+"How do I store industrial data?",OUT_OF_DOMAIN
+"How do I visualize sensor readings?",OUT_OF_DOMAIN
+"What is aircraft data?",OUT_OF_DOMAIN
+"How do I analyze flight data?",OUT_OF_DOMAIN
+"What is flight data analysis?",OUT_OF_DOMAIN
+"How do aircraft sensors work?",OUT_OF_DOMAIN
+"How does aircraft telemetry work?",OUT_OF_DOMAIN
+"What is aircraft telemetry?",OUT_OF_DOMAIN
+"Analyze aircraft flight data",OUT_OF_DOMAIN
+"Analyze airplane performance",OUT_OF_DOMAIN
+"Why did the airplane engine fail?",OUT_OF_DOMAIN
+"Why did an aircraft engine stop?",OUT_OF_DOMAIN
+"Why did a flight get delayed?",OUT_OF_DOMAIN
+"Why was my flight cancelled?",OUT_OF_DOMAIN
+"Why did the aircraft have a technical issue?",OUT_OF_DOMAIN
+"How do pilots handle engine failures?",OUT_OF_DOMAIN
+"What happens when an aircraft loses an engine?",OUT_OF_DOMAIN
+"How does an aircraft emergency system work?",OUT_OF_DOMAIN
+"Why did the airplane lose altitude?",OUT_OF_DOMAIN
+"How does aircraft navigation work?",OUT_OF_DOMAIN
+"How does an aircraft autopilot work?",OUT_OF_DOMAIN
+"What is aircraft navigation?",OUT_OF_DOMAIN
+"What is aviation?",OUT_OF_DOMAIN
+"Explain aviation safety",OUT_OF_DOMAIN
+"What are aircraft safety regulations?",OUT_OF_DOMAIN
+"What is the history of aviation?",OUT_OF_DOMAIN
+"Who invented the airplane?",OUT_OF_DOMAIN
+"When was the first airplane built?",OUT_OF_DOMAIN
+"Who invented the jet engine?",OUT_OF_DOMAIN
+"Tell me about the Wright brothers",OUT_OF_DOMAIN
+"Hey, can you find the cause of this failure?",IN_DOMAIN
+"Hi, can you identify the problem with machine 42?",IN_DOMAIN
+"Good morning, can you analyze the machine data?",IN_DOMAIN
+"Hello, tell me what's happening with the production equipment.",IN_DOMAIN
+"Hey, what's happening with machine 17?",IN_DOMAIN
+"Hi, what's wrong with the wing manufacturing equipment?",IN_DOMAIN

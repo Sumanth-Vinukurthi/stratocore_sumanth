@@ -1,0 +1,1694 @@
+:host {
+  display: block;
+  height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+/* ============================================================
+   ROOT
+   ============================================================ */
+
+.analytics-root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(37, 99, 235, 0.08),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(124, 58, 237, 0.06),
+      transparent 30%
+    ),
+    var(--background-color);
+
+  color: var(--text-color);
+
+  font-family:
+    Inter,
+    "Segoe UI",
+    Roboto,
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.analytics-header {
+
+  min-height: 82px;
+
+  padding:
+    16px
+    28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  border-bottom:
+    1px solid
+    var(--border-color);
+
+  background:
+    color-mix(
+      in srgb,
+      var(--card-color) 88%,
+      transparent
+    );
+
+  backdrop-filter: blur(18px);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 20;
+}
+
+
+.analytics-heading {
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+
+.analytics-icon {
+
+  width: 48px;
+  height: 48px;
+
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  box-shadow:
+    0 8px 24px
+    rgba(37, 99, 235, .28);
+
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+
+.analytics-icon .material-symbols-rounded {
+  font-size: 25px;
+}
+
+
+.eyebrow {
+
+  font-size: 10px;
+  letter-spacing: 1.8px;
+
+  font-weight: 800;
+
+  color:
+    var(--primary-color);
+
+  margin-bottom: 3px;
+}
+
+
+.analytics-heading h1 {
+
+  margin: 0;
+
+  font-size: 22px;
+  line-height: 1.2;
+
+  font-weight: 750;
+}
+
+
+.analytics-heading p {
+
+  margin:
+    4px 0 0;
+
+  font-size: 12px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.analytics-header-right {
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+
+/* ============================================================
+   SYSTEM STATUS
+   ============================================================ */
+
+.system-status {
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  padding:
+    8px 12px;
+
+  border-radius: 12px;
+
+  background:
+    rgba(16, 185, 129, .08);
+
+  border:
+    1px solid
+    rgba(16, 185, 129, .18);
+}
+
+
+.status-dot {
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+
+  background: #10b981;
+
+  box-shadow:
+    0 0 0 4px
+    rgba(16, 185, 129, .12),
+    0 0 12px
+    rgba(16, 185, 129, .65);
+
+  animation:
+    statusPulse 2s infinite;
+}
+
+
+.system-status div {
+
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+
+.system-status strong {
+
+  font-size: 11px;
+}
+
+
+.system-status span {
+
+  font-size: 9px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.last {
+
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  font-size: 10px;
+
+  color:
+    var(--text-secondary);
+
+  white-space: nowrap;
+}
+
+
+.last .material-symbols-rounded {
+  font-size: 15px;
+}
+
+
+/* ============================================================
+   REFRESH
+   ============================================================ */
+
+.refresh-btn {
+
+  border: none;
+
+  padding:
+    9px 14px;
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  background:
+    var(--primary-color);
+
+  color: white;
+
+  font-weight: 650;
+
+  font-size: 12px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 15px
+    rgba(37, 99, 235, .22);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    opacity .2s ease;
+}
+
+
+.refresh-btn:hover {
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 9px 24px
+    rgba(37, 99, 235, .30);
+}
+
+
+.refresh-btn:disabled {
+
+  opacity: .6;
+
+  cursor: wait;
+}
+
+
+.refresh-btn .material-symbols-rounded {
+  font-size: 17px;
+}
+
+
+.spinning {
+  animation: spin .8s linear infinite;
+}
+
+
+/* ============================================================
+   BODY
+   ============================================================ */
+
+.analytics-body {
+
+  flex: 1;
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  padding:
+    24px 28px 40px;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    var(--border-color)
+    transparent;
+}
+
+
+.analytics-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+
+.analytics-body::-webkit-scrollbar-thumb {
+
+  background:
+    var(--border-color);
+
+  border-radius: 99px;
+}
+
+
+/* ============================================================
+   KPI CARDS
+   ============================================================ */
+
+.kpi-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  gap: 14px;
+
+  margin-bottom: 18px;
+}
+
+
+.kpi-card {
+
+  position: relative;
+
+  overflow: hidden;
+
+  min-height: 150px;
+
+  padding: 17px;
+
+  border-radius: 18px;
+
+  background:
+    var(--card-color);
+
+  border:
+    1px solid
+    var(--border-color);
+
+  box-shadow:
+    0 8px 26px
+    rgba(0, 0, 0, .05);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+
+  animation:
+    cardReveal .55s ease both;
+}
+
+
+.kpi-card:nth-child(2) {
+  animation-delay: .06s;
+}
+
+
+.kpi-card:nth-child(3) {
+  animation-delay: .12s;
+}
+
+
+.kpi-card:nth-child(4) {
+  animation-delay: .18s;
+}
+
+
+.kpi-card:nth-child(5) {
+  animation-delay: .24s;
+}
+
+
+.kpi-card:hover {
+
+  transform:
+    translateY(-5px);
+
+  box-shadow:
+    0 16px 38px
+    rgba(0, 0, 0, .10);
+}
+
+
+.kpi-card::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 110px;
+  height: 110px;
+
+  right: -40px;
+  bottom: -45px;
+
+  border-radius: 50%;
+
+  background:
+    currentColor;
+
+  opacity: .055;
+
+  transition:
+    transform .35s ease;
+}
+
+
+.kpi-card:hover::after {
+  transform: scale(1.35);
+}
+
+
+.kpi-top {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.kpi-icon {
+
+  width: 38px;
+  height: 38px;
+
+  border-radius: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: currentColor;
+
+  color: var(--primary-color);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+}
+
+
+.kpi-icon .material-symbols-rounded {
+
+  font-size: 20px;
+
+  color: #ffffff;
+
+  font-variation-settings:
+    'FILL' 1,
+    'wght' 500,
+    'GRAD' 0,
+    'opsz' 24;
+
+  transition:
+    transform .25s ease;
+}
+
+.kpi-card:hover .kpi-icon {
+
+  transform:
+    translateY(-2px)
+    scale(1.05);
+
+  box-shadow:
+    0 8px 20px
+    rgba(37, 99, 235, .22);
+
+}
+
+
+.kpi-live,
+.kpi-badge {
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+
+  padding:
+    4px 7px;
+
+  border-radius: 99px;
+
+  background:
+    rgba(37, 99, 235, .08);
+
+  color:
+    var(--primary-color);
+}
+
+
+.kpi-live {
+
+  animation:
+    liveBlink 2s infinite;
+}
+
+
+.kpi-value {
+
+  margin-top: 17px;
+
+  font-size: 28px;
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  letter-spacing: -1px;
+}
+
+
+.kpi-label {
+
+  margin-top: 6px;
+
+  font-size: 12px;
+
+  font-weight: 650;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.kpi-foot {
+
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  margin-top: 14px;
+
+  font-size: 9px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.kpi-foot .material-symbols-rounded {
+  font-size: 14px;
+}
+
+
+.kpi-card.blue {
+  color: #2563eb;
+}
+
+
+.kpi-card.green {
+  color: #10b981;
+}
+
+
+.kpi-card.purple {
+  color: #8b5cf6;
+}
+
+
+.kpi-card.orange {
+  color: #f97316;
+}
+
+
+.kpi-card.cyan {
+  color: #06b6d4;
+}
+
+
+/* ============================================================
+   PIPELINE
+   ============================================================ */
+
+.pipeline-card {
+
+  padding: 20px;
+
+  margin-bottom: 18px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--card-color),
+      color-mix(
+        in srgb,
+        var(--card-color) 92%,
+        var(--primary-color)
+      )
+    );
+
+  border:
+    1px solid
+    var(--border-color);
+
+  box-shadow:
+    0 8px 26px
+    rgba(0,0,0,.05);
+
+  animation:
+    cardReveal .6s ease both;
+}
+
+
+.section-heading {
+
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+}
+
+
+.section-kicker {
+
+  display: block;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+
+  color:
+    var(--primary-color);
+
+  margin-bottom: 4px;
+}
+
+
+.section-heading h2,
+.card-heading h2 {
+
+  margin: 0;
+
+  font-size: 15px;
+
+  font-weight: 750;
+}
+
+
+.section-heading p {
+
+  margin:
+    4px 0 0;
+
+  font-size: 11px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.pipeline-status {
+
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: 10px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.pulse-ring {
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #10b981;
+
+  box-shadow:
+    0 0 0 5px
+    rgba(16,185,129,.10);
+
+  animation:
+    statusPulse 1.8s infinite;
+}
+
+
+.pipeline {
+
+  display: flex;
+
+  align-items: center;
+
+  width: 100%;
+}
+
+
+.pipeline-node {
+
+  flex: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-width: 0;
+}
+
+
+.pipeline-icon {
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  box-shadow:
+    0 6px 16px
+    rgba(0,0,0,.12);
+
+  animation:
+    pipelineFloat 3s ease-in-out infinite;
+}
+
+
+.pipeline-icon.blue {
+  background: #2563eb;
+}
+
+
+.pipeline-icon.purple {
+  background: #8b5cf6;
+}
+
+
+.pipeline-icon.cyan {
+  background: #06b6d4;
+}
+
+
+.pipeline-icon.orange {
+  background: #f97316;
+}
+
+
+.pipeline-icon .material-symbols-rounded {
+  font-size: 20px;
+}
+
+
+.pipeline-node strong {
+
+  display: block;
+
+  font-size: 11px;
+}
+
+
+.pipeline-node span {
+
+  display: block;
+
+  margin-top: 2px;
+
+  font-size: 8px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.pipeline-arrow {
+
+  flex: 0 0 38px;
+
+  height: 2px;
+
+  margin:
+    0 8px;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--border-color),
+      var(--primary-color),
+      var(--border-color)
+    );
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+
+.pipeline-arrow::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 14px;
+  height: 100%;
+
+  left: -14px;
+
+  background:
+    white;
+
+  opacity: .8;
+
+  filter:
+    blur(2px);
+
+  animation:
+    pipelineFlow 1.7s linear infinite;
+}
+
+
+/* ============================================================
+   HERO CHARTS
+   ============================================================ */
+
+.hero-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(320px, .65fr);
+
+  gap: 18px;
+
+  margin-bottom: 18px;
+}
+
+
+.analytics-card {
+
+  position: relative;
+
+  min-width: 0;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  background:
+    var(--card-color);
+
+  border:
+    1px solid
+    var(--border-color);
+
+  box-shadow:
+    0 8px 26px
+    rgba(0,0,0,.05);
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease;
+
+  animation:
+    cardReveal .6s ease both;
+}
+
+
+.analytics-card:hover {
+
+  transform:
+    translateY(-4px);
+
+  box-shadow:
+    0 16px 38px
+    rgba(0,0,0,.09);
+}
+
+
+.card-heading {
+
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  margin-bottom: 12px;
+}
+
+
+.card-heading-icon {
+
+  font-size: 20px;
+
+  color:
+    var(--primary-color);
+
+  opacity: .7;
+}
+
+
+.chart-live {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  color: #10b981;
+
+  letter-spacing: 1px;
+}
+
+
+.chart-live span {
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #10b981;
+
+  animation:
+    statusPulse 1.5s infinite;
+}
+
+
+.chart-wrapper {
+
+  position: relative;
+
+  height: 245px;
+
+  width: 100%;
+}
+
+
+.chart-wrapper.large {
+
+  height: 300px;
+}
+
+
+.chart-wrapper canvas {
+
+  width: 100% !important;
+  height: 100% !important;
+
+  display: block;
+}
+
+
+/* ============================================================
+   INSIGHT
+   ============================================================ */
+
+.insight-card {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 18px;
+
+  padding: 17px 19px;
+
+  border-radius: 18px;
+
+  border:
+    1px solid
+    rgba(37,99,235,.18);
+
+  background:
+    linear-gradient(
+      100deg,
+      rgba(37,99,235,.09),
+      rgba(124,58,237,.07),
+      rgba(6,182,212,.05)
+    );
+
+  position: relative;
+
+  overflow: hidden;
+
+  animation:
+    cardReveal .65s ease both;
+}
+
+
+.insight-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -30%;
+
+  width: 30%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255,255,255,.25),
+      transparent
+    );
+
+  transform: skewX(-20deg);
+
+  animation:
+    insightSweep 5s infinite;
+}
+
+
+.insight-icon {
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed
+    );
+
+  box-shadow:
+    0 8px 20px
+    rgba(37,99,235,.25);
+}
+
+
+.insight-icon .material-symbols-rounded {
+  font-size: 21px;
+}
+
+
+.insight-content {
+
+  flex: 1;
+}
+
+
+.insight-content h3 {
+
+  margin: 0;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+.insight-content p {
+
+  margin: 4px 0 0;
+
+  font-size: 10px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.insight-metric {
+
+  text-align: right;
+
+  padding-left: 20px;
+}
+
+
+.insight-metric span {
+
+  display: block;
+
+  font-size: 8px;
+
+  letter-spacing: 1px;
+
+  font-weight: 800;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.insight-metric strong {
+
+  display: block;
+
+  margin-top: 2px;
+
+  font-size: 24px;
+
+  color:
+    var(--primary-color);
+}
+
+
+/* ============================================================
+   SECONDARY GRID
+   ============================================================ */
+
+.metrics-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+
+.documents-card {
+
+  grid-column: auto;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.analytics-footer {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding:
+    20px 4px 4px;
+
+  font-size: 8px;
+
+  letter-spacing: 1px;
+
+  color:
+    var(--text-secondary);
+}
+
+
+.footer-spacer {
+  flex: 1;
+}
+
+
+.footer-status {
+
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: #10b981;
+
+  font-weight: 700;
+}
+
+
+.footer-status span {
+
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #10b981;
+
+  box-shadow:
+    0 0 8px
+    rgba(16,185,129,.7);
+}
+
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+
+@keyframes cardReveal {
+
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes iconFloat {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+
+@keyframes pipelineFloat {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+
+@keyframes statusPulse {
+
+  0% {
+    transform: scale(.9);
+    opacity: .7;
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(.9);
+    opacity: .7;
+  }
+}
+
+
+@keyframes liveBlink {
+
+  0%, 100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .55;
+  }
+}
+
+
+@keyframes pipelineFlow {
+
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(70px);
+  }
+}
+
+
+@keyframes insightSweep {
+
+  0% {
+    left: -30%;
+  }
+
+  35%, 100% {
+    left: 130%;
+  }
+}
+
+
+@keyframes spin {
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ============================================================
+   DARK MODE
+   ============================================================ */
+
+:host-context(body.dark-theme) .analytics-root {
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(37,99,235,.12),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(124,58,237,.10),
+      transparent 30%
+    ),
+    var(--background-color);
+}
+
+
+:host-context(body.dark-theme) .analytics-card,
+:host-context(body.dark-theme) .kpi-card,
+:host-context(body.dark-theme) .pipeline-card {
+
+  box-shadow:
+    0 10px 32px
+    rgba(0,0,0,.28);
+}
+
+
+:host-context(body.dark-theme) .analytics-card:hover,
+:host-context(body.dark-theme) .kpi-card:hover {
+
+  box-shadow:
+    0 18px 42px
+    rgba(0,0,0,.40);
+}
+
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1250px) {
+
+  .kpi-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .metrics-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+@media (max-width: 900px) {
+
+  .analytics-header {
+    align-items: flex-start;
+  }
+
+  .analytics-header-right {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .system-status {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pipeline {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .pipeline-node {
+    flex: 1 1 40%;
+  }
+
+  .pipeline-arrow {
+    display: none;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .analytics-header {
+    padding:
+      14px 16px;
+  }
+
+  .analytics-body {
+    padding:
+      16px;
+  }
+
+  .kpi-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .documents-card {
+    grid-column: auto;
+  }
+
+  .last {
+    display: none;
+  }
+
+  .insight-card {
+    align-items: flex-start;
+  }
+
+  .insight-metric {
+    display: none;
+  }
+
+}
+
+
+/* ============================================================
+   CHART MICRO INTERACTIONS
+   ============================================================ */
+
+.analytics-card {
+  will-change: transform;
+}
+
+
+.analytics-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  pointer-events: none;
+
+  opacity: 0;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255,255,255,.10),
+      transparent 80%
+    );
+
+  transform:
+    translateX(-100%);
+
+  transition:
+    opacity .3s ease;
+
+}
+
+
+.analytics-card:hover::before {
+
+  opacity: 1;
+
+  animation:
+    cardShine 1.1s ease;
+
+}
+
+
+@keyframes cardShine {
+
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+
+}
+
+
+/* Chart area gets a subtle breathing effect */
+
+.chart-wrapper {
+
+  transition:
+    transform .25s ease;
+}
+
+
+.analytics-card:hover .chart-wrapper {
+
+  transform:
+    translateY(-1px);
+}
+
+
+/* Live charts have a subtle glow */
+
+.chart-live {
+
+  transition:
+    transform .2s ease,
+    text-shadow .2s ease;
+}
+
+
+.analytics-card:hover .chart-live {
+
+  transform:
+    scale(1.04);
+
+  text-shadow:
+    0 0 10px
+    rgba(16,185,129,.35);
+}
+
+
+/* KPI value gets a tiny emphasis on card hover */
+
+.kpi-card:hover .kpi-value {
+
+  transform:
+    scale(1.03);
+
+}
+
+
+.kpi-value {
+
+  transition:
+    transform .25s ease;
+
+}
+
+
+/* Insight icon breathing */
+
+.insight-icon {
+
+  animation:
+    insightPulse 3s ease-in-out infinite;
+}
+
+
+@keyframes insightPulse {
+
+  0%, 100% {
+    box-shadow:
+      0 8px 20px
+      rgba(37,99,235,.22);
+  }
+
+  50% {
+    box-shadow:
+      0 8px 28px
+      rgba(37,99,235,.42);
+  }
+
+}
+
+
+/* Pipeline nodes get slightly stronger on hover */
+
+.pipeline-node {
+
+  transition:
+    transform .25s ease;
+}
+
+
+.pipeline-node:hover {
+
+  transform:
+    translateY(-3px);
+}
+
+
+.pipeline-node:hover .pipeline-icon {
+
+  box-shadow:
+    0 8px 24px
+    rgba(37,99,235,.30);
+
+}
+
+
+/* Keep motion professional for accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+
+  }
+
+}

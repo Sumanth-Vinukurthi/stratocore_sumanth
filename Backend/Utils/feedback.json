@@ -1,0 +1,56 @@
+[
+    {
+        "session_id": "c76a3ba1-90de-4041-97e8-c87f9aef7ec0",
+        "feedback": "Missing information",
+        "comment": "I dint like the response",
+        "timestamp": "2026-08-26T18:04:52.697893"
+    },
+    {
+        "session_id": "c76a3ba1-90de-4041-97e8-c87f9aef7ec0",
+        "feedback": "helpful",
+        "comment": null,
+        "timestamp": "2026-08-26T18:09:00.547517"
+    },
+    {
+        "session_id": "c76a3ba1-90de-4041-97e8-c87f9aef7ec0",
+        "feedback": "helpful",
+        "comment": null,
+        "timestamp": "2026-08-26T18:22:31.151586"
+    },
+    {
+        "session_id": "c76a3ba1-90de-4041-97e8-c87f9aef7ec0",
+        "feedback": "helpful",
+        "comment": null,
+        "timestamp": "2026-08-27T11:10:13.738131"
+    },
+    {
+        "session_id": "c76a3ba1-90de-4041-97e8-c87f9aef7ec0",
+        "feedback": "helpful",
+        "comment": null,
+        "timestamp": "2026-08-27T15:19:52.037799"
+    },
+    {
+        "session_id": "b5e944de-91da-40d3-af98-436f05139a48",
+        "feedback": "Poor explanation",
+        "comment": null,
+        "timestamp": "2026-08-27T17:02:08.694799"
+    },
+    {
+        "session_id": "2f9a8a63-4662-4ccb-9e67-4da4a50319dd",
+        "feedback": "helpful",
+        "comment": null,
+        "timestamp": "2026-08-28T11:41:27.860485"
+    },
+    {
+        "session_id": "2f9a8a63-4662-4ccb-9e67-4da4a50319dd",
+        "feedback": "Hallucination",
+        "comment": null,
+        "timestamp": "2026-08-28T14:55:05.736796"
+    },
+    {
+        "session_id": "2f9a8a63-4662-4ccb-9e67-4da4a50319dd",
+        "feedback": "Incorrect answer",
+        "comment": null,
+        "timestamp": "2026-08-28T14:58:06.531087"
+    }
+]

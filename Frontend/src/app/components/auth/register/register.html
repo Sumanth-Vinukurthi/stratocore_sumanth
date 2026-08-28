@@ -1,0 +1,579 @@
+<div class="auth-page">
+
+  <div class="auth-background">
+
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+
+  </div>
+
+
+  <div class="auth-container">
+
+    <!-- BRAND -->
+
+    <div class="brand">
+
+      <div class="brand-icon">
+
+        <span class="material-symbols-rounded">
+          smart_toy
+        </span>
+
+      </div>
+
+      <div>
+
+        <h1>StratoCore</h1>
+
+        <span>
+          Enterprise AI Platform
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <!-- CARD -->
+
+    <div class="auth-card">
+
+      <div class="card-header">
+
+        <p class="eyebrow">
+          GET STARTED
+        </p>
+
+        <h2>
+          Create your account
+        </h2>
+
+        <p>
+          Set up your secure workspace in a few seconds.
+        </p>
+
+      </div>
+
+
+      @if (formErrorMessage) {
+
+        <div class="form-error-message">
+
+          <span class="material-symbols-rounded">
+            error
+          </span>
+
+          <span>
+            {{ formErrorMessage }}
+          </span>
+
+        </div>
+
+      }
+
+
+      <form
+        (ngSubmit)="register()"
+        #registerForm="ngForm"
+      >
+
+        <!-- NAME -->
+
+        <div
+          class="field"
+          [class.field-error]="nameError"
+        >
+
+          <label for="name">
+            Full name
+          </label>
+
+          <div class="input-wrapper">
+
+            <span class="material-symbols-rounded">
+              person
+            </span>
+
+            <input
+              #nameInput
+              id="name"
+              name="name"
+              type="text"
+              [(ngModel)]="name"
+              placeholder="Your name"
+              autocomplete="name"
+              minlength="2"
+              required
+              (input)="clearNameError()"
+            />
+
+          </div>
+
+          @if (nameError) {
+
+            <div class="field-error-message">
+
+              <span class="material-symbols-rounded">
+                error
+              </span>
+
+              <span>
+                {{ nameError }}
+              </span>
+
+            </div>
+
+          }
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div
+          class="field"
+          [class.field-error]="emailError"
+        >
+
+          <label for="email">
+            Work email
+          </label>
+
+          <div class="input-wrapper">
+
+            <span class="material-symbols-rounded">
+              mail
+            </span>
+
+            <input
+              #emailInput
+              id="email"
+              name="email"
+              type="email"
+              [(ngModel)]="email"
+              placeholder="you@company.com"
+              autocomplete="email"
+              required
+              (input)="clearEmailError()"
+            />
+
+          </div>
+
+          @if (emailError) {
+
+            <div class="field-error-message">
+
+              <span class="material-symbols-rounded">
+                error
+              </span>
+
+              <span>
+                {{ emailError }}
+              </span>
+
+            </div>
+
+          }
+
+        </div>
+
+        <!-- PASSWORD -->
+
+        <div
+          class="field"
+          [class.field-error]="passwordError"
+        >
+
+          <label for="password">
+            Password
+          </label>
+
+          <div class="input-wrapper">
+
+            <span class="material-symbols-rounded">
+              lock
+            </span>
+
+            <input
+              #passwordInput
+              id="password"
+              name="password"
+              [type]="
+                showPassword
+                  ? 'text'
+                  : 'password'
+              "
+              [(ngModel)]="password"
+              placeholder="Minimum 8 characters"
+              autocomplete="new-password"
+              minlength="8"
+              required
+              (input)="clearPasswordError()"
+            />
+
+            <button
+              type="button"
+              class="password-toggle"
+              (click)="togglePassword()"
+            >
+
+              <span class="material-symbols-rounded">
+                {{
+                  showPassword
+                    ? 'visibility_off'
+                    : 'visibility'
+                }}
+              </span>
+
+            </button>
+
+          </div>
+
+          @if (passwordError) {
+
+            <div class="field-error-message">
+
+              <span class="material-symbols-rounded">
+                error
+              </span>
+
+              <span>
+                {{ passwordError }}
+              </span>
+
+            </div>
+
+          }
+
+        </div>
+
+
+        <!-- CONFIRM PASSWORD -->
+
+        <div
+          class="field"
+          [class.field-error]="confirmPasswordError"
+        >
+
+          <label for="confirmPassword">
+            Confirm password
+          </label>
+
+          <div class="input-wrapper">
+
+            <span class="material-symbols-rounded">
+              verified_user
+            </span>
+
+            <input
+              #confirmPasswordInput
+              id="confirmPassword"
+              name="confirmPassword"
+              [type]="
+                showConfirmPassword
+                  ? 'text'
+                  : 'password'
+              "
+              [(ngModel)]="confirmPassword"
+              placeholder="Re-enter your password"
+              autocomplete="new-password"
+              required
+              (input)="clearConfirmPasswordError()"
+            />
+
+            <button
+              type="button"
+              class="password-toggle"
+              (click)="toggleConfirmPassword()"
+            >
+
+              <span class="material-symbols-rounded">
+                {{
+                  showConfirmPassword
+                    ? 'visibility_off'
+                    : 'visibility'
+                }}
+              </span>
+
+            </button>
+
+          </div>
+
+          @if (confirmPasswordError) {
+
+            <div class="field-error-message">
+
+              <span class="material-symbols-rounded">
+                error
+              </span>
+
+              <span>
+                {{ confirmPasswordError }}
+              </span>
+
+            </div>
+
+          }
+
+        </div>
+
+        
+        <!-- ================================================== -->
+        <!-- FACE REGISTRATION -->
+        <!-- ================================================== -->
+
+        <div class="face-registration">
+
+        <div class="face-header">
+
+            <div>
+
+            <label>
+                Face verification
+            </label>
+
+            <p>
+                Your face will be securely registered
+                for future sign-in.
+            </p>
+
+            </div>
+
+            @if (faceCaptured) {
+
+            <span class="face-status">
+
+                <span class="material-symbols-rounded">
+                verified
+                </span>
+
+                Captured
+
+            </span>
+
+            }
+
+        </div>
+
+
+        <!-- CAMERA -->
+
+        <div 
+          #cameraContainer
+          class="camera-container"
+        >
+
+            @if (cameraActive) {
+
+            <video
+                #videoElement
+                class="camera-preview"
+                autoplay
+                muted
+                playsinline
+            ></video>
+
+            <div class="camera-overlay">
+
+                <div class="face-frame"></div>
+
+            </div>
+
+            } @else {
+
+            <div class="camera-placeholder">
+
+                <span class="material-symbols-rounded">
+                face
+                </span>
+
+                <span>
+                Camera not started
+                </span>
+
+            </div>
+
+            }
+
+        </div>
+
+        @if (faceErrorMessage) {
+
+            <div class="face-error-message">
+
+                <span class="material-symbols-rounded">
+                    error
+                </span>
+
+                <span>
+                    {{ faceErrorMessage }}
+                </span>
+
+            </div>
+
+        }
+
+
+        <!-- CAMERA CONTROLS -->
+
+        @if (!cameraActive) {
+
+            <button
+            type="button"
+            class="camera-button"
+            [disabled]="cameraLoading"
+            (click)="startCamera()"
+            >
+
+            @if (cameraLoading) {
+
+                <span class="spinner"></span>
+
+                Starting camera...
+
+            } @else {
+
+                <span class="material-symbols-rounded">
+                photo_camera
+                </span>
+
+                Start Camera
+
+            }
+
+            </button>
+
+        }
+
+        @else if (!faceCaptured) {
+
+            <button
+                type="button"
+                class="camera-button"
+                [disabled]="
+                    !cameraReady ||
+                    cameraLoading
+                "
+                (click)="confirmFace()"
+            >
+
+                @if (cameraLoading) {
+
+                    <span class="spinner"></span>
+
+                    Verifying face...
+
+                } @else {
+
+                    <span class="material-symbols-rounded">
+                        face
+                    </span>
+
+                    Capture Face
+
+                }
+
+            </button>
+
+        }
+
+        @else {
+
+            <div class="face-actions">
+
+              <div class="face-success">
+
+                  <span class="material-symbols-rounded">
+                      check_circle
+                  </span>
+
+                  Face verified successfully
+
+              </div>
+
+              <button
+                  type="button"
+                  class="retake-button"
+                  (click)="retakeFace()"
+              >
+
+                  Retake
+
+              </button>
+
+            </div>
+
+        }
+
+        </div>
+
+
+        <!-- SUBMIT -->
+
+        <button
+          class="submit-button"
+          type="submit"
+          [disabled]="
+            loading ||
+            registerForm.invalid
+          "
+        >
+
+          @if (loading) {
+
+            <span class="spinner"></span>
+
+            Creating account...
+
+          } @else {
+
+            <span>
+              Create account
+            </span>
+
+            <span class="material-symbols-rounded">
+              arrow_forward
+            </span>
+
+          }
+
+        </button>
+
+      </form>
+
+
+      <div class="divider">
+
+        <span></span>
+
+        <p>Already registered?</p>
+
+        <span></span>
+
+      </div>
+
+
+      <a
+        routerLink="/login"
+        class="register-link"
+      >
+        Sign in instead
+      </a>
+
+    </div>
+
+
+    <p class="security-note">
+
+      <span class="material-symbols-rounded">
+        verified_user
+      </span>
+
+      Your credentials are securely protected
+
+    </p>
+
+  </div>
+
+</div>

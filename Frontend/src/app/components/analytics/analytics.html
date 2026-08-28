@@ -1,0 +1,695 @@
+<div class="analytics-root">
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+
+  <header class="analytics-header">
+
+    <div class="analytics-heading">
+
+      <div class="analytics-icon">
+        <span class="material-symbols-rounded">
+          monitoring
+        </span>
+      </div>
+
+      <div>
+        <div class="eyebrow">
+          STRATOCORE // AI OPERATIONS
+        </div>
+
+        <h1>
+          Analytics Center
+        </h1>
+
+        <p>
+          Real-time intelligence across your AI pipeline
+        </p>
+      </div>
+
+    </div>
+
+    <div class="analytics-header-right">
+
+      <div class="system-status">
+        <span class="status-dot"></span>
+
+        <div>
+          <strong>System Operational</strong>
+          <span>All services responding</span>
+        </div>
+      </div>
+
+      <div class="last" *ngIf="lastFetchedAt">
+        <span class="material-symbols-rounded">
+          schedule
+        </span>
+
+        Updated {{ lastFetchedAt }}
+      </div>
+
+      <button
+        class="refresh-btn"
+        (click)="loadDashboard()"
+        [disabled]="loading">
+
+        <span
+          class="material-symbols-rounded"
+          [class.spinning]="loading">
+
+          refresh
+        </span>
+
+        {{ loading ? 'Refreshing...' : 'Refresh' }}
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =========================================================
+       BODY
+       ========================================================= -->
+
+  <div class="analytics-body">
+
+
+    <!-- =======================================================
+         KPI STRIP
+         ======================================================= -->
+
+    <section class="kpi-grid">
+
+      <div class="kpi-card blue">
+
+        <div class="kpi-top">
+
+          <div class="kpi-icon">
+            <span class="material-symbols-rounded">
+              swap_vert
+            </span>
+          </div>
+
+          <span class="kpi-live">
+            LIVE
+          </span>
+
+        </div>
+
+        <div class="kpi-value">
+          {{ animatedTotalRequests | number }}
+        </div>
+
+        <div class="kpi-label">
+          Total Requests
+        </div>
+
+        <div class="kpi-foot">
+          <span class="material-symbols-rounded">
+            trending_up
+          </span>
+
+          Backend traffic
+        </div>
+
+      </div>
+
+
+      <div class="kpi-card green">
+
+        <div class="kpi-top">
+
+          <div class="kpi-icon">
+            <span class="material-symbols-rounded">
+              verified
+            </span>
+          </div>
+
+          <span class="kpi-badge">
+            HEALTHY
+          </span>
+
+        </div>
+
+        <div class="kpi-value">
+          {{ successRate }}%
+        </div>
+
+        <div class="kpi-label">
+          Success Rate
+        </div>
+
+        <div class="kpi-foot">
+          <span class="material-symbols-rounded">
+            check_circle
+          </span>
+
+          {{ successfulRequests | number }} successful
+        </div>
+
+      </div>
+
+
+      <div class="kpi-card purple">
+
+        <div class="kpi-top">
+
+          <div class="kpi-icon">
+            <span class="material-symbols-rounded">
+              hub
+            </span>
+          </div>
+
+          <span class="kpi-badge">
+            ACTIVE
+          </span>
+
+        </div>
+
+        <div class="kpi-value">
+          {{ retrievalCalls | number }}
+        </div>
+
+        <div class="kpi-label">
+          Retrieval Operations
+        </div>
+
+        <div class="kpi-foot">
+          <span class="material-symbols-rounded">
+            search
+          </span>
+
+          Vector + Graph + Tools
+        </div>
+
+      </div>
+
+
+      <div class="kpi-card orange">
+
+        <div class="kpi-top">
+
+          <div class="kpi-icon">
+            <span class="material-symbols-rounded">
+              psychology
+            </span>
+          </div>
+
+          <span class="kpi-badge">
+            AI
+          </span>
+
+        </div>
+
+        <div class="kpi-value">
+          {{ llmCalls | number }}
+        </div>
+
+        <div class="kpi-label">
+          LLM Operations
+        </div>
+
+        <div class="kpi-foot">
+          <span class="material-symbols-rounded">
+            bolt
+          </span>
+
+          Guardrails + RAG + extraction
+        </div>
+
+      </div>
+
+
+      <div class="kpi-card cyan">
+
+        <div class="kpi-top">
+
+          <div class="kpi-icon">
+            <span class="material-symbols-rounded">
+              description
+            </span>
+          </div>
+
+          <span class="kpi-badge">
+            DATA
+          </span>
+
+        </div>
+
+        <div class="kpi-value">
+          {{ documentsUploaded | number }}
+        </div>
+
+        <div class="kpi-label">
+          Documents Ingested
+        </div>
+
+        <div class="kpi-foot">
+          <span class="material-symbols-rounded">
+            upload_file
+          </span>
+
+          Knowledge base activity
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         AI PIPELINE
+         ======================================================= -->
+
+    <section class="pipeline-card">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-kicker">
+            LIVE PIPELINE
+          </span>
+
+          <h2>
+            AI Decision Flow
+          </h2>
+
+          <p>
+            How StratoCore processes an enterprise query
+          </p>
+        </div>
+
+        <div class="pipeline-status">
+          <span class="pulse-ring"></span>
+          Processing Ready
+        </div>
+
+      </div>
+
+
+      <div class="pipeline">
+
+        <div class="pipeline-node">
+
+          <div class="pipeline-icon blue">
+            <span class="material-symbols-rounded">
+              shield
+            </span>
+          </div>
+
+          <div>
+            <strong>Guardrail</strong>
+            <span>{{ guardrailCalls | number }} calls</span>
+          </div>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+          <span></span>
+        </div>
+
+
+        <div class="pipeline-node">
+
+          <div class="pipeline-icon purple">
+            <span class="material-symbols-rounded">
+              manage_search
+            </span>
+          </div>
+
+          <div>
+            <strong>Entity</strong>
+            <span>{{ entityCalls | number }} extractions</span>
+          </div>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+          <span></span>
+        </div>
+
+
+        <div class="pipeline-node">
+
+          <div class="pipeline-icon cyan">
+            <span class="material-symbols-rounded">
+              account_tree
+            </span>
+          </div>
+
+          <div>
+            <strong>Retrieval</strong>
+            <span>{{ retrievalCalls | number }} operations</span>
+          </div>
+
+        </div>
+
+
+        <div class="pipeline-arrow">
+          <span></span>
+        </div>
+
+
+        <div class="pipeline-node">
+
+          <div class="pipeline-icon orange">
+            <span class="material-symbols-rounded">
+              auto_awesome
+            </span>
+          </div>
+
+          <div>
+            <strong>Generation</strong>
+            <span>{{ ragGenerationCalls | number }} responses</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         MAIN CHARTS
+         ======================================================= -->
+
+    <section class="hero-grid">
+
+      <div class="analytics-card performance-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              SYSTEM PERFORMANCE
+            </span>
+
+            <h2>
+              Operational Performance
+            </h2>
+          </div>
+
+          <div class="chart-live">
+            <span></span>
+            LIVE
+          </div>
+
+        </div>
+
+        <div class="chart-wrapper large">
+          <canvas #performanceChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card failure-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              FAILURE INTELLIGENCE
+            </span>
+
+            <h2>
+              Failure Distribution
+            </h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            warning
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper large">
+          <canvas #failureChart></canvas>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         INSIGHT BANNER
+         ======================================================= -->
+
+    <section class="insight-card">
+
+      <div class="insight-icon">
+        <span class="material-symbols-rounded">
+          auto_awesome
+        </span>
+      </div>
+
+      <div class="insight-content">
+
+        <span class="section-kicker">
+          STRATOCORE INSIGHT
+        </span>
+
+        <h3>
+          {{ analyticsInsight }}
+        </h3>
+
+        <p>
+          Based on the current operational telemetry collected by the platform.
+        </p>
+
+      </div>
+
+      <div class="insight-metric">
+
+        <span>
+          SYSTEM HEALTH
+        </span>
+
+        <strong>
+          {{ successRate }}%
+        </strong>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         SECONDARY ANALYTICS
+         ======================================================= -->
+
+    <section class="metrics-grid">
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              BACKEND
+            </span>
+
+            <h2>Backend Health</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            dns
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #backendChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              CONVERSATION
+            </span>
+
+            <h2>Chat Activity</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            forum
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #chatChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              RAG ENGINE
+            </span>
+
+            <h2>Retrieval Engine</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            hub
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #retrievalChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              INTELLIGENCE
+            </span>
+
+            <h2>LLM Activity</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            psychology
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #llmChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              SECURITY
+            </span>
+
+            <h2>Guardrail Activity</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            security
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #guardrailsChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              USER SIGNAL
+            </span>
+
+            <h2>User Feedback</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            thumb_up
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #feedbackChart></canvas>
+        </div>
+
+      </div>
+
+
+      <div class="analytics-card documents-card">
+
+        <div class="card-heading">
+
+          <div>
+            <span class="section-kicker">
+              KNOWLEDGE BASE
+            </span>
+
+            <h2>Document Intelligence</h2>
+          </div>
+
+          <span class="material-symbols-rounded card-heading-icon">
+            folder_open
+          </span>
+
+        </div>
+
+        <div class="chart-wrapper">
+          <canvas #documentsChart></canvas>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         FOOTER
+         ======================================================= -->
+
+    <div class="analytics-footer">
+
+      <span>
+        STRATOCORE ANALYTICS ENGINE
+      </span>
+
+      <span class="footer-separator">•</span>
+
+      <span>
+        {{ lastFetchedAt || 'Waiting for telemetry' }}
+      </span>
+
+      <span class="footer-spacer"></span>
+
+      <span class="footer-status">
+        <span></span>
+        Telemetry Connected
+      </span>
+
+    </div>
+
+  </div>
+
+</div>

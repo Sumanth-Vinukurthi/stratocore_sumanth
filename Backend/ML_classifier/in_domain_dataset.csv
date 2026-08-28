@@ -1,0 +1,450 @@
+query,label
+"What caused the machine to stop?",IN_DOMAIN
+"Why did machine 42 fail?",IN_DOMAIN
+"Why did the production machine shut down?",IN_DOMAIN
+"Which machine has the highest downtime?",IN_DOMAIN
+"Show me the machines with the most downtime",IN_DOMAIN
+"Analyze the downtime of machine 42",IN_DOMAIN
+"What caused yesterday's production interruption?",IN_DOMAIN
+"Why was production stopped yesterday?",IN_DOMAIN
+"Which machines failed during the last shift?",IN_DOMAIN
+"Show the downtime trend for the machines",IN_DOMAIN
+"Which machine is causing the most production delays?",IN_DOMAIN
+"Why is the drilling machine unavailable?",IN_DOMAIN
+"Why did the drilling equipment stop working?",IN_DOMAIN
+"Analyze the drilling machine failure",IN_DOMAIN
+"Tell me why the milling machine went down",IN_DOMAIN
+"Why did the milling machine shut down?",IN_DOMAIN
+"What happened to the wing assembly machine?",IN_DOMAIN
+"Why did the wing assembly equipment stop?",IN_DOMAIN
+"Analyze the wing manufacturing machine failures",IN_DOMAIN
+"Which machines are frequently failing?",IN_DOMAIN
+"Identify machines with repeated downtime",IN_DOMAIN
+"Find machines that frequently go offline",IN_DOMAIN
+"Which equipment has recurring failures?",IN_DOMAIN
+"Show me recurring machine failures",IN_DOMAIN
+"What are the common causes of machine downtime?",IN_DOMAIN
+"What are the major causes of equipment failures?",IN_DOMAIN
+"Why are our machines experiencing downtime?",IN_DOMAIN
+"Why is machine downtime increasing?",IN_DOMAIN
+"Has machine downtime increased recently?",IN_DOMAIN
+"Show me the machines with increasing downtime",IN_DOMAIN
+"Which machine has been down the longest?",IN_DOMAIN
+"Which equipment had the longest outage?",IN_DOMAIN
+"How long was machine 42 down?",IN_DOMAIN
+"How much downtime did machine 17 have?",IN_DOMAIN
+"Calculate the downtime for machine 21",IN_DOMAIN
+"Show the downtime duration for each machine",IN_DOMAIN
+"Compare downtime across machines",IN_DOMAIN
+"Compare machine 42 and machine 17",IN_DOMAIN
+"Which machine performed better?",IN_DOMAIN
+"Which machine experienced more failures?",IN_DOMAIN
+"Which machine had the highest failure count?",IN_DOMAIN
+"Show me the failure count for each machine",IN_DOMAIN
+"How many times did machine 42 fail?",IN_DOMAIN
+"How often does machine 17 fail?",IN_DOMAIN
+"How frequently is machine 25 going down?",IN_DOMAIN
+"Show the failure frequency of the machines",IN_DOMAIN
+"Identify the most unreliable machine",IN_DOMAIN
+"Which machine is least reliable?",IN_DOMAIN
+"Which equipment needs attention?",IN_DOMAIN
+"Which machines need maintenance?",IN_DOMAIN
+"Which machines should be inspected?",IN_DOMAIN
+"Identify machines that require maintenance",IN_DOMAIN
+"Which equipment requires immediate attention?",IN_DOMAIN
+"Are there machines that need preventive maintenance?",IN_DOMAIN
+"Which machines have abnormal behavior?",IN_DOMAIN
+"Find abnormal machine behavior",IN_DOMAIN
+"Detect unusual machine downtime",IN_DOMAIN
+"Are there any downtime anomalies?",IN_DOMAIN
+"Find unusual failure patterns",IN_DOMAIN
+"Identify anomalous machine failures",IN_DOMAIN
+"Are there any abnormal production interruptions?",IN_DOMAIN
+"What unusual behavior has been detected?",IN_DOMAIN
+"Analyze machine health",IN_DOMAIN
+"Give me the health status of the machines",IN_DOMAIN
+"Which machines are currently unhealthy?",IN_DOMAIN
+"Show machine health information",IN_DOMAIN
+"Analyze the current machine condition",IN_DOMAIN
+"Which equipment is showing signs of failure?",IN_DOMAIN
+"Are any machines showing warning signs?",IN_DOMAIN
+"Which machines are at risk of failure?",IN_DOMAIN
+"Predict which machine may fail next",IN_DOMAIN
+"Which machine is most likely to fail?",IN_DOMAIN
+"Can you predict future machine failures?",IN_DOMAIN
+"Predict upcoming downtime",IN_DOMAIN
+"Which machines have a high failure risk?",IN_DOMAIN
+"Estimate the likelihood of machine failure",IN_DOMAIN
+"Which equipment is likely to experience downtime?",IN_DOMAIN
+"Can we predict machine downtime?",IN_DOMAIN
+"Analyze the failure patterns",IN_DOMAIN
+"Find patterns in machine failures",IN_DOMAIN
+"Identify recurring failure patterns",IN_DOMAIN
+"What patterns exist in the downtime data?",IN_DOMAIN
+"What trends do you see in machine failures?",IN_DOMAIN
+"Analyze the downtime patterns",IN_DOMAIN
+"Show machine failure trends",IN_DOMAIN
+"Show the production downtime trend",IN_DOMAIN
+"How has downtime changed over time?",IN_DOMAIN
+"How has machine reliability changed?",IN_DOMAIN
+"Show downtime for the last week",IN_DOMAIN
+"Show downtime for the last month",IN_DOMAIN
+"Analyze downtime for the previous month",IN_DOMAIN
+"Compare this month's downtime with last month",IN_DOMAIN
+"Compare this week's failures with last week",IN_DOMAIN
+"What happened during the previous shift?",IN_DOMAIN
+"Show failures from the previous shift",IN_DOMAIN
+"Which machines failed today?",IN_DOMAIN
+"Which machines failed yesterday?",IN_DOMAIN
+"Show today's machine downtime",IN_DOMAIN
+"Show yesterday's downtime",IN_DOMAIN
+"What machines went down today?",IN_DOMAIN
+"Which machines were unavailable during the night shift?",IN_DOMAIN
+"Analyze the night shift downtime",IN_DOMAIN
+"Show downtime by shift",IN_DOMAIN
+"Which shift had the highest downtime?",IN_DOMAIN
+"Which production shift had the most failures?",IN_DOMAIN
+"Compare downtime across shifts",IN_DOMAIN
+"Compare morning and night shift failures",IN_DOMAIN
+"What caused the highest downtime event?",IN_DOMAIN
+"Which failure caused the longest interruption?",IN_DOMAIN
+"What was the biggest production interruption?",IN_DOMAIN
+"Find the longest machine outage",IN_DOMAIN
+"Find the most severe failure",IN_DOMAIN
+"Which failure had the greatest impact?",IN_DOMAIN
+"Analyze the most severe machine failure",IN_DOMAIN
+"Which event caused the biggest production loss?",IN_DOMAIN
+"Why did production stop for so long?",IN_DOMAIN
+"What caused the extended downtime?",IN_DOMAIN
+"Why was the machine unavailable for several hours?",IN_DOMAIN
+"Investigate the long downtime event",IN_DOMAIN
+"Investigate machine 42",IN_DOMAIN
+"Investigate machine 17 failure",IN_DOMAIN
+"Investigate the latest machine failure",IN_DOMAIN
+"Analyze the latest downtime event",IN_DOMAIN
+"Analyze the most recent failure",IN_DOMAIN
+"What happened during the latest outage?",IN_DOMAIN
+"Why did the latest machine failure occur?",IN_DOMAIN
+"Explain the latest production interruption",IN_DOMAIN
+"Give me a root cause for the machine failure",IN_DOMAIN
+"What is the root cause of the downtime?",IN_DOMAIN
+"Perform root cause analysis for machine 42",IN_DOMAIN
+"Find the root cause of the production interruption",IN_DOMAIN
+"Why does this machine keep failing?",IN_DOMAIN
+"Why does machine 17 repeatedly stop?",IN_DOMAIN
+"Investigate repeated failures of machine 42",IN_DOMAIN
+"What is causing repeated downtime?",IN_DOMAIN
+"Why are these failures recurring?",IN_DOMAIN
+"Find the underlying cause of these failures",IN_DOMAIN
+"Identify the root causes of machine downtime",IN_DOMAIN
+"Which component is causing the failures?",IN_DOMAIN
+"Which equipment component is failing?",IN_DOMAIN
+"Identify the problematic component",IN_DOMAIN
+"Which component has the most failures?",IN_DOMAIN
+"Analyze component failure patterns",IN_DOMAIN
+"Which component is responsible for downtime?",IN_DOMAIN
+"Are there common component failures?",IN_DOMAIN
+"Show component-related downtime",IN_DOMAIN
+"Analyze maintenance history",IN_DOMAIN
+"Show the maintenance history of machine 42",IN_DOMAIN
+"When was machine 42 last maintained?",IN_DOMAIN
+"When was the last maintenance performed?",IN_DOMAIN
+"How often is this machine maintained?",IN_DOMAIN
+"Does maintenance frequency affect downtime?",IN_DOMAIN
+"Compare maintenance history across machines",IN_DOMAIN
+"Find machines with overdue maintenance",IN_DOMAIN
+"Which machines missed scheduled maintenance?",IN_DOMAIN
+"Did maintenance reduce machine downtime?",IN_DOMAIN
+"Analyze maintenance effectiveness",IN_DOMAIN
+"Is there a relationship between maintenance and failures?",IN_DOMAIN
+"Show failures after maintenance",IN_DOMAIN
+"Which machines failed shortly after maintenance?",IN_DOMAIN
+"Analyze post-maintenance failures",IN_DOMAIN
+"Can maintenance history explain this failure?",IN_DOMAIN
+"Show machine error logs",IN_DOMAIN
+"Analyze the error logs",IN_DOMAIN
+"What errors occurred before the shutdown?",IN_DOMAIN
+"Which errors are associated with downtime?",IN_DOMAIN
+"Find errors preceding machine failures",IN_DOMAIN
+"What errors caused the production interruption?",IN_DOMAIN
+"Analyze the errors for machine 42",IN_DOMAIN
+"Show the most common machine errors",IN_DOMAIN
+"Which error occurs most frequently?",IN_DOMAIN
+"Identify recurring machine errors",IN_DOMAIN
+"Which machines generate the most errors?",IN_DOMAIN
+"Compare error frequency across machines",IN_DOMAIN
+"Show error trends over time",IN_DOMAIN
+"Analyze the relationship between errors and downtime",IN_DOMAIN
+"Which errors lead to long downtime?",IN_DOMAIN
+"Which error has the highest impact?",IN_DOMAIN
+"Find machines affected by the same error",IN_DOMAIN
+"Are multiple machines experiencing the same issue?",IN_DOMAIN
+"Is there a common problem across machines?",IN_DOMAIN
+"Find common failure causes across machines",IN_DOMAIN
+"Are multiple production lines affected?",IN_DOMAIN
+"Which production line has the most downtime?",IN_DOMAIN
+"Compare downtime across production lines",IN_DOMAIN
+"Which line is experiencing the most failures?",IN_DOMAIN
+"Analyze the wing production line",IN_DOMAIN
+"Analyze the aircraft wing manufacturing process",IN_DOMAIN
+"Analyze downtime in wing manufacturing",IN_DOMAIN
+"Which machines affect wing production?",IN_DOMAIN
+"Which machine is affecting wing production?",IN_DOMAIN
+"Why is wing production delayed?",IN_DOMAIN
+"What caused the wing production delay?",IN_DOMAIN
+"Why has aircraft wing production stopped?",IN_DOMAIN
+"Analyze production delays in the wing assembly line",IN_DOMAIN
+"Which equipment is delaying wing assembly?",IN_DOMAIN
+"Find the source of the production bottleneck",IN_DOMAIN
+"Which machine is the production bottleneck?",IN_DOMAIN
+"Identify production bottlenecks",IN_DOMAIN
+"Analyze machine bottlenecks",IN_DOMAIN
+"Which machine limits production capacity?",IN_DOMAIN
+"Where are the major production bottlenecks?",IN_DOMAIN
+"Show machines affecting production throughput",IN_DOMAIN
+"Analyze production throughput",IN_DOMAIN
+"How is machine downtime affecting production?",IN_DOMAIN
+"How much production is lost due to downtime?",IN_DOMAIN
+"Estimate the impact of machine failures",IN_DOMAIN
+"Which failures have the highest production impact?",IN_DOMAIN
+"Analyze the production impact of downtime",IN_DOMAIN
+"Show the relationship between downtime and production",IN_DOMAIN
+"Has machine downtime reduced production?",IN_DOMAIN
+"Which machines are causing production losses?",IN_DOMAIN
+"Find the machines responsible for production delays",IN_DOMAIN
+"Why is production efficiency decreasing?",IN_DOMAIN
+"Analyze production efficiency",IN_DOMAIN
+"Show machine utilization",IN_DOMAIN
+"Which machines have low utilization?",IN_DOMAIN
+"Which equipment is underutilized?",IN_DOMAIN
+"Analyze machine utilization trends",IN_DOMAIN
+"How efficiently are the machines operating?",IN_DOMAIN
+"Which machine has the lowest availability?",IN_DOMAIN
+"Calculate machine availability",IN_DOMAIN
+"Compare machine availability",IN_DOMAIN
+"Show equipment availability trends",IN_DOMAIN
+"Which machines have poor availability?",IN_DOMAIN
+"Why is machine availability decreasing?",IN_DOMAIN
+"Analyze equipment availability",IN_DOMAIN
+"Show machine performance metrics",IN_DOMAIN
+"Compare machine performance",IN_DOMAIN
+"Which machine performs worst?",IN_DOMAIN
+"Which machine performs best?",IN_DOMAIN
+"Identify underperforming machines",IN_DOMAIN
+"Analyze machine performance over time",IN_DOMAIN
+"Show machine performance trends",IN_DOMAIN
+"Why has machine performance decreased?",IN_DOMAIN
+"Which machine is performing abnormally?",IN_DOMAIN
+"Find performance anomalies",IN_DOMAIN
+"Analyze production equipment performance",IN_DOMAIN
+"Show the machine KPIs",IN_DOMAIN
+"Which machines have poor KPIs?",IN_DOMAIN
+"Analyze the production KPIs",IN_DOMAIN
+"Show downtime KPIs",IN_DOMAIN
+"Show failure KPIs",IN_DOMAIN
+"Which KPI indicates the biggest problem?",IN_DOMAIN
+"Analyze downtime metrics",IN_DOMAIN
+"Calculate the failure rate",IN_DOMAIN
+"Calculate machine failure rate",IN_DOMAIN
+"Which machine has the highest failure rate?",IN_DOMAIN
+"Compare failure rates",IN_DOMAIN
+"Show failure rates over time",IN_DOMAIN
+"Has the failure rate increased?",IN_DOMAIN
+"Which machine has the lowest reliability?",IN_DOMAIN
+"Calculate machine reliability",IN_DOMAIN
+"Compare machine reliability",IN_DOMAIN
+"Show reliability trends",IN_DOMAIN
+"Which equipment has declining reliability?",IN_DOMAIN
+"Analyze equipment reliability",IN_DOMAIN
+"How reliable is machine 42?",IN_DOMAIN
+"How reliable are the production machines?",IN_DOMAIN
+"Show the reliability of the wing assembly equipment",IN_DOMAIN
+"Analyze machine downtime by cause",IN_DOMAIN
+"Break down downtime by cause",IN_DOMAIN
+"What are the top downtime causes?",IN_DOMAIN
+"Rank downtime causes",IN_DOMAIN
+"Which failure causes contribute most to downtime?",IN_DOMAIN
+"Show the distribution of downtime causes",IN_DOMAIN
+"Compare downtime causes",IN_DOMAIN
+"Which cause occurs most frequently?",IN_DOMAIN
+"Find the most common failure reason",IN_DOMAIN
+"Analyze failure causes by machine",IN_DOMAIN
+"Analyze downtime by machine",IN_DOMAIN
+"Rank machines by downtime",IN_DOMAIN
+"Rank machines by failure count",IN_DOMAIN
+"Rank machines by reliability",IN_DOMAIN
+"Rank machines by availability",IN_DOMAIN
+"Show the top five machines by downtime",IN_DOMAIN
+"Show the worst performing machines",IN_DOMAIN
+"Identify the top problem machines",IN_DOMAIN
+"Which machines should we investigate first?",IN_DOMAIN
+"Prioritize machines for investigation",IN_DOMAIN
+"Which machine requires the most attention?",IN_DOMAIN
+"Which machine should maintenance inspect first?",IN_DOMAIN
+"Help prioritize maintenance activities",IN_DOMAIN
+"Prioritize machine maintenance",IN_DOMAIN
+"Recommend machines for preventive maintenance",IN_DOMAIN
+"Which machines are candidates for preventive maintenance?",IN_DOMAIN
+"Recommend maintenance priorities",IN_DOMAIN
+"Which equipment should be serviced first?",IN_DOMAIN
+"Suggest actions to reduce downtime",IN_DOMAIN
+"How can we reduce machine downtime?",IN_DOMAIN
+"How can production downtime be reduced?",IN_DOMAIN
+"What can we do to reduce failures?",IN_DOMAIN
+"Recommend ways to improve machine reliability",IN_DOMAIN
+"How can we improve machine availability?",IN_DOMAIN
+"What actions could prevent future failures?",IN_DOMAIN
+"Suggest preventive measures for machine failures",IN_DOMAIN
+"How can we prevent recurring downtime?",IN_DOMAIN
+"What improvements would reduce production interruptions?",IN_DOMAIN
+"Recommend corrective actions",IN_DOMAIN
+"What corrective action should be taken?",IN_DOMAIN
+"Suggest corrective actions for machine 42",IN_DOMAIN
+"What should maintenance do about this failure?",IN_DOMAIN
+"What should we investigate next?",IN_DOMAIN
+"Analyze this machine failure",IN_DOMAIN
+"Analyze this downtime event",IN_DOMAIN
+"Explain this machine failure",IN_DOMAIN
+"Explain why the machine stopped",IN_DOMAIN
+"Explain the production interruption",IN_DOMAIN
+"Can you investigate this downtime?",IN_DOMAIN
+"Can you analyze this machine issue?",IN_DOMAIN
+"Can you find the cause of this failure?",IN_DOMAIN
+"Can you analyze the machine data?",IN_DOMAIN
+"Can you identify the problem with machine 42?",IN_DOMAIN
+"What's wrong with machine 42?",IN_DOMAIN
+"What's wrong with the production equipment?",IN_DOMAIN
+"Why is this machine not operating?",IN_DOMAIN
+"Why is the equipment offline?",IN_DOMAIN
+"Why did the equipment suddenly stop?",IN_DOMAIN
+"Why did the machine unexpectedly shut down?",IN_DOMAIN
+"Why did the machine go offline?",IN_DOMAIN
+"Why is machine 17 unavailable?",IN_DOMAIN
+"Why is machine 42 not running?",IN_DOMAIN
+"Why has the equipment stopped?",IN_DOMAIN
+"Why did production equipment fail?",IN_DOMAIN
+"Why did the manufacturing machine fail?",IN_DOMAIN
+"Why did the assembly equipment fail?",IN_DOMAIN
+"Why did the drilling unit fail?",IN_DOMAIN
+"Why did the milling unit fail?",IN_DOMAIN
+"Why did the wing manufacturing equipment fail?",IN_DOMAIN
+"Why did the aircraft production machine stop?",IN_DOMAIN
+"Why did the wing assembly line stop?",IN_DOMAIN
+"Why is the assembly line down?",IN_DOMAIN
+"Why is the production line down?",IN_DOMAIN
+"Analyze the production line downtime",IN_DOMAIN
+"Analyze the assembly line downtime",IN_DOMAIN
+"Analyze the drilling line downtime",IN_DOMAIN
+"Analyze the milling line downtime",IN_DOMAIN
+"Show the production line failures",IN_DOMAIN
+"Show the assembly line failures",IN_DOMAIN
+"Show the drilling machine failures",IN_DOMAIN
+"Show the milling machine failures",IN_DOMAIN
+"Show the wing manufacturing failures",IN_DOMAIN
+"Show aircraft production downtime",IN_DOMAIN
+"Show wing production downtime",IN_DOMAIN
+"Show machine downtime for aircraft manufacturing",IN_DOMAIN
+"Hi, why did machine 42 fail?",IN_DOMAIN
+"Hello, what caused the machine to stop?",IN_DOMAIN
+"Good morning, analyze yesterday's downtime.",IN_DOMAIN
+"Hey, can you check machine 17?",IN_DOMAIN
+"Hi, what's wrong with the drilling machine?",IN_DOMAIN
+"Hello, why was production interrupted?",IN_DOMAIN
+"Good evening, show me today's machine failures.",IN_DOMAIN
+"Hey, analyze the latest downtime event.",IN_DOMAIN
+"Hi there, which machine failed most often?",IN_DOMAIN
+"Hello, which equipment has the highest downtime?",IN_DOMAIN
+"Good morning, why did the wing assembly line stop?",IN_DOMAIN
+"Hey, can you investigate machine 42?",IN_DOMAIN
+"Hi, show me the downtime for machine 21.",IN_DOMAIN
+"Hello, which machines need maintenance?",IN_DOMAIN
+"Hey, what caused the production delay?",IN_DOMAIN
+"Good morning, find the root cause of the failure.",IN_DOMAIN
+"Hi, analyze the machine health data.",IN_DOMAIN
+"Hello, which machine is likely to fail next?",IN_DOMAIN
+"Hey, show me recurring machine failures.",IN_DOMAIN
+"Hi there, compare the downtime of machines 12 and 15.",IN_DOMAIN
+"Good afternoon, which machine has the lowest availability?",IN_DOMAIN
+"Hello, analyze the failure pattern for machine 7.",IN_DOMAIN
+"Hey, what errors occurred before the shutdown?",IN_DOMAIN
+"Hi, identify machines with abnormal downtime.",IN_DOMAIN
+"Good morning, show me the maintenance history of machine 42.",IN_DOMAIN
+"Hello, did maintenance reduce downtime?",IN_DOMAIN
+"Hey, why is wing production delayed?",IN_DOMAIN
+"Hi, analyze the aircraft wing manufacturing downtime.",IN_DOMAIN
+"Hello, which machine is affecting wing production?",IN_DOMAIN
+"Good evening, identify the production bottleneck.",IN_DOMAIN
+"Hey, which equipment caused the longest interruption?",IN_DOMAIN
+"Hi, how long was machine 42 unavailable?",IN_DOMAIN
+"Hello, show me the failure rate of the production machines.",IN_DOMAIN
+"Hey, compare machine reliability.",IN_DOMAIN
+"Good morning, which machines are performing poorly?",IN_DOMAIN
+"Hi, can you find unusual machine behavior?",IN_DOMAIN
+"Hello, are there any downtime anomalies?",IN_DOMAIN
+"Hey, predict which machine might fail next.",IN_DOMAIN
+"Hi, recommend machines for preventive maintenance.",IN_DOMAIN
+"Good afternoon, suggest ways to reduce machine downtime.",IN_DOMAIN
+"Hello, what are the most common causes of machine failure?",IN_DOMAIN
+"Hey, rank the machines by downtime.",IN_DOMAIN
+"Hi, rank the machines by failure frequency.",IN_DOMAIN
+"Good morning, show today's production interruptions.",IN_DOMAIN
+"Hello, compare this week's downtime with last week.",IN_DOMAIN
+"Hey, analyze the night shift failures.",IN_DOMAIN
+"Hi, which production line had the most downtime?",IN_DOMAIN
+"Good evening, investigate the latest machine failure.",IN_DOMAIN
+"Hello, what caused the extended downtime?",IN_DOMAIN
+"Hey, identify the root cause of machine 17's failure.",IN_DOMAIN
+"Hi, show errors associated with machine downtime.",IN_DOMAIN
+"Hello, are multiple machines experiencing the same issue?",IN_DOMAIN
+"Good morning, find common failure causes across machines.",IN_DOMAIN
+"Hey, which component is responsible for the downtime?",IN_DOMAIN
+"Hi, analyze component failures.",IN_DOMAIN
+"Hello, which machines missed scheduled maintenance?",IN_DOMAIN
+"Hey, show failures after maintenance.",IN_DOMAIN
+"Good morning, analyze post-maintenance failures.",IN_DOMAIN
+"Hi, is machine 42 showing warning signs?",IN_DOMAIN
+"Hello, which equipment is at risk of failure?",IN_DOMAIN
+"Hey, analyze the production impact of downtime.",IN_DOMAIN
+"Hi, how is machine downtime affecting wing production?",IN_DOMAIN
+"Good afternoon, which machines are causing production losses?",IN_DOMAIN
+"Hello, analyze production efficiency.",IN_DOMAIN
+"Hey, show machine utilization.",IN_DOMAIN
+"Hi, which machines have poor availability?",IN_DOMAIN
+"Good morning, calculate machine reliability.",IN_DOMAIN
+"Hello, show downtime by cause.",IN_DOMAIN
+"Hey, which failure cause contributes most to downtime?",IN_DOMAIN
+"Hi, prioritize machines for maintenance.",IN_DOMAIN
+"Hello, what corrective action should be taken for machine 42?",IN_DOMAIN
+"Hey, can you investigate this machine issue?",IN_DOMAIN
+"Hi, explain why the production equipment stopped.",IN_DOMAIN
+"Good morning, why is machine 17 offline?",IN_DOMAIN
+"Hello, why did the assembly equipment suddenly shut down?",IN_DOMAIN
+"Hey, why is the drilling unit unavailable?",IN_DOMAIN
+"Hi, why did the milling machine fail?",IN_DOMAIN
+"Good afternoon, why is the production line down?",IN_DOMAIN
+"Hello, analyze the assembly line downtime.",IN_DOMAIN
+"Hey, show the drilling machine failures.",IN_DOMAIN
+"Hi, show aircraft production downtime.",IN_DOMAIN
+"Good morning, analyze wing production failures.",IN_DOMAIN
+"Hello, which machine is causing production delays?",IN_DOMAIN
+"Hey, find the source of the production bottleneck.",IN_DOMAIN
+"Hi, what happened during the previous shift?",IN_DOMAIN
+"Hello, which machines failed during the last shift?",IN_DOMAIN
+"Good evening, show yesterday's machine downtime.",IN_DOMAIN
+"Hey, what happened during the latest outage?",IN_DOMAIN
+"Hi, why did production stop for so long?",IN_DOMAIN
+"Hello, which failure had the greatest impact?",IN_DOMAIN
+"Good morning, identify the most severe machine failure.",IN_DOMAIN
+"Hey, investigate the longest machine outage.",IN_DOMAIN
+"Hi, what caused machine 25 to go offline?",IN_DOMAIN
+"Hello, why does machine 17 keep failing?",IN_DOMAIN
+"Hey, why does this machine repeatedly stop?",IN_DOMAIN
+"Good afternoon, find the underlying cause of these failures.",IN_DOMAIN
+"Hi, are there recurring issues with the wing assembly equipment?",IN_DOMAIN
+"Hello, can you analyze this downtime?",IN_DOMAIN
+"Hey, can you find the cause of this failure?",IN_DOMAIN
+"Hi, can you identify the problem with machine 42?",IN_DOMAIN
+"Good morning, can you analyze the machine data?",IN_DOMAIN
+"Hello, tell me what's happening with the production equipment.",IN_DOMAIN
+"Hey, what's happening with machine 17?",IN_DOMAIN
+"Hi, what's wrong with the wing manufacturing equipment?",IN_DOMAIN

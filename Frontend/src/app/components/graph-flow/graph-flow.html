@@ -1,0 +1,677 @@
+<div class="flow-overlay"
+     (click)="closeFlow()">
+
+
+    <section
+        class="flow-modal"
+        (click)="$event.stopPropagation()">
+
+
+        <!-- ========================================================= -->
+        <!-- HEADER -->
+        <!-- ========================================================= -->
+
+        <header class="flow-header">
+
+
+            <div class="flow-title-area">
+
+
+                <div class="flow-title-icon">
+
+                    <span class="material-symbols-rounded">
+                        account_tree
+                    </span>
+
+                </div>
+
+
+                <div>
+
+                    <div class="flow-eyebrow">
+                        STRATOCORE EXECUTION TRACE
+                    </div>
+
+                    <h2>
+                        AI Reasoning Flow
+                    </h2>
+
+                    <p>
+                        Live visualization of the execution path.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="flow-header-actions">
+
+
+                @if(animationFinished) {
+
+                    <button
+                        type="button"
+                        class="replay-button"
+                        (click)="replay()">
+
+                        <span class="material-symbols-rounded">
+                            replay
+                        </span>
+
+                        Replay
+
+                    </button>
+
+                }
+
+
+                <button
+                    type="button"
+                    class="flow-close"
+                    (click)="closeFlow()"
+                    title="Close">
+
+                    <span class="material-symbols-rounded">
+                        close
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+        </header>
+
+
+        <!-- ========================================================= -->
+        <!-- STATUS BAR -->
+        <!-- ========================================================= -->
+
+        <div class="flow-status-bar">
+
+
+            <div class="execution-status">
+
+
+                @if(!animationFinished) {
+
+                    <span class="live-dot"></span>
+
+                    <span>
+                        EXECUTION IN PROGRESS
+                    </span>
+
+                }
+
+                @else {
+
+                    <span class="complete-dot"></span>
+
+                    <span>
+                        EXECUTION COMPLETE
+                    </span>
+
+                }
+
+
+            </div>
+
+
+            <div class="execution-current">
+
+
+                <span>
+                    CURRENT NODE
+                </span>
+
+
+                <strong>
+                    {{ getCurrentNodeLabel() }}
+                </strong>
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ========================================================= -->
+        <!-- FLOW CANVAS -->
+        <!-- ========================================================= -->
+
+        <div class="flow-scroll">
+
+
+            <div class="flow-stage">
+
+
+                <!-- ================================================= -->
+                <!-- SVG CONNECTION LAYER -->
+                <!-- ================================================= -->
+
+                <svg
+                    class="flow-connections"
+                    viewBox="0 0 940 330"
+                    preserveAspectRatio="none">
+
+
+                    <defs>
+
+
+                        <linearGradient
+                            id="flowGradient"
+                            x1="0%"
+                            y1="0%"
+                            x2="100%"
+                            y2="0%">
+
+                            <stop
+                                offset="0%"
+                                stop-color="#2563eb"/>
+
+                            <stop
+                                offset="100%"
+                                stop-color="#7c3aed"/>
+
+                        </linearGradient>
+
+
+                        <filter
+                            id="flowGlow"
+                            x="-50%"
+                            y="-50%"
+                            width="200%"
+                            height="200%">
+
+                            <feGaussianBlur
+                                stdDeviation="4"
+                                result="blur"/>
+
+                            <feMerge>
+
+                                <feMergeNode
+                                    in="blur"/>
+
+                                <feMergeNode
+                                    in="SourceGraphic"/>
+
+                            </feMerge>
+
+                        </filter>
+
+
+                        <marker
+                            id="arrowMuted"
+                            markerWidth="8"
+                            markerHeight="8"
+                            refX="7"
+                            refY="4"
+                            orient="auto">
+
+                            <path
+                                d="M0,0 L8,4 L0,8 Z"
+                                fill="#cbd5e1"/>
+
+                        </marker>
+
+
+                        <marker
+                            id="arrowActive"
+                            markerWidth="8"
+                            markerHeight="8"
+                            refX="7"
+                            refY="4"
+                            orient="auto">
+
+                            <path
+                                d="M0,0 L8,4 L0,8 Z"
+                                fill="#2563eb"/>
+
+                        </marker>
+
+
+                    </defs>
+
+
+                    <!-- ========================================================= -->
+                    <!-- START → GUARDRAIL -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('start', 'guardrail')"
+                        d="M82 186 H105"
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- GUARDRAIL → ENTITY -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('guardrail', 'entity_extraction_node')"
+                        d="M193 186 H210"
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- ENTITY → TOOLS -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('entity_extraction_node', 'tool_node')"
+                        d="
+                            M298 178
+                            C315 155
+                            315 106
+                            340 106
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- ENTITY → RAG -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('entity_extraction_node', 'rag_retrieval_node')"
+                        d="
+                            M298 186
+                            C315 186
+                            325 186
+                            340 186
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- ENTITY → GRAPH RAG -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('entity_extraction_node', 'graph_rag_retrieval')"
+                        d="
+                            M298 194
+                            C315 217
+                            315 266
+                            340 266
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- TOOLS → RERANK -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('tool_node', 'reranking_node')"
+                        d="
+                            M428 106
+                            C460 106
+                            460 178
+                            500 178
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- RAG → RERANK -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('rag_retrieval_node', 'reranking_node')"
+                        d="
+                            M428 186
+                            H500
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- GRAPH RAG → RERANK -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('graph_rag_retrieval', 'reranking_node')"
+                        d="
+                            M428 266
+                            C460 266
+                            460 194
+                            500 194
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- RERANK → LLM -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('reranking_node', 'llm_node_for_rag')"
+                        d="M588 186 H610"
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- LLM → FINAL VALIDATION -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('llm_node_for_rag', 'guardrail_final')"
+                        d="M698 186 H720"
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- FINAL VALIDATION → END -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="flow-path"
+                        [class.active]="isEdgeActive('guardrail_final', 'end')"
+                        d="M808 186 H825"
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- DIRECT GUARDRAIL → END -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="direct-end-path"
+                        [class.active]="isDirectGuardrailEndActive()"
+                        d="
+                            M149 217
+                            C149 300
+                            250 315
+                            470 315
+                            C690 315
+                            850 300
+                            850 217
+                        "
+                    />
+
+
+                    <!-- ========================================================= -->
+                    <!-- RETRY: RERANK → RAG -->
+                    <!-- ========================================================= -->
+
+                    <path
+                        class="retry-path"
+                        [class.active]="isRetryActive"
+                        d="
+                            M544 217
+                            C544 285
+                            455 285
+                            384 217
+                        "
+                    />
+
+
+                </svg>
+
+
+                <!-- ================================================= -->
+                <!-- START -->
+                <!-- ================================================= -->
+
+                <div
+                    class="flow-node start-node"
+                    [class.visited]="isVisited('start')"
+                    [class.current]="isCurrent('start')"
+                    [style.left.px]="nodes[0].x"
+                    [style.top.px]="nodes[0].y">
+
+                    <div class="node-icon">
+
+                        <span class="material-symbols-rounded">
+                            play_arrow
+                        </span>
+
+                    </div>
+
+                    <span class="node-label">
+                        START
+                    </span>
+
+                </div>
+
+
+                <!-- ================================================= -->
+                <!-- BACKEND NODES -->
+                <!-- ================================================= -->
+
+                @for(node of nodes.slice(1, -1); track node.key) {
+
+                    <div
+                        class="flow-node"
+                        [class.visited]="isVisited(node.key)"
+                        [class.current]="isCurrent(node.key)"
+                        [class.retry-node]="
+                            node.key === 'rag_retrieval_node'
+                            && isRetryActive
+                        "
+                        [style.left.px]="node.x"
+                        [style.top.px]="node.y">
+
+
+                        <div class="node-icon">
+
+                            <span class="material-symbols-rounded">
+                                {{ node.icon }}
+                            </span>
+
+                        </div>
+
+
+                        <span class="node-label">
+                            {{ node.shortLabel }}
+                        </span>
+
+
+                        @if(
+                            hasEverVisited(node.key) &&
+                            getVisitCount(node.key) > 1
+                        ) {
+
+                            <span class="visit-count">
+
+                                ×{{ getVisitCount(node.key) }}
+
+                            </span>
+
+                        }
+
+
+                        <!-- OPERATION TOOLTIP -->
+
+                        <div class="node-tooltip">
+
+
+                            <div class="tooltip-title">
+
+                                <span class="material-symbols-rounded">
+                                    info
+                                </span>
+
+                                {{ node.label }}
+
+                            </div>
+
+
+                            <div class="tooltip-operation">
+
+                                {{ getOperation(node.key) }}
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+                }
+
+
+                <!-- ================================================= -->
+                <!-- END -->
+                <!-- ================================================= -->
+
+                <div
+                    class="flow-node end-node"
+                    [class.visited]="isVisited('end')"
+                    [style.left.px]="nodes[nodes.length - 1].x"
+                    [style.top.px]="nodes[nodes.length - 1].y">
+
+                    <div class="node-icon">
+
+                        <span class="material-symbols-rounded">
+                            flag
+                        </span>
+
+                    </div>
+
+                    <span class="node-label">
+                        END
+                    </span>
+
+                </div>
+
+
+                <!-- ================================================= -->
+                <!-- RETRY LABEL -->
+                <!-- ================================================= -->
+
+                @if(isRetryActive) {
+
+                    <div class="retry-indicator">
+
+                        <span class="material-symbols-rounded">
+                            replay
+                        </span>
+
+                        RAG RETRY
+
+                    </div>
+
+                }
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ========================================================= -->
+        <!-- LIVE OPERATION -->
+        <!-- ========================================================= -->
+
+        <div class="operation-panel">
+
+
+            <div class="operation-icon">
+
+
+                <span class="material-symbols-rounded">
+                    bolt
+                </span>
+
+
+            </div>
+
+
+            <div class="operation-content">
+
+
+                <span>
+                    LIVE OPERATION
+                </span>
+
+
+                <p>
+                    {{ getCurrentOperation() || 'Initializing execution...' }}
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ========================================================= -->
+        <!-- LEGEND -->
+        <!-- ========================================================= -->
+
+        <footer class="flow-footer">
+
+
+            <div class="legend">
+
+
+                <div class="legend-item">
+
+                    <span class="legend-dot visited-dot"></span>
+
+                    Visited
+
+                </div>
+
+
+                <div class="legend-item">
+
+                    <span class="legend-dot active-dot"></span>
+
+                    Executing
+
+                </div>
+
+
+                <div class="legend-item">
+
+                    <span class="legend-dot idle-dot"></span>
+
+                    Not visited
+
+                </div>
+
+
+                <div class="legend-item">
+
+                    <span class="legend-line"></span>
+
+                    Retry path
+
+                </div>
+
+
+            </div>
+
+
+            <div class="flow-hint">
+
+                Hover a node to inspect its operation
+
+            </div>
+
+
+        </footer>
+
+
+    </section>
+
+</div>
